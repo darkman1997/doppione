@@ -3265,7 +3265,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 15498,
+   "t": 1795912303.272838
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 1650,
@@ -3307,7 +3313,18 @@
   "9155681453": "batleosl"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "9001837451": {
+   "chat": -1003933737714,
+   "t": 1795912302.0,
+   "u": {
+    "first_name": "okok77",
+    "id": 9001837451,
+    "username": "okok77_77"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -55418,6 +55435,7 @@
   "8996268360": "lovefeetandsoles",
   "8998502685": "matt19277",
   "9000462981": "metalhead6662104",
+  "9001837451": "okok77_77",
   "9007183961": "iceman0088",
   "9007590913": "",
   "9014874405": "",
@@ -55526,7 +55544,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170701955,
+ "ultimo_update": 170701956,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
