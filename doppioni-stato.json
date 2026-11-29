@@ -3310,7 +3310,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 15525,
+   "t": 1795915968.3760707
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 1650,
@@ -3352,7 +3358,18 @@
   "9155681453": "batleosl"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "7806770521": {
+   "chat": -1003933737714,
+   "t": 1795915967.0,
+   "u": {
+    "first_name": ".",
+    "id": 7806770521,
+    "username": "jek882"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -55170,6 +55187,7 @@
   "7797460602": "",
   "7801520894": "angel1235796",
   "780294578": "",
+  "7806770521": "jek882",
   "7829840804": "alfadaniele",
   "7841194762": "casina1",
   "7844495792": "sonilboss",
@@ -55580,7 +55598,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170701973,
+ "ultimo_update": 170701974,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
