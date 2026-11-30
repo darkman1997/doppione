@@ -3360,7 +3360,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 15797,
+   "t": 1796041419.7023096
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 1711,
@@ -3402,7 +3408,18 @@
   "9155681453": "batleosl"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "8496273290": {
+   "chat": -1003933737714,
+   "t": 1796041418.0,
+   "u": {
+    "first_name": "Marco",
+    "id": 8496273290,
+    "username": "marconbvv"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -57842,6 +57859,7 @@
   "8456961549": "",
   "8473688449": "",
   "8478107854": "",
+  "8496273290": "marconbvv",
   "8508561320": "elpipitaa",
   "850964522": "illillo",
   "8512885155": "misteryxxxx",
@@ -58135,7 +58153,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170702234,
+ "ultimo_update": 170702236,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
