@@ -1030,6 +1030,11 @@
    "chat": -1003933737714,
    "il": "2026-11-22"
   },
+  "6015815361": {
+   "chat": -1003933737714,
+   "il": "2026-11-30",
+   "video": 0
+  },
   "6016474062": {
    "chat": -1003933737714,
    "il": "2026-11-23"
@@ -3375,13 +3380,7 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 15926,
-   "t": 1796048155.4417338
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 1733,
@@ -3425,18 +3424,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "6015815361": {
-   "chat": -1003933737714,
-   "t": 1796048154.0,
-   "u": {
-    "first_name": "lol20133",
-    "id": 6015815361,
-    "username": "hsjqjwjd"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -59223,7 +59211,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170702351,
+ "ultimo_update": 170702352,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
