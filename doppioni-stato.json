@@ -3380,7 +3380,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 15940,
+   "t": 1796060515.8129995
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 1737,
@@ -3428,7 +3434,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "1735254983": {
+   "chat": -1003933737714,
+   "t": 1796060515.0,
+   "u": {
+    "first_name": "fidelio",
+    "id": 1735254983,
+    "username": "fidelio00"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -58512,6 +58529,7 @@
   "1701623035": "",
   "1701668404": "isjshsjkdh",
   "1724208320": "a7777578",
+  "1735254983": "fidelio00",
   "1738432869": "",
   "1743347594": "hbtrko",
   "1746429127": "unknownservicesoneofakind",
@@ -59245,7 +59263,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170702364,
+ "ultimo_update": 170702365,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
