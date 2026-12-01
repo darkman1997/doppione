@@ -3385,7 +3385,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 15944,
+   "t": 1796110614.8165193
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 1737,
@@ -3437,7 +3443,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "1883108458": {
+   "chat": -1003933737714,
+   "t": 1796110614.0,
+   "u": {
+    "first_name": "Loves",
+    "id": 1883108458,
+    "username": "lovesgrey69"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -58539,6 +58556,7 @@
   "1856647975": "hajahdnd",
   "1857583450": "giokush",
   "1869704433": "istiaqshahin",
+  "1883108458": "lovesgrey69",
   "190396201": "tmac01",
   "1919741550": "axelfg29",
   "1920069592": "eioooop",
@@ -59256,7 +59274,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170702376,
+ "ultimo_update": 170702377,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
