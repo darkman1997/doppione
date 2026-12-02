@@ -3450,7 +3450,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 17441,
+   "t": 1796180499.0123734
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2180,
@@ -3502,7 +3508,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "9195342382": {
+   "chat": -1003933737714,
+   "t": 1796180498.0,
+   "u": {
+    "first_name": "non",
+    "id": 9195342382,
+    "username": "cazzonesoi"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -73652,6 +73669,7 @@
   "9187835587": "",
   "9189592429": "poandr",
   "9193788017": "",
+  "9195342382": "cazzonesoi",
   "9195417656": "cotechinoa",
   "9198088597": "lucaasroma192",
   "9204350492": "",
@@ -73704,7 +73722,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170703860,
+ "ultimo_update": 170703861,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
