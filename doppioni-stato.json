@@ -3718,8 +3718,8 @@
  "benvenuti_da_cancellare": [
   {
    "chat": -1003933737714,
-   "mid": 18263,
-   "t": 1796234821.5949473
+   "mid": 18266,
+   "t": 1796235325.6932986
   }
  ],
  "cancella_foto": false,
@@ -3773,7 +3773,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "731090021": {
+   "chat": -1003933737714,
+   "t": 1796235324.0,
+   "u": {
+    "first_name": "ツERRØR",
+    "id": 731090021,
+    "username": "krxkxdil3"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -78438,6 +78449,7 @@
   "729901514": "andrea_16_0",
   "729976137": "giovanni1859",
   "7300769389": "uni59090",
+  "731090021": "krxkxdil3",
   "734312197": "aresz9",
   "7344134064": "angelbsx",
   "734868382": "piparodado",
@@ -78953,7 +78965,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170704614,
+ "ultimo_update": 170704616,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
