@@ -1553,6 +1553,11 @@
    "chat": -1003933737714,
    "il": "2026-11-18"
   },
+  "731090021": {
+   "chat": -1003933737714,
+   "il": "2026-12-02",
+   "video": 0
+  },
   "734312197": {
    "chat": -1003933737714,
    "il": "2026-11-23"
@@ -3715,13 +3720,7 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 18266,
-   "t": 1796235325.6932986
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2473,
@@ -3773,18 +3772,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "731090021": {
-   "chat": -1003933737714,
-   "t": 1796235324.0,
-   "u": {
-    "first_name": "ツERRØR",
-    "id": 731090021,
-    "username": "krxkxdil3"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -78965,7 +78953,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170704616,
+ "ultimo_update": 170704617,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
