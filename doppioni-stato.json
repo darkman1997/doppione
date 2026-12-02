@@ -3980,7 +3980,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 18871,
+   "t": 1796253764.9205716
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2720,
@@ -4032,7 +4038,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "8210553266": {
+   "chat": -1003933737714,
+   "t": 1796253764.0,
+   "u": {
+    "first_name": "SpiderBack",
+    "id": 8210553266,
+    "username": "spiderinodelquartiere"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -81538,6 +81555,7 @@
   "8208736992": "",
   "8208791187": "anonimo8039",
   "8210073768": "giorgiooooo0",
+  "8210553266": "spiderinodelquartiere",
   "8211416049": "mc14901",
   "8218778982": "ondabl",
   "8225476138": "",
@@ -81956,7 +81974,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705162,
+ "ultimo_update": 170705163,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
