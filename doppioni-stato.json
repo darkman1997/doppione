@@ -2814,6 +2814,11 @@
    "chat": -1003933737714,
    "il": "2026-11-22"
   },
+  "8576603161": {
+   "chat": -1003933737714,
+   "il": "2026-12-03",
+   "video": 0
+  },
   "8581517325": {
    "chat": -1003933737714,
    "il": "2026-11-18"
@@ -4145,13 +4150,7 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 19197,
-   "t": 1796317508.1388931
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2854,
@@ -4207,18 +4206,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "8576603161": {
-   "chat": -1003933737714,
-   "t": 1796317507.0,
-   "u": {
-    "first_name": "Mario",
-    "id": 8576603161,
-    "username": "mario_rino"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -83497,7 +83485,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705458,
+ "ultimo_update": 170705459,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
