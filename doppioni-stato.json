@@ -4025,7 +4025,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 18905,
+   "t": 1796265232.8777385
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2720,
@@ -4081,7 +4087,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "8058251701": {
+   "chat": -1003933737714,
+   "t": 1796265232.0,
+   "u": {
+    "first_name": "Frank",
+    "id": 8058251701,
+    "username": "frank88506"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -81667,6 +81684,7 @@
   "8039416775": "danielettttt",
   "804078499": "",
   "805117954": "shahahahabx",
+  "8058251701": "frank88506",
   "8061693435": "alessioo103",
   "806316591": "nico8382",
   "806663452": "cr0c0d1n0",
@@ -82115,7 +82133,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705189,
+ "ultimo_update": 170705190,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
