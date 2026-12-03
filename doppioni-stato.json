@@ -4080,7 +4080,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 18988,
+   "t": 1796299277.6798894
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2736,
@@ -4136,7 +4142,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "9293597916": {
+   "chat": -1003933737714,
+   "t": 1796299276.0,
+   "u": {
+    "first_name": "Dddd",
+    "id": 9293597916,
+    "username": "dds55x"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -82636,6 +82653,7 @@
   "92872462": "",
   "9289468618": "",
   "9293597731": "alber1234456",
+  "9293597916": "dds55x",
   "9295760135": "white644",
   "9295876952": "rtrefgnj",
   "929649861": "lele80lele",
@@ -82659,7 +82677,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705261,
+ "ultimo_update": 170705262,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
