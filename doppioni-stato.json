@@ -3103,6 +3103,11 @@
    "chat": -1003933737714,
    "il": "2026-11-22"
   },
+  "881299791": {
+   "chat": -1003933737714,
+   "il": "2026-12-03",
+   "video": 0
+  },
   "8813441852": {
    "chat": -1003933737714,
    "il": "2026-12-02",
@@ -4045,13 +4050,7 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 18945,
-   "t": 1796282846.1150613
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2733,
@@ -4107,18 +4106,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "881299791": {
-   "chat": -1003933737714,
-   "t": 1796282845.0,
-   "u": {
-    "first_name": "amumu",
-    "id": 881299791,
-    "username": "amumu426"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -82369,7 +82357,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705226,
+ "ultimo_update": 170705227,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
