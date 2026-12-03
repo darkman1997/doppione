@@ -9,7 +9,24 @@
   ]
  },
  "attivo": true,
- "avvisi_doppioni": {},
+ "avvisi_doppioni": {
+  "-1003933737714:8624910020": {
+   "chat": -1003933737714,
+   "chi": "8624910020",
+   "inviati_scartati": 0,
+   "mid": null,
+   "primo_dup": 1796336796.9402528,
+   "scadenza_del": 0.0,
+   "scartati": 1,
+   "u": {
+    "first_name": "nobody",
+    "id": 8624910020,
+    "username": "YamileLamal"
+   },
+   "ultimo_dup": 1796336796.9402528,
+   "ultimo_invio": 0.0
+  }
+ },
  "bannati": {
   "1000450803": {
    "chat": -1003933737714,
@@ -2913,11 +2930,6 @@
    "il": "2026-11-28",
    "video": 0
   },
-  "8624910020": {
-   "chat": -1003933737714,
-   "il": "2026-12-02",
-   "video": 0
-  },
   "8627295139": {
    "chat": -1003933737714,
    "il": "2026-12-02",
@@ -4180,10 +4192,16 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 19465,
+   "t": 1796336670.7596273
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
- "cancellati": 2940,
+ "cancellati": 2941,
  "chats": {
   "-1003933737714": {
    "tipo": "supergroup",
@@ -4236,7 +4254,19 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "8624910020": {
+   "chat": -1003933737714,
+   "t": 1796336670.0,
+   "u": {
+    "first_name": "nobody",
+    "id": 8624910020,
+    "username": "YamileLamal"
+   },
+   "ultimo_msg": 1796336795.0,
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -85724,7 +85754,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705715,
+ "ultimo_update": 170705718,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
