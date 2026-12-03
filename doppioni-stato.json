@@ -15,6 +15,11 @@
    "chat": -1003933737714,
    "il": "2026-11-22"
   },
+  "1001936308": {
+   "chat": -1003933737714,
+   "il": "2026-12-02",
+   "video": 0
+  },
   "1008313978": {
    "chat": -1003933737714,
    "il": "2026-12-02",
@@ -4005,18 +4010,7 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 18890,
-   "t": 1796255433.1534166
-  },
-  {
-   "chat": -1003933737714,
-   "mid": 18892,
-   "t": 1796255460.477409
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2720,
@@ -4068,18 +4062,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "1001936308": {
-   "chat": -1003933737714,
-   "t": 1796255460.0,
-   "u": {
-    "first_name": "Giacomo",
-    "id": 1001936308,
-    "username": "glom98"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -82110,7 +82093,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705180,
+ "ultimo_update": 170705181,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
