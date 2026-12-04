@@ -4258,13 +4258,7 @@
   }
  },
  "coda_cancellazioni": [],
- "coda_inoltro": [
-  {
-   "d": 8391660022,
-   "f": -1003933737714,
-   "m": 19714
-  }
- ],
+ "coda_inoltro": [],
  "esclusi": {
   "1019334532": "trrrrrre8",
   "1363446568": "jomaster05",
