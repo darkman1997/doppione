@@ -4190,7 +4190,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 19518,
+   "t": 1796375116.6362753
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2964,
@@ -4246,7 +4252,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "1222307882": {
+   "chat": -1003933737714,
+   "t": 1796375115.0,
+   "u": {
+    "first_name": "boh",
+    "id": 1222307882,
+    "username": "idkkk1610"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -85067,6 +85084,7 @@
   "1195715521": "wolly224",
   "1201863514": "",
   "1216604731": "cosky20",
+  "1222307882": "idkkk1610",
   "1232874472": "anoimos",
   "1238302408": "martino2380",
   "1268090281": "bibbo80",
@@ -86000,7 +86018,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705765,
+ "ultimo_update": 170705766,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
