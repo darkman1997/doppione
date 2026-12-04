@@ -4225,13 +4225,7 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 21369,
-   "t": 1796420713.6716838
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 3765,
@@ -4274,18 +4268,7 @@
   }
  },
  "coda_cancellazioni": [],
- "coda_inoltro": [
-  {
-   "d": -1004325315199,
-   "f": -1003933737714,
-   "m": 21367
-  },
-  {
-   "d": 8391660022,
-   "f": -1003933737714,
-   "m": 21367
-  }
- ],
+ "coda_inoltro": [],
  "esclusi": {
   "1019334532": "trrrrrre8",
   "1363446568": "jomaster05",
