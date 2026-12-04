@@ -2211,6 +2211,11 @@
    "chat": -1003933737714,
    "il": "2026-11-20"
   },
+  "8034650326": {
+   "chat": -1003933737714,
+   "il": "2026-12-04",
+   "video": 0
+  },
   "8037735272": {
    "chat": -1003933737714,
    "il": "2026-11-28",
@@ -4185,13 +4190,7 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 19515,
-   "t": 1796350051.9310427
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 2964,
@@ -4247,18 +4246,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "8034650326": {
-   "chat": -1003933737714,
-   "t": 1796350051.0,
-   "u": {
-    "first_name": "Daniel",
-    "id": 8034650326,
-    "username": "ZuZZuR"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -86012,7 +86000,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170705764,
+ "ultimo_update": 170705765,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
