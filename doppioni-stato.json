@@ -4220,7 +4220,13 @@
    "il": "2026-11-21"
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 20620,
+   "t": 1796415535.5996163
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 3431,
@@ -4276,7 +4282,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "9256410776": {
+   "chat": -1003933737714,
+   "t": 1796415535.0,
+   "u": {
+    "first_name": "Dudi",
+    "id": 9256410776,
+    "username": "vrufbsj"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -94335,7 +94352,7 @@
   "minuti": 10,
   "video": 500
  },
- "ultimo_update": 170706853,
+ "ultimo_update": 170706854,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
