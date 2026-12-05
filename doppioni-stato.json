@@ -25,6 +25,11 @@
    "il": "2026-11-30",
    "video": 0
   },
+  "5357512160": {
+   "chat": -1003933737714,
+   "il": "2026-12-05",
+   "video": 0
+  },
   "5712052083": {
    "chat": -1003933737714,
    "il": "2026-12-02",
@@ -76,13 +81,7 @@
    "video": 0
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 21944,
-   "t": 1796483488.9916875
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 3963,
@@ -142,18 +141,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "5357512160": {
-   "chat": -1003933737714,
-   "t": 1796483488.0,
-   "u": {
-    "first_name": "pascal",
-    "id": 5357512160,
-    "username": "pascalggt"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -99105,7 +99093,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170708163,
+ "ultimo_update": 170708164,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
