@@ -76,7 +76,13 @@
    "video": 0
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 21944,
+   "t": 1796483488.9916875
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 3963,
@@ -136,7 +142,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "5357512160": {
+   "chat": -1003933737714,
+   "t": 1796483488.0,
+   "u": {
+    "first_name": "pascal",
+    "id": 5357512160,
+    "username": "pascalggt"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -98341,6 +98358,7 @@
   "531035088": "franzallo",
   "534170248": "mivenimumipistu",
   "5355707534": "orooro65",
+  "5357512160": "pascalggt",
   "5379060847": "benny_blanco_17",
   "53857595": "",
   "5414873151": "plutoplutone",
@@ -99087,7 +99105,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170708162,
+ "ultimo_update": 170708163,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
