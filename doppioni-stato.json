@@ -4295,7 +4295,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "1118410394": {
+   "chat": -1003933737714,
+   "t": 1796433578.0,
+   "u": {
+    "first_name": "Andrea",
+    "id": 1118410394,
+    "username": "andreafox91"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -99182,6 +99193,7 @@
   "1104627250": "flipper5578",
   "1105283319": "mangossauce",
   "1111095986": "na199313",
+  "1118410394": "andreafox91",
   "1120799038": "smat221",
   "1131717995": "percar66",
   "1140713159": "marck99z",
@@ -100143,7 +100155,7 @@
   "minuti": 10,
   "video": 500
  },
- "ultimo_update": 170707621,
+ "ultimo_update": 170707622,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
