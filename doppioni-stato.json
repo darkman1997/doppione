@@ -346,7 +346,18 @@
    "video": 5
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 23517,
+   "t": 1796578735.8138268
+  },
+  {
+   "chat": -1003933737714,
+   "mid": 23519,
+   "t": 1796578746.1858885
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 4704,
@@ -374,6 +385,10 @@
   "777806682": {
    "tipo": "private",
    "titolo": "A"
+  },
+  "7848468996": {
+   "tipo": "private",
+   "titolo": "E"
   },
   "8391660022": {
    "tipo": "private",
@@ -407,7 +422,28 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "254452350": {
+   "chat": -1003933737714,
+   "t": 1796578735.0,
+   "u": {
+    "first_name": "🙂",
+    "id": 254452350,
+    "username": "Sq1233"
+   },
+   "video": 0
+  },
+  "701238845": {
+   "chat": -1003933737714,
+   "t": 1796578745.0,
+   "u": {
+    "first_name": "🤩",
+    "id": 701238845,
+    "username": "straccm_ammo"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -107955,6 +107991,7 @@
   "7841194762": "casina1",
   "7844495792": "sonilboss",
   "7845312672": "mamamamaaaaag",
+  "7848468996": "eellee222",
   "7858727672": "teo0234",
   "786856974": "",
   "7884879078": "iicchino",
@@ -108463,7 +108500,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170709669,
+ "ultimo_update": 170709673,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
