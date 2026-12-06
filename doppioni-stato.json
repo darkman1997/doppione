@@ -110,6 +110,11 @@
    "il": "2026-12-06",
    "video": 0
   },
+  "249450937": {
+   "chat": -1003933737714,
+   "il": "2026-12-06",
+   "video": 0
+  },
   "251590349": {
    "chat": -1003933737714,
    "il": "2026-12-06",
@@ -591,7 +596,13 @@
    "video": 5
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 24959,
+   "t": 1796600161.967819
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 5473,
@@ -660,7 +671,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "8793014229": {
+   "chat": -1003933737714,
+   "t": 1796600161.0,
+   "u": {
+    "first_name": "L",
+    "id": 8793014229,
+    "username": "lolloisgibg"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -115584,6 +115606,7 @@
   "8785824893": "vinsdiablo",
   "8789230335": "ale_strazza",
   "8789978344": "",
+  "8793014229": "lolloisgibg",
   "8793742860": "ahajdkfdlowlwbr",
   "8795470180": "bull53nigga",
   "8795543773": "benzema252",
@@ -115839,7 +115862,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170711054,
+ "ultimo_update": 170711057,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
