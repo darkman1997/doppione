@@ -466,7 +466,13 @@
    "video": 5
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 24046,
+   "t": 1796586919.680199
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 5061,
@@ -535,7 +541,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "1152325214": {
+   "chat": -1003933737714,
+   "t": 1796586919.0,
+   "u": {
+    "first_name": "Gio04",
+    "id": 1152325214,
+    "username": "platus04"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -110000,7 +110017,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170710179,
+ "ultimo_update": 170710180,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
