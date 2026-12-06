@@ -11,6 +11,11 @@
  "attivo": true,
  "avvisi_doppioni": {},
  "bannati": {
+  "1068482385": {
+   "chat": -1003933737714,
+   "il": "2026-12-06",
+   "video": 0
+  },
   "1274438582": {
    "chat": -1003933737714,
    "il": "2026-11-18"
@@ -106,13 +111,7 @@
    "video": 0
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 22011,
-   "t": 1796556048.866627
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 4001,
@@ -172,18 +171,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "1068482385": {
-   "chat": -1003933737714,
-   "t": 1796556048.0,
-   "u": {
-    "first_name": "Gianmi",
-    "id": 1068482385,
-    "username": "Giammi1234"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -99436,7 +99424,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170708235,
+ "ultimo_update": 170708236,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
