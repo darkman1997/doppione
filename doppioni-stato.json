@@ -11,6 +11,11 @@
  "attivo": true,
  "avvisi_doppioni": {},
  "bannati": {
+  "1001936308": {
+   "chat": -1003933737714,
+   "il": "2026-12-06",
+   "video": 0
+  },
   "1003039678": {
    "chat": -1003933737714,
    "il": "2026-12-06",
@@ -240,6 +245,11 @@
    "il": "2026-12-05",
    "video": 49
   },
+  "8810641174": {
+   "chat": -1003933737714,
+   "il": "2026-12-06",
+   "video": 0
+  },
   "8823792105": {
    "chat": -1003933737714,
    "il": "2026-12-06",
@@ -321,18 +331,7 @@
    "video": 5
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 23500,
-   "t": 1796576230.3500772
-  },
-  {
-   "chat": -1003933737714,
-   "mid": 23504,
-   "t": 1796576412.3555179
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 4704,
@@ -393,28 +392,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "1001936308": {
-   "chat": -1003933737714,
-   "t": 1796576229.0,
-   "u": {
-    "first_name": "Giacomo",
-    "id": 1001936308,
-    "username": "glom98"
-   },
-   "video": 0
-  },
-  "8810641174": {
-   "chat": -1003933737714,
-   "t": 1796576411.0,
-   "u": {
-    "first_name": "Marco",
-    "id": 8810641174,
-    "username": "Marco1010108"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -108470,7 +108448,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170709661,
+ "ultimo_update": 170709663,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
