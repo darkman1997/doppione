@@ -85,19 +85,18 @@
    "il": "2026-12-05",
    "video": 57
   },
+  "9244866667": {
+   "chat": -1003933737714,
+   "il": "2026-12-06",
+   "video": 0
+  },
   "9245596385": {
    "chat": -1003933737714,
    "il": "2026-12-05",
    "video": 0
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 21986,
-   "t": 1796543004.8972025
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 3992,
@@ -157,18 +156,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "9244866667": {
-   "chat": -1003933737714,
-   "t": 1796543004.0,
-   "u": {
-    "first_name": "Ronny",
-    "id": 9244866667,
-    "username": "Ronny872628"
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
