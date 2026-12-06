@@ -86,7 +86,13 @@
    "video": 0
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 21983,
+   "t": 1796520116.8998451
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 3992,
@@ -146,7 +152,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "580132871": {
+   "chat": -1003933737714,
+   "t": 1796520116.0,
+   "u": {
+    "first_name": "V",
+    "id": 580132871,
+    "username": "KETTIV24"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -99156,7 +99173,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170708200,
+ "ultimo_update": 170708201,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
