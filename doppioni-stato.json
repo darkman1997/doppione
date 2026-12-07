@@ -744,9 +744,17 @@
    "tipo": "supergroup",
    "titolo": "Mio"
   },
+  "-1005655598254": {
+   "tipo": "supergroup",
+   "titolo": "Pdp"
+  },
   "-5358964797": {
    "tipo": "group",
    "titolo": "Mio"
+  },
+  "-5466290907": {
+   "tipo": "group",
+   "titolo": "video amatoriali"
   },
   "1466402124": {
    "tipo": "private",
@@ -119452,7 +119460,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170711664,
+ "ultimo_update": 170711669,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
