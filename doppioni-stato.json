@@ -691,7 +691,13 @@
    "video": 5
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 25025,
+   "t": 1796615094.918655
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 5476,
@@ -760,7 +766,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "841313245": {
+   "chat": -1003933737714,
+   "t": 1796615094.0,
+   "u": {
+    "first_name": "Nessuno",
+    "id": 841313245,
+    "username": "Tedguo"
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -115570,6 +115587,7 @@
   "8411891763": "vcagg2",
   "841224154": "bibi8802",
   "8412608578": "vanesecret23",
+  "841313245": "tedguo",
   "8418185482": "bicixckx",
   "8418629323": "bohhhhh1313",
   "8423002812": "anabisxeno",
@@ -115962,7 +115980,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170711104,
+ "ultimo_update": 170711105,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
