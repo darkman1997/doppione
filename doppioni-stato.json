@@ -535,6 +535,11 @@
    "il": "2026-12-06",
    "video": 0
   },
+  "8757817249": {
+   "chat": -1003933737714,
+   "il": "2026-12-07",
+   "video": 0
+  },
   "8793014229": {
    "chat": -1003933737714,
    "il": "2026-12-06",
@@ -706,13 +711,7 @@
    "video": 5
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 25033,
-   "t": 1796616587.2331762
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 5476,
@@ -781,18 +780,7 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {
-  "8757817249": {
-   "chat": -1003933737714,
-   "t": 1796616586.0,
-   "u": {
-    "first_name": "Giulio",
-    "id": 8757817249,
-    "username": null
-   },
-   "video": 0
-  }
- },
+ "in_attesa": {},
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -115996,7 +115984,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170711111,
+ "ultimo_update": 170711112,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
