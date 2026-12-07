@@ -749,11 +749,6 @@
    "cancella": false,
    "stato": "member"
   },
-  "-5358964797": {
-   "banna": false,
-   "cancella": false,
-   "stato": "left"
-  },
   "-5466290907": {
    "banna": false,
    "cancella": false,
@@ -775,10 +770,6 @@
   "-1005655598254": {
    "tipo": "supergroup",
    "titolo": "Pdp"
-  },
-  "-5358964797": {
-   "tipo": "group",
-   "titolo": "Mio"
   },
   "-5466290907": {
    "tipo": "group",
@@ -823,6 +814,9 @@
  },
  "coda_cancellazioni": [],
  "coda_inoltro": [],
+ "dest_mio_configurata": true,
+ "dest_mio_configurata_v2": true,
+ "dest_mio_configurata_v3": true,
  "esclusi": {
   "1019334532": "trrrrrre8",
   "1363446568": "jomaster05",
@@ -838,11 +832,12 @@
  "foto_cancellate": 237,
  "in_attesa": {},
  "inoltra_a": [
-  -1004325315199,
-  8391660022,
-  -5358964797
+  -1004325315199
  ],
- "inoltra_esclusi": [],
+ "inoltra_esclusi": [
+  "8391660022",
+  "-5358964797"
+ ],
  "meta_visti": {
   "0": [
    {
@@ -119849,7 +119844,7 @@
   "video": 500
  },
  "solo_inoltro": [],
- "ultimo_update": 170711716,
+ "ultimo_update": 170711719,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
