@@ -671,13 +671,7 @@
    "video": 5
   }
  },
- "benvenuti_da_cancellare": [
-  {
-   "chat": -1003933737714,
-   "mid": 25009,
-   "t": 1796609373.5879085
-  }
- ],
+ "benvenuti_da_cancellare": [],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 5476,
@@ -115948,7 +115942,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170711095,
+ "ultimo_update": 170711096,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
