@@ -425,6 +425,11 @@
    "il": "2026-12-07",
    "video": 0
   },
+  "8078770103": {
+   "chat": -1003933737714,
+   "il": "2026-12-07",
+   "video": 0
+  },
   "8091174746": {
    "chat": -1003933737714,
    "il": "2026-12-06",
@@ -701,7 +706,13 @@
    "video": 5
   }
  },
- "benvenuti_da_cancellare": [],
+ "benvenuti_da_cancellare": [
+  {
+   "chat": -1003933737714,
+   "mid": 25033,
+   "t": 1796616587.2331762
+  }
+ ],
  "cancella_foto": false,
  "cancella_servizio": false,
  "cancellati": 5476,
@@ -770,7 +781,18 @@
   "9186281182": "cancelladoppionibot"
  },
  "foto_cancellate": 237,
- "in_attesa": {},
+ "in_attesa": {
+  "8757817249": {
+   "chat": -1003933737714,
+   "t": 1796616586.0,
+   "u": {
+    "first_name": "Giulio",
+    "id": 8757817249,
+    "username": null
+   },
+   "video": 0
+  }
+ },
  "inoltra_a": [
   -1004325315199,
   8391660022
@@ -115698,6 +115720,7 @@
   "8750443483": "luca_tuttoniente",
   "8753496927": "petahh_07",
   "8755139479": "imolese76",
+  "8757817249": "",
   "8759588763": "lilaz999",
   "8765773805": "",
   "8766084845": "thousanddaughter",
@@ -115973,7 +115996,7 @@
   "minuti": 5,
   "video": 500
  },
- "ultimo_update": 170711108,
+ "ultimo_update": 170711111,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
