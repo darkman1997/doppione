@@ -1,30 +1,7 @@
 {
  "admin": {
-  "-1002795329130": [
-   835546176,
-   7299709325
-  ],
   "-1004325315199": [
    8798296477
-  ],
-  "-1005655598254": [
-   7984620190
-  ],
-  "-1005953335102": [
-   9141934989
-  ],
-  "-1005958997097": [
-   9023783980
-  ],
-  "-1006020541030": [
-   1352792705
-  ],
-  "-1006085572287": [
-   6800150103,
-   7525330600
-  ],
-  "-5466290907": [
-   8078359074
   ]
  },
  "attivo": true,
@@ -752,42 +729,7 @@
  },
  "benvenuti_da_cancellare": [],
  "bot_ruolo": {
-  "-1002795329130": {
-   "banna": false,
-   "cancella": false,
-   "stato": "member"
-  },
   "-1004325315199": {
-   "banna": false,
-   "cancella": false,
-   "stato": "member"
-  },
-  "-1005655598254": {
-   "banna": false,
-   "cancella": false,
-   "stato": "member"
-  },
-  "-1005953335102": {
-   "banna": false,
-   "cancella": false,
-   "stato": "member"
-  },
-  "-1005958997097": {
-   "banna": false,
-   "cancella": false,
-   "stato": "member"
-  },
-  "-1006020541030": {
-   "banna": false,
-   "cancella": false,
-   "stato": "member"
-  },
-  "-1006085572287": {
-   "banna": false,
-   "cancella": false,
-   "stato": "member"
-  },
-  "-5466290907": {
    "banna": false,
    "cancella": false,
    "stato": "member"
@@ -797,37 +739,9 @@
  "cancella_servizio": false,
  "cancellati": 5710,
  "chats": {
-  "-1002795329130": {
-   "tipo": "supergroup",
-   "titolo": "Vip mondiali🌍"
-  },
   "-1004325315199": {
    "tipo": "supergroup",
    "titolo": "Mio"
-  },
-  "-1005655598254": {
-   "tipo": "supergroup",
-   "titolo": "Porno"
-  },
-  "-1005953335102": {
-   "tipo": "supergroup",
-   "titolo": "onlynaples"
-  },
-  "-1005958997097": {
-   "tipo": "supergroup",
-   "titolo": "Signore in mostra"
-  },
-  "-1006020541030": {
-   "tipo": "supergroup",
-   "titolo": "Creeps/Spy"
-  },
-  "-1006085572287": {
-   "tipo": "supergroup",
-   "titolo": "No limits 🔞🔥"
-  },
-  "-5466290907": {
-   "tipo": "group",
-   "titolo": "video amatoriali"
   },
   "1466402124": {
    "tipo": "private",
@@ -888,7 +802,14 @@
   "9186281182": "cancelladoppionibot"
  },
  "fonti_escluse": [
-  "-1003933737714"
+  "-1003933737714",
+  "-1002795329130",
+  "-1005655598254",
+  "-1005953335102",
+  "-1005958997097",
+  "-1006020541030",
+  "-1006085572287",
+  "-5466290907"
  ],
  "foto_cancellate": 237,
  "in_attesa": {},
@@ -132081,6 +132002,7 @@
   "360160172": "david_sky9",
   "455046578": "idtb0",
   "467112843": "fabrsp",
+  "475239494": "deathstranding22",
   "5055845701": "miikamolly",
   "5127642510": "pietro428",
   "5244174573": "dcg48",
@@ -132097,8 +132019,10 @@
   "6270509577": "orli99",
   "6279361": "markopot",
   "6430353227": "zzz797zzz",
+  "6467469868": "",
   "6537577081": "samoa62",
   "6622420001": "lazarsept",
+  "6812029705": "",
   "6888807725": "p_d_98",
   "6932193808": "ab3cehsinwe",
   "7016678640": "mechanix6",
@@ -133479,6 +133403,7 @@
   "8761632206": "",
   "8761876087": "",
   "8761890925": "paznsak",
+  "8761946224": "",
   "8762187683": "callmepose01",
   "8762215019": "",
   "8762333453": "giuseppemusic01",
@@ -134313,6 +134238,7 @@
   "9171112916": "",
   "9173119868": "kalball",
   "9173260702": "t0mm101t",
+  "9173548560": "",
   "9173851032": "",
   "9174410772": "boccacciogr",
   "9175118536": "",
@@ -134623,7 +134549,7 @@
   "video": 500
  },
  "solo_inoltro": [],
- "ultimo_update": 170724792,
+ "ultimo_update": 170724810,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
