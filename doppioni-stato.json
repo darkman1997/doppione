@@ -136192,16 +136192,19 @@
   "1187590961": "siimonee88",
   "1222307882": "idkkk1610",
   "1238401782": "forzanapoli197986",
+  "1243835502": "porcodiocanebastard",
   "1247479354": "dawwof",
   "124789247": "fra1699",
   "1326358056": "lacoche",
   "1473997243": "ma_19_87",
+  "1501213502": "sconosciuto91",
   "1756116983": "pom_2021",
   "1766331682": "keine_angaben",
   "1848316408": "samsaradeabbw",
   "1953516306": "asmodeus2205",
   "1968592750": "",
   "199636432": "zunza",
+  "2060882532": "magistervaldo",
   "288189562": "visionquattro",
   "297535156": "alidigabbiano24",
   "360160172": "david_sky9",
@@ -136234,6 +136237,7 @@
   "6537577081": "samoa62",
   "6622420001": "lazarsept",
   "6812029705": "",
+  "6855019": "boccale33",
   "6888807725": "p_d_98",
   "6932193808": "ab3cehsinwe",
   "7016678640": "mechanix6",
@@ -136241,6 +136245,7 @@
   "7313445044": "username11e",
   "7374328308": "ale231205",
   "739582855": "av00nxxx",
+  "760612898": "fabiuz0",
   "7606837894": "eternal_light01",
   "7609480853": "lucano1982",
   "7609739815": "ststta",
@@ -138767,6 +138772,25 @@
  "scambi_attesa": {},
  "scambi_avviso": {},
  "scambi_inviati": {
+  "1003194040": {
+   "chiavi": [
+    "n:10c238394faf41c285fdcc413fbf2817mp4|12768880|62",
+    "u:AgADOSAAAjLtiFA",
+    "n:1223986640904b543182e7486c6b63f86505f665mp4|12553695|58",
+    "u:AgAD1hwAAvFR4VM",
+    "n:14969845110767355595mov|11082908|120",
+    "u:AgADlBcAAhpxUVM",
+    "n:16blondie2mp4|6555022|64",
+    "u:AgAD2wYAAjj84EQ"
+   ],
+   "mids": [
+    "-1004325315199:340",
+    "-1004325315199:863",
+    "-1004325315199:475",
+    "-1004325315199:754"
+   ],
+   "tot": 4
+  },
   "8798296477": {
    "chiavi": [
     "n:10c238394faf41c285fdcc413fbf2817mp4|12768880|62",
@@ -138791,6 +138815,10 @@
   }
  },
  "scambi_inviati_oggi": {
+  "1003194040": {
+   "d": "2026-12-11",
+   "n": 4
+  },
   "8798296477": {
    "d": "2026-12-11",
    "n": 5
@@ -138798,12 +138826,34 @@
  },
  "scambi_notifica_mezzanotte": {},
  "scambi_oggi": {
+  "1003194040": {
+   "d": "2026-12-11",
+   "n": 4
+  },
   "8798296477": {
    "d": "2026-12-11",
    "n": 5
   }
  },
  "scambi_ricevuti": {
+  "1003194040": [
+   "u:AgAD5RoAAj9UaVE",
+   "t:AQAD5RoAAj9UaVFy",
+   "d:2941846|15|464x848",
+   "s:2941846|15",
+   "u:AgADHiAAAkPr2VA",
+   "t:AQADHiAAAkPr2VBy",
+   "d:8131996|89|352x640",
+   "s:8131996|89",
+   "u:AgADVR8AAjvX0FE",
+   "t:AQADVR8AAjvX0FFy",
+   "d:225484481|859|1280x720",
+   "s:225484481|859",
+   "u:AgADXyIAAqgTwVA",
+   "t:AQADXyIAAqgTwVBy",
+   "d:34714442|95|884x1920",
+   "s:34714442|95"
+  ],
   "8798296477": [
    "u:AgADQiIAAoUU0FA",
    "t:AQADQiIAAoUU0FBy",
@@ -138830,7 +138880,7 @@
   ]
  },
  "solo_inoltro": [],
- "ultimo_update": 170724875,
+ "ultimo_update": 170724943,
  "video_pregressi": {
   "-1003933737714:1094122052": {
    "il": "2026-11-28",
