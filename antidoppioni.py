@@ -2142,6 +2142,7 @@ def recupero(s: dict) -> None:
 COMANDI_MENU = [
     {"command": "menu", "description": "Apri il pannello di controllo"},
     {"command": "stato", "description": "Memoria video, pronti in Mio e scambi"},
+    {"command": "sbannatutti", "description": "Sblocca tutti gli utenti bannati dal bot"},
 ]
 
 
@@ -2709,9 +2710,24 @@ def comandi(msg: dict, s: dict) -> None:
     chat = msg.get("chat") or {}
     chat_id = chat.get("id")
     is_privata = chat.get("type") == "private"
+    caller_id = (msg.get("from") or {}).get("id") or chat_id
+    cmd_rapido = testo.split()[0].split("@")[0].lower() if testo.startswith("/") else ""
+    if cmd_rapido in ("/sbannatutti", "/sbloccatutti", "/sbanna", "/annulla"):
+        # Solo proprietari/gestori: mai utenti normali (in privato vale la
+        # cache proprietari, cosi' chi e' stato bannato dal gruppo puo'
+        # comunque sbloccarsi da qui).
+        if not _e_gestore_comando(chat, caller_id, s, msg):
+            return
+        if cmd_rapido == "/annulla":
+            if s.get("sblocco_tutti"):
+                s.pop("sblocco_tutti", None)
+                salva(s)
+                tg("sendMessage", chat_id=chat_id, text="🔓 Sblocco fermato ✅")
+            return
+        _esegui_sbanna_tutti(chat, chat_id, s)
+        return
     if not is_privata:
         return
-    caller_id = (msg.get("from") or {}).get("id") or chat_id
     e_owner = _e_proprietario_privato(caller_id, s)
     low = testo.lower()
 
@@ -2764,7 +2780,8 @@ def comandi(msg: dict, s: dict) -> None:
                   "• Chiunque può usare /start e inviare video in privato: il bot ricambia 1:1 da <b>Mio</b> senza ripetizioni e inoltra su <b>Mio</b> solo i video nuovi.\n\n"
                   "<b>Comandi principali:</b>\n"
                   "/menu — pannello rapido\n"
-                  "/stato — memoria video, pronti in Mio e scambi"),
+                  "/stato — memoria video, pronti in Mio e scambi\n"
+                  "/sbannatutti — sblocca tutti gli utenti bannati dal bot (anche in gruppo)"),
             parse_mode="HTML",
             reply_markup=json.dumps(tastiera_privata()),
         )
@@ -3100,6 +3117,16 @@ def _proprietari_privati(s: dict) -> set[str]:
     for cid, info in (s.get("chats") or {}).items():
         if _e_nome_destinazione((info or {}).get("titolo") or "") and str(cid) not in dest_cids:
             dest_cids.append(str(cid))
+    # Chi era gia' proprietario resta tale anche se non e' piu' admin live
+    # della destinazione (es. bannato dal gruppo Mio dalla regola video):
+    # senza questo, /sbannatutti in privato non lo riconoscerebbe piu'.
+    for uid in (s.get("proprietari") or []):
+        if str(uid).isdigit() and int(uid) != bot_id:
+            trusted.add(str(uid))
+    for cid in dest_cids:
+        for uid in ((s.get("admin") or {}).get(cid) or []):
+            if uid and uid != bot_id:
+                trusted.add(str(uid))
     trovati_live = set()
     for cid in dest_cids:
         admins = (s.get("admin") or {}).get(cid)
@@ -3118,12 +3145,10 @@ def _proprietari_privati(s: dict) -> set[str]:
             if uid and uid != bot_id:
                 trovati_live.add(str(uid))
                 trusted.add(str(uid))
-    if trovati_live:
-        s["proprietari"] = sorted(trovati_live | {x for x in (trusted - trovati_live)})
-    else:
-        for uid in (s.get("proprietari") or []):
-            if str(uid).isdigit() and int(uid) != bot_id:
-                trusted.add(str(uid))
+    if trusted:
+        # La cache proprietari si allarga soltanto, non si restringe mai:
+        # un ban o un cambio admin live non deve chiudere fuori il padrone.
+        s["proprietari"] = sorted(trusted)
     return trusted
 
 
@@ -3146,17 +3171,32 @@ def _proprietari_noti(s: dict) -> set[str]:
 
 
 def _e_gestore_comando(chat: dict, user_id, s: dict, msg: dict | None = None) -> bool:
+    """True solo per proprietari noti o admin veri del gruppo (mai utenti normali)."""
     if (chat or {}).get("type") == "private":
         return _e_proprietario_privato(user_id, s)
     chat_id = (chat or {}).get("id")
-    if _bot_e_moderatore(chat_id, s):
-        return _e_admin(chat, user_id, s, msg)
-    if _e_destinazione_inoltro(chat_id, s) or _e_nome_destinazione((chat or {}).get("title") or ""):
-        return _e_admin(chat, user_id, s, msg)
-    trusted = _proprietari_noti(s)
-    if trusted:
-        return bool(user_id and str(user_id) in trusted)
-    return _e_admin(chat, user_id, s, msg)
+    if msg:
+        sender_chat = msg.get("sender_chat") or {}
+        if sender_chat.get("id") and str(sender_chat.get("id")) == str(chat_id or ""):
+            return True  # admin anonimo del gruppo (garantito da Telegram)
+    if user_id == 1087968824:  # GroupAnonymousBot
+        return True
+    if not user_id:
+        return False
+    if str(user_id) in _proprietari_noti(s):
+        return True
+    admins = (s.get("admin") or {}).get(str(chat_id))
+    if admins is None and chat_id:
+        try:
+            ris = tg("getChatAdministrators", chat_id=int(chat_id))
+            admins = [
+                (m.get("user") or {}).get("id") for m in ris.get("result", [])
+                if (m.get("user") or {}).get("id")
+            ]
+            s.setdefault("admin", {})[str(chat_id)] = admins
+        except Exception:
+            return False
+    return bool(admins) and user_id in admins
 
 
 def _e_nome_destinazione(titolo: str) -> bool:
