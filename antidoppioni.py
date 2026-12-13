@@ -51,7 +51,7 @@ TG = "https://api.telegram.org/bot{}/{}"
 TG_FILE = "https://api.telegram.org/file/bot{}/{}"
 TTL_GIORNI = 60  # usato solo per video_pregressi temporanei; visti e meta_visti non scadono mai
 META_BUCKET_MAX = 2500
-SCAMBIO_MAX_GIORNO = 500
+SCAMBIO_MAX_GIORNO = 1000
 DESTINAZIONE_MIO_ID = -1004325315199
 ARRETRATO_MAX = 900  # secondi: messaggi piu vecchi vengono ignorati (niente ondate di arretrato)
 RECUPERO_MAX_GIRO = 90  # quanti video vecchi ricopiare al massimo in un giro
@@ -1818,7 +1818,7 @@ _MEZZANOTTE_RIPRESA = 0.0
 
 
 def processa_notifiche_mezzanotte(s: dict) -> None:
-    """Invia l'avviso di reset a mezzanotte solo a chi ha inviato 500 video nella giornata precedente."""
+    """Invia l'avviso di reset a mezzanotte solo a chi ha raggiunto il limite giornaliero nella giornata precedente."""
     global _MEZZANOTTE_RIPRESA
     if time.time() < _MEZZANOTTE_RIPRESA:
         return
