@@ -299,7 +299,31 @@ def _importa_copia_video_stato(s: dict) -> int:
     return nuovi
 
 
-def salva(s: dict) -> None:
+SALVA_OGNI_SEC = 20.0  # durante il ciclo lo stato su disco si aggiorna al massimo ogni ~20 s
+PULIZIA_OGNI_SEC = 3600.0  # le scansioni di pulizia complete non servono a ogni salvataggio
+_ULTIMO_SALVATAGGIO = 0.0
+_ULTIMA_PULIZIA_STATO = 0.0
+
+
+def salva(s: dict, forza: bool = False) -> bool:
+    """Scrive lo stato su disco, ma non a ogni giro: lo stato vero vive in memoria.
+
+    Con forza=True (uscita, --pulisci) scrive sempre. Ritorna True se ha scritto.
+    """
+    global _ULTIMO_SALVATAGGIO, _ULTIMA_PULIZIA_STATO
+    adesso = time.time()
+    if not forza and adesso - _ULTIMO_SALVATAGGIO < SALVA_OGNI_SEC:
+        return False
+    if forza or adesso - _ULTIMA_PULIZIA_STATO >= PULIZIA_OGNI_SEC:
+        _pulisci_stato(s)
+        _ULTIMA_PULIZIA_STATO = adesso
+    with open(STATO, "w", encoding="utf-8") as f:
+        json.dump(s, f, ensure_ascii=False, separators=(",", ":"))
+    _ULTIMO_SALVATAGGIO = adesso
+    return True
+
+
+def _pulisci_stato(s: dict) -> None:
     limite_preg = date.today().toordinal() - TTL_GIORNI
     oggi = date.today().isoformat()
     visti = s.get("visti") or {}
@@ -329,8 +353,6 @@ def salva(s: dict) -> None:
             for uk in list(mappa_g):
                 if not isinstance(mappa_g[uk], dict) or mappa_g[uk].get("d") != oggi_it:
                     mappa_g.pop(uk, None)
-    with open(STATO, "w", encoding="utf-8") as f:
-        json.dump(s, f, ensure_ascii=False, indent=1, sort_keys=True)
 
 
 # --------------------------------------------------------------------------
@@ -804,6 +826,31 @@ def _confronta_firme(f1: dict, f2: dict) -> tuple[float, float, int, int, float]
     return cos_y, mad_y, ah_dist, dh_dist, col_mad
 
 
+def _doppione_forte_senza_firma(v: dict, s: dict) -> str | None:
+    """Regola forte che non richiede la thumbnail: stessa durata e risoluzione,
+    dimensione quasi identica (la stessa soglia della regola 3 di trova_quasi_doppione,
+    che la firma visiva non puo smentire oltre i 1024 byte gia accettati li).
+
+    Non usa il nome file: un nome uguale puo essere smentito dalla firma
+    (chiaramente_diversi), quindi quel controllo resta dopo il download.
+    """
+    durata = int(v.get("durata") or 0)
+    dim = int(v.get("dim") or 0)
+    w = int(v.get("w") or 0)
+    h = int(v.get("h") or 0)
+    if durata < 5 or dim <= 0 or w <= 0 or h <= 0:
+        return None
+    for prec in (s.get("meta_visti") or {}).get(str(durata)) or []:
+        if int(prec.get("dur") or 0) != durata:
+            continue
+        if int(prec.get("w") or 0) != w or int(prec.get("h") or 0) != h:
+            continue
+        b_prec = int(prec.get("b") or 0)
+        if b_prec > 0 and abs(dim - b_prec) <= 1024:
+            return "quasi:size:{}".format(durata)
+    return None
+
+
 def trova_quasi_doppione(v: dict, s: dict, firma: dict | None = None) -> str | None:
     """Rileva copie inoltrate vs caricate direttamente (anche con peso/risoluzione/durata diversi)."""
     durata = int(v.get("durata") or 0)
@@ -1271,6 +1318,8 @@ def gestisci_privato(msg: dict, s: dict) -> None:
     doppio = next((k for k in ks if k in s["visti"]), None)
     firma = None
     if doppio is None:
+        doppio = _doppione_forte_senza_firma(v, s)
+    if doppio is None:
         firma = firma_thumbnail(v)
         doppio = trova_quasi_doppione(v, s, firma)
 
@@ -1311,6 +1360,8 @@ def gestisci(msg: dict, s: dict) -> None:
         return
     doppio = next((k for k in ks if k in s["visti"]), None)
     firma = None
+    if doppio is None:
+        doppio = _doppione_forte_senza_firma(v, s)
     if doppio is None:
         firma = firma_thumbnail(v)
         doppio = trova_quasi_doppione(v, s, firma)
@@ -1668,9 +1719,13 @@ def controlla_scadenze(s: dict) -> None:
 
 _INOLTRO_RIPRESA = 0.0
 INOLTRO_MAX_LOTE = 5
+_PROSSIMO_INOLTRO: dict[str, float] = {}  # destinazione -> quando puo ricevere la prossima copia
 _SCAMBIO_RIPRESA = 0.0
-SCAMBIO_MAX_LOTE = 10
-PAUSA_SCAMBIO = 0.4
+SCAMBIO_MAX_LOTE = 20  # tetto per giro, un video per utente (rotazione equa)
+PAUSA_SCAMBIO = 1.0  # ~1 messaggio/s nella stessa chat privata (limite Telegram)
+_PROSSIMO_SCAMBIO: dict[str, float] = {}  # utente -> quando puo ricevere il prossimo video
+_SCAMBIO_ULTIMO_UID = ""  # ultimo utente servito: il giro dopo riparte dal successivo
+_BUDGET_CODE_SEC = 2.0  # tempo massimo per giro nelle code, poi si torna a getUpdates
 
 
 def _indicizza_video_mio(dest_id, mid: int | None, ks: list[str], s: dict) -> bool:
@@ -1819,35 +1874,49 @@ def processa_notifiche_mezzanotte(s: dict) -> None:
 
 
 def _utente_ha_scambio_disponibile(s: dict) -> bool:
+    if not (s.get("archivio_mio") or []):
+        return False
     for uid, dovuti in (s.get("scambi_attesa") or {}).items():
         if int(dovuti or 0) <= 0:
             continue
         if int(_scambio_giorno_info("scambi_inviati_oggi", str(uid), s).get("n") or 0) >= SCAMBIO_MAX_GIORNO:
             continue
-        if _prossimo_video_per_utente(str(uid), s) is not None:
-            return True
+        return True
     return False
 
-
 def processa_scambi(s: dict) -> None:
-    """Invia agli utenti in chat privata lo stesso numero di video ricevuti, pescandoli sempre diversi da Mio."""
-    global _SCAMBIO_RIPRESA
-    if time.time() < _SCAMBIO_RIPRESA:
+    """Invia agli utenti in chat privata lo stesso numero di video ricevuti, pescandoli sempre diversi da Mio.
+
+    Rotazione equa: al massimo un video per utente per giro, ripartendo ogni
+    volta dall'utente dopo l'ultimo servito, e ~1 s tra invii allo stesso
+    utente senza mai dormire (si pianifica con _PROSSIMO_SCAMBIO).
+    """
+    global _SCAMBIO_RIPRESA, _SCAMBIO_ULTIMO_UID
+    adesso = time.time()
+    if adesso < _SCAMBIO_RIPRESA:
         return
     attesa = s.get("scambi_attesa") or {}
     if not attesa:
         return
     archivio = s.get("archivio_mio") or []
+    uids = [str(u) for u in attesa]
+    if _SCAMBIO_ULTIMO_UID in uids:
+        i = uids.index(_SCAMBIO_ULTIMO_UID)
+        uids = uids[i + 1:] + uids[:i + 1]
     fatti = 0
-    for uid in list(attesa):
-        if fatti >= SCAMBIO_MAX_LOTE:
+    scadenza = adesso + _BUDGET_CODE_SEC
+    for uid in uids:
+        if fatti >= SCAMBIO_MAX_LOTE or time.time() >= scadenza:
             break
+        if adesso < _PROSSIMO_SCAMBIO.get(uid, 0.0):
+            continue
         n_dovuti = int(attesa.get(uid) or 0)
         if n_dovuti <= 0:
             attesa.pop(uid, None)
             continue
         inv_oggi = _scambio_giorno_info("scambi_inviati_oggi", uid, s)
         if int(inv_oggi.get("n") or 0) >= SCAMBIO_MAX_GIORNO:
+            _PROSSIMO_SCAMBIO[uid] = adesso + 60
             if not inv_oggi.get("avv"):
                 inv_oggi["avv"] = True
                 try:
@@ -1862,37 +1931,19 @@ def processa_scambi(s: dict) -> None:
                 except Exception:
                     pass
             continue
-        inviati_ora = 0
         inv = s.setdefault("scambi_inviati", {}).setdefault(uid, {"mids": [], "chiavi": [], "tot": 0})
         inv.setdefault("mids", [])
         inv.setdefault("chiavi", [])
-        while n_dovuti > 0 and fatti < SCAMBIO_MAX_LOTE:
-            if int(inv_oggi.get("n") or 0) >= SCAMBIO_MAX_GIORNO:
-                if not inv_oggi.get("avv"):
-                    inv_oggi["avv"] = True
-                    try:
-                        tg(
-                            "sendMessage",
-                            chat_id=int(uid),
-                            text=(
-                                "⏳ Hai raggiunto il limite di {} video scambiati per oggi.\n"
-                                "Il timer si resetta a mezzanotte (tra {}): i restanti {} video te li mando dopo le 00:00!"
-                            ).format(SCAMBIO_MAX_GIORNO, _tempo_a_mezzanotte(), n_dovuti),
-                        )
-                    except Exception:
-                        pass
-                break
+        for _tentativo in range(3):  # migrazione chat / video non copiabile: riprova subito
             voce = _prossimo_video_per_utente(uid, s)
             if voce is None:
+                _PROSSIMO_SCAMBIO[uid] = adesso + 30  # archivio esaurito: ricontrolla tra poco
                 ultimo_avv = (s.get("scambi_avviso") or {}).get(uid)
                 if ultimo_avv != len(archivio):
-                    testo_fine = (
-                        "Ti ho inviato {} video dal canale Mio ✅ Me ne restano {} da inviarti: appena arrivano nuovi video te li mando!".format(inviati_ora, n_dovuti)
-                        if inviati_ora > 0
-                        else "Ho ricevuto i tuoi video ✅ Al momento non ci sono altri video nuovi nel canale Mio da inviarti: appena ne arrivano te li mando subito!"
-                    )
                     try:
-                        tg("sendMessage", chat_id=int(uid), text=testo_fine)
+                        tg("sendMessage", chat_id=int(uid), text=(
+                            "Ho ricevuto i tuoi video ✅ Al momento non ci sono altri video nuovi nel canale Mio da inviarti: appena ne arrivano te li mando subito!"
+                        ))
                     except Exception:
                         pass
                     s.setdefault("scambi_avviso", {})[uid] = len(archivio)
@@ -1910,15 +1961,16 @@ def processa_scambi(s: dict) -> None:
                 inv["tot"] = int(inv.get("tot") or 0) + 1
                 inv_oggi["n"] = int(inv_oggi.get("n") or 0) + 1
                 n_dovuti -= 1
-                inviati_ora += 1
                 fatti += 1
                 if n_dovuti > 0:
                     attesa[uid] = n_dovuti
                 else:
                     attesa.pop(uid, None)
                 (s.get("scambi_avviso") or {}).pop(uid, None)
+                _PROSSIMO_SCAMBIO[uid] = time.time() + PAUSA_SCAMBIO
+                _SCAMBIO_ULTIMO_UID = uid
                 print("scambio inviato a {} (mio msg {})".format(uid, voce["m"]))
-                time.sleep(PAUSA_SCAMBIO)
+                break
             except urllib.error.HTTPError as e:
                 corpo = {}
                 try:
@@ -1953,7 +2005,6 @@ def processa_scambi(s: dict) -> None:
                 print("rete ballerina in processa_scambi: {}".format(e))
                 return
 
-
 def accoda_inoltro(msg: dict, s: dict, origine, ks: list[str] | None = None) -> None:
     """Mette in coda il video per inoltrarlo a blocchi senza bloccare la lettura dei messaggi."""
     mid = msg.get("message_id")
@@ -1969,25 +2020,30 @@ def accoda_inoltro(msg: dict, s: dict, origine, ks: list[str] | None = None) -> 
 
 
 def processa_inoltri(s: dict) -> None:
-    """Inoltra al massimo INOLTRO_MAX_LOTE video per giro, cosi getUpdates resta reattivo."""
+    """Inoltra le copie dovute senza dormire: ~3 s tra copie alla stessa destinazione
+    (limite gruppo 20/min) pianificati con _PROSSIMO_INOLTRO, cosi getUpdates resta reattivo."""
     global _INOLTRO_RIPRESA
-    if time.time() < _INOLTRO_RIPRESA:
+    adesso = time.time()
+    if adesso < _INOLTRO_RIPRESA:
         return
     coda = s.get("coda_inoltro") or []
     if not coda:
         return
     fatti = 0
-    while coda and fatti < INOLTRO_MAX_LOTE:
-        voce = coda[0]
+    scadenza = adesso + _BUDGET_CODE_SEC
+    while fatti < INOLTRO_MAX_LOTE and time.time() < scadenza:
+        voce = next((v for v in coda if adesso >= _PROSSIMO_INOLTRO.get(str(v.get("d")), 0.0)), None)
+        if voce is None:
+            break
         try:
             ris = tg("copyMessage", chat_id=voce["d"], from_chat_id=voce["f"], message_id=voce["m"])
             new_mid = (ris.get("result") or {}).get("message_id")
             if isinstance(new_mid, int) and _e_destinazione_inoltro(voce["d"], s):
                 _indicizza_video_mio(voce["d"], new_mid, voce.get("k") or [], s)
-            coda.pop(0)
+            coda.remove(voce)
             fatti += 1
+            _PROSSIMO_INOLTRO[str(voce["d"])] = time.time() + PAUSA_INOLTRO
             print("inoltrato a {}".format(voce["d"]))
-            time.sleep(PAUSA_INOLTRO)
         except urllib.error.HTTPError as e:
             corpo = {}
             try:
@@ -2002,13 +2058,14 @@ def processa_inoltri(s: dict) -> None:
             nuovo_cid = (corpo.get("parameters") or {}).get("migrate_to_chat_id")
             if nuovo_cid:
                 _migra_chat_supergruppo(voce["d"], nuovo_cid, s)
+                _PROSSIMO_INOLTRO[str(voce["d"])] = time.time() + PAUSA_INOLTRO
                 continue
             print("inoltro fallito verso {}: {} {}".format(voce["d"], e.code, corpo.get("description", "")))
-            coda.pop(0)
+            coda.remove(voce)
+            _PROSSIMO_INOLTRO[str(voce["d"])] = time.time() + PAUSA_INOLTRO
         except (urllib.error.URLError, OSError) as e:
             print("rete ballerina mentre inoltravo: {}".format(e))
             return
-
 
 _COPIATI_GIRO = 0
 _RIPRESA = 0.0  # quando il recupero puo riprovare dopo un 429
@@ -2024,29 +2081,33 @@ def avvia_recupero(msg: dict, s: dict) -> None:
            text="Non ho video in memoria per questa chat: non posso recuperarli.")
         return
     s["recupero"] = {"chat": chat_id, "coda": ids, "pos": 0, "copiati": 0}
-    salva(s)
+    salva(s, forza=True)
     tg("sendMessage", chat_id=chat_id,
        text="Recupero avviato: {} video da ricopiare, a piccoli blocchi. "
             "Scrivi /annulla per fermarmi.".format(len(ids)))
 
 
 def recupero(s: dict) -> None:
-    """Ricopia a blocchi i video in coda (rispetta i limiti di Telegram)."""
+    """Ricopia a blocchi i video in coda senza dormire: rispetta la stessa
+    spaziatura per destinazione degli inoltri (_PROSSIMO_INOLTRO)."""
     global _COPIATI_GIRO, _RIPRESA
-    if time.time() < _RIPRESA:
+    adesso = time.time()
+    if adesso < _RIPRESA:
         return
     r = s.get("recupero")
     if not r:
         return
-    destinazioni = list(s.get("inoltra_a") or [])
+    destinazioni = [d for d in (s.get("inoltra_a") or []) if str(d) != str(r["chat"])]
     if not destinazioni:
         return
     coda = r.get("coda") or []
-    while r["pos"] < len(coda) and _COPIATI_GIRO < RECUPERO_MAX_GIRO:
+    fatti_giro = 0
+    scadenza = adesso + _BUDGET_CODE_SEC
+    while r["pos"] < len(coda) and _COPIATI_GIRO < RECUPERO_MAX_GIRO and fatti_giro < 3 and time.time() < scadenza:
+        if any(adesso < _PROSSIMO_INOLTRO.get(str(d), 0.0) for d in destinazioni):
+            break  # qualche destinazione non e ancora dovuta: si torna a getUpdates
         mid = coda[r["pos"]]
         for dest in destinazioni:
-            if str(dest) == str(r["chat"]):
-                continue
             try:
                 ris = tg("copyMessage", chat_id=dest, from_chat_id=r["chat"], message_id=mid)
                 new_mid = (ris.get("result") or {}).get("message_id")
@@ -2054,8 +2115,8 @@ def recupero(s: dict) -> None:
                     _indicizza_video_mio(dest, new_mid, [], s)
                 r["copiati"] = r.get("copiati", 0) + 1
                 _COPIATI_GIRO += 1
+                _PROSSIMO_INOLTRO[str(dest)] = time.time() + PAUSA_INOLTRO
                 print("recuperato msg {} -> {}".format(mid, dest))
-                time.sleep(PAUSA_INOLTRO)
             except urllib.error.HTTPError as e:
                 corpo = {}
                 try:
@@ -2070,11 +2131,13 @@ def recupero(s: dict) -> None:
                     return
                 print("recupero: salto msg {} ({})".format(mid, e.code))
         r["pos"] += 1
+        fatti_giro += 1
     if r["pos"] >= len(coda):
         print("recupero finito: {} video".format(r.get("copiati", 0)))
         s.pop("recupero", None)
-    salva(s)
-
+        salva(s, forza=True)
+    else:
+        salva(s)
 
 COMANDI_MENU = [
     {"command": "menu", "description": "Apri il pannello di controllo"},
@@ -2300,8 +2363,9 @@ def gestisci_callback(cq: dict, s: dict) -> None:
 
 
 _SBLOCCO_RIPRESA = 0.0
-SBLOCCO_MAX_LOTE = 15
-SBLOCCO_PAUSA = 0.25
+SBLOCCO_MAX_LOTE = 5  # per giro, senza dormire tra uno sblocco e l'altro
+SBLOCCO_PAUSA = 0.25  # spaziatura media rispettata pianificando il giro successivo
+_PROSSIMO_SBLOCCO = 0.0
 
 
 def _esegui_sbanna_tutti(chat: dict, chat_id, s: dict) -> None:
@@ -2372,8 +2436,8 @@ def _esegui_sbanna_tutti(chat: dict, chat_id, s: dict) -> None:
 
 def processa_sblocco_tutti(s: dict) -> None:
     """Sblocca a blocchi gli utenti in coda rispettando i limiti di Telegram senza fermare getUpdates."""
-    global _SBLOCCO_RIPRESA
-    if time.time() < _SBLOCCO_RIPRESA:
+    global _SBLOCCO_RIPRESA, _PROSSIMO_SBLOCCO
+    if time.time() < max(_SBLOCCO_RIPRESA, _PROSSIMO_SBLOCCO):
         return
     job = s.get("sblocco_tutti")
     if not job:
@@ -2399,8 +2463,6 @@ def processa_sblocco_tutti(s: dict) -> None:
             job["sbloccati"] = int(job.get("sbloccati", 0)) + 1
             fatti_giro += 1
             modificato = True
-            if coda and fatti_giro < SBLOCCO_MAX_LOTE:
-                time.sleep(SBLOCCO_PAUSA)
         except urllib.error.HTTPError as e:
             corpo = {}
             try:
@@ -2428,6 +2490,8 @@ def processa_sblocco_tutti(s: dict) -> None:
                 salva(s)
             return
 
+    if fatti_giro:
+        _PROSSIMO_SBLOCCO = time.time() + fatti_giro * SBLOCCO_PAUSA
     if not coda:
         sbloccati = int(job.get("sbloccati", 0))
         falliti = int(job.get("falliti", 0))
@@ -3452,6 +3516,24 @@ def cancella_servizio(msg: dict, s: dict) -> None:
         print("rete ballerina mentre cancellavo servizio: {}".format(e))
 
 
+def _secondi_alla_prossima_coda(s: dict) -> float | None:
+    """Tra quanti secondi una coda diventa dovuta (None se non c'e nulla in attesa)."""
+    adesso = time.time()
+    candidati = []
+    if s.get("coda_inoltro") or s.get("recupero"):
+        candidati += [t - adesso for t in _PROSSIMO_INOLTRO.values()]
+        candidati += [t - adesso for t in (_INOLTRO_RIPRESA, _RIPRESA) if t > adesso]
+    if s.get("scambi_attesa"):
+        candidati += [t - adesso for t in _PROSSIMO_SCAMBIO.values()]
+        if _SCAMBIO_RIPRESA > adesso:
+            candidati.append(_SCAMBIO_RIPRESA - adesso)
+    if s.get("sblocco_tutti"):
+        candidati += [t - adesso for t in (_SBLOCCO_RIPRESA, _PROSSIMO_SBLOCCO) if t > adesso]
+    if not candidati:
+        return None
+    return max(0.0, min(candidati))
+
+
 def ciclo(s: dict, secondi: int) -> None:
     global _COPIATI_GIRO
     _COPIATI_GIRO = 0
@@ -3478,18 +3560,19 @@ def ciclo(s: dict, secondi: int) -> None:
             or (v.get("mid") and float(v.get("scadenza_del") or 0) - adesso <= 20)
             for v in (s.get("avvisi_doppioni") or {}).values()
         )
-        sblocco_pronto = bool(s.get("sblocco_tutti")) and adesso >= _SBLOCCO_RIPRESA
-        attesa_poll = 1 if sblocco_pronto else (
-            2 if (
-                s.get("coda_inoltro")
-                or _utente_ha_scambio_disponibile(s)
-                or s.get("coda_cancellazioni")
-                or s.get("recupero")
-                or s.get("sblocco_tutti")
-                or benv_vicino
-                or avviso_vicino
-            ) else 20
-        )
+        prossima_coda = _secondi_alla_prossima_coda(s)
+        if prossima_coda is not None:
+            # dormi in getUpdates solo fino a quando una coda diventa dovuta
+            attesa_poll = max(0, min(2, int(prossima_coda + 0.999)))
+        elif (
+            _utente_ha_scambio_disponibile(s)
+            or s.get("coda_cancellazioni")
+            or benv_vicino
+            or avviso_vicino
+        ):
+            attesa_poll = 2
+        else:
+            attesa_poll = 20
         try:
             ris = tg("getUpdates", offset=s["ultimo_update"] or None, timeout=attesa_poll)
         except (urllib.error.URLError, RuntimeError) as e:
@@ -3539,7 +3622,11 @@ def ciclo(s: dict, secondi: int) -> None:
         recupero(s)
         processa_sblocco_tutti(s)
         salva(s)
-        time.sleep(0.5 if (s.get("coda_inoltro") or _utente_ha_scambio_disponibile(s) or s.get("sblocco_tutti")) else 1)
+        prossima_coda = _secondi_alla_prossima_coda(s)
+        if prossima_coda is not None and prossima_coda <= 0:
+            time.sleep(0.1)  # code gia dovute: giro rapido senza martellare Telegram
+        elif prossima_coda is None and not _utente_ha_scambio_disponibile(s):
+            time.sleep(1)
     cancella_benvenuti_scaduti(s)
     processa_cancellazioni(s)
     processa_avvisi_doppioni(s)
@@ -3563,12 +3650,12 @@ def main(argv: list[str]) -> int:
         s["visti"] = {}
         controlla_scadenze(s)
         recupero(s)
-        salva(s)
+        salva(s, forza=True)
         time.sleep(1)
         print("memoria svuotata")
         return 0
     ciclo(s, SECONDI_ASCOLTO)
-    salva(s)
+    salva(s, forza=True)
     return 0
 
 
