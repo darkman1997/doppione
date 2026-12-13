@@ -53,6 +53,10 @@ TTL_GIORNI = 60  # usato solo per video_pregressi temporanei; visti e meta_visti
 META_BUCKET_MAX = 2500
 SCAMBIO_MAX_GIORNO = 1000
 DESTINAZIONE_MIO_ID = -1004325315199
+# Chat "Mio" note (supergroup + canale destinazione): fallback per /sbannami
+# se lo stato non le elenca entrambe. Gli ID ricavati dallo stato hanno
+# comunque la precedenza e vengono provati per primi.
+MIO_FALLBACK_IDS = (DESTINAZIONE_MIO_ID, -1005635037143)
 ARRETRATO_MAX = 900  # secondi: messaggi piu vecchi vengono ignorati (niente ondate di arretrato)
 RECUPERO_MAX_GIRO = 90  # quanti video vecchi ricopiare al massimo in un giro
 PAUSA_INOLTRO = 3.0  # secondi tra una copia e l'altra (Telegram: max ~20 messaggi/minuto per gruppo)
@@ -2143,6 +2147,7 @@ COMANDI_MENU = [
     {"command": "menu", "description": "Apri il pannello di controllo"},
     {"command": "stato", "description": "Memoria video, pronti in Mio e scambi"},
     {"command": "sbannatutti", "description": "Sblocca tutti gli utenti bannati dal bot"},
+    {"command": "sbannami", "description": "Sblocca te stesso da Mio (solo proprietario)"},
 ]
 
 
@@ -2435,6 +2440,105 @@ def _esegui_sbanna_tutti(chat: dict, chat_id, s: dict) -> None:
                 .format(len(candidati)))
 
 
+def _chat_mio_note(s: dict) -> list[int]:
+    """Chat 'Mio' note: prima quelle dallo stato (titolo Mio + destinazioni
+    inoltro), poi i fallback noti. Dedup, ordine stabile, solo ID negativi."""
+    trovate: list[int] = []
+
+    def aggiungi(valore) -> None:
+        try:
+            cid = int(valore)
+        except (TypeError, ValueError):
+            return
+        if cid < 0 and cid not in trovate:
+            trovate.append(cid)
+
+    for cid, info in (s.get("chats") or {}).items():
+        if _e_nome_destinazione((info or {}).get("titolo") or ""):
+            aggiungi(cid)
+    for cid in (s.get("inoltra_a") or []):
+        aggiungi(cid)
+    for cid in MIO_FALLBACK_IDS:
+        aggiungi(cid)
+    return trovate
+
+
+def _descrivi_errore_telegram(e: Exception) -> str:
+    """Errore Telegram esatto: codice + descrizione, per dirlo a Francesco."""
+    if isinstance(e, urllib.error.HTTPError):
+        descrizione = ""
+        try:
+            corpo = json.loads(e.read() or b"{}")
+            descrizione = str(corpo.get("description") or "").strip()
+        except Exception:
+            pass
+        return "errore Telegram {}{}".format(e.code, ": " + descrizione if descrizione else "")
+    return "errore: {}".format(e)
+
+
+def _esegui_sbanna_mi(chat_id, user_id, s: dict) -> None:
+    """Sblocca il proprietario stesso dalle chat Mio note.
+
+    Serve quando il proprietario e' stato bannato da Mio (es. dalla regola
+    video) ma non risulta in s['bannati']: /sbannatutti non lo tocca.
+    Riporta in chat l'esito per ogni chat, con l'errore Telegram esatto.
+    """
+    righe = ["🔓 Controllo sblocco per te in Mio:"]
+    bot_id = _mio_bot().get("id")
+    if not bot_id:
+        righe.append("❌ Non riesco a identificare il bot (getMe fallita): riprova tra poco.")
+        tg("sendMessage", chat_id=chat_id, text="\n".join(righe))
+        return
+    for mio_id in _chat_mio_note(s):
+        info_chat = (s.get("chats") or {}).get(str(mio_id)) or {}
+        titolo = (info_chat.get("titolo") or "Mio").strip() or "Mio"
+        tipo = (info_chat.get("tipo") or "").strip()
+        etichetta = "{} ({})".format(titolo, mio_id) + (" [{}]".format(tipo) if tipo else "")
+        # 1) Il bot puo' sbloccare qui?
+        try:
+            bot_info = tg("getChatMember", chat_id=mio_id, user_id=int(bot_id)).get("result") or {}
+        except Exception as e:
+            righe.append("❌ {}: non riesco a controllare il bot: {}.".format(
+                etichetta, _descrivi_errore_telegram(e)))
+            continue
+        bot_stato = str(bot_info.get("status") or "")
+        bot_puo = bot_stato == "creator" or (
+            bot_stato == "administrator" and bool(bot_info.get("can_restrict_members")))
+        # 2) Come risulta il proprietario in questa chat?
+        utente_stato = ""
+        utente_errore = ""
+        try:
+            utente_info = tg("getChatMember", chat_id=mio_id, user_id=int(user_id)).get("result") or {}
+            utente_stato = str(utente_info.get("status") or "")
+        except Exception as e:
+            utente_errore = _descrivi_errore_telegram(e)
+        if utente_stato in ("member", "administrator", "creator"):
+            righe.append("✅ {}: risulti già dentro ({}), nessun ban da togliere.".format(
+                etichetta, utente_stato))
+            continue
+        if not bot_puo:
+            if bot_stato in ("left", "kicked", ""):
+                dettaglio = "il bot non è membro di questa chat (stato: {})".format(bot_stato or "sconosciuto")
+            elif bot_stato == "administrator":
+                dettaglio = "il bot è amministratore ma senza il permesso di bannare/gestire membri"
+            else:
+                dettaglio = "il bot non è amministratore (stato: {})".format(bot_stato)
+            righe.append("❌ {}: non posso sbloccarti, {}. Serve un amministratore rimasto dentro che ti tolga il ban.".format(
+                etichetta, dettaglio))
+            continue
+        if utente_stato == "left" and not utente_errore:
+            righe.append("ℹ️ {}: non risulti bannato (stato: left), puoi rientrare.".format(etichetta))
+            continue
+        # 3) Bannato (kicked/restricted) o stato non leggibile: prova lo sblocco.
+        try:
+            tg("unbanChatMember", chat_id=mio_id, user_id=int(user_id), only_if_banned="true")
+            righe.append("🔓 {}: sbloccato ✅ Ora puoi rientrare.".format(etichetta))
+        except Exception as e:
+            righe.append("❌ {}: sblocco fallito: {}.".format(
+                etichetta, _descrivi_errore_telegram(e)))
+    tg("sendMessage", chat_id=chat_id, text="\n".join(righe))
+
+
 def processa_sblocco_tutti(s: dict) -> None:
     """Sblocca a blocchi gli utenti in coda rispettando i limiti di Telegram senza fermare getUpdates."""
     global _SBLOCCO_RIPRESA, _PROSSIMO_SBLOCCO
@@ -2712,6 +2816,13 @@ def comandi(msg: dict, s: dict) -> None:
     is_privata = chat.get("type") == "private"
     caller_id = (msg.get("from") or {}).get("id") or chat_id
     cmd_rapido = testo.split()[0].split("@")[0].lower() if testo.startswith("/") else ""
+    if cmd_rapido in ("/sbannami", "/sbloccami"):
+        # Solo in privato e solo per il proprietario noto: sblocca se stesso
+        # da Mio anche se non risulta tra i bannati del bot. Mai utenti normali.
+        if not is_privata or not _e_proprietario_privato(caller_id, s):
+            return
+        _esegui_sbanna_mi(chat_id, caller_id, s)
+        return
     if cmd_rapido in ("/sbannatutti", "/sbloccatutti", "/sbanna", "/annulla"):
         # Solo proprietari/gestori: mai utenti normali (in privato vale la
         # cache proprietari, cosi' chi e' stato bannato dal gruppo puo'
@@ -2781,7 +2892,8 @@ def comandi(msg: dict, s: dict) -> None:
                   "<b>Comandi principali:</b>\n"
                   "/menu — pannello rapido\n"
                   "/stato — memoria video, pronti in Mio e scambi\n"
-                  "/sbannatutti — sblocca tutti gli utenti bannati dal bot (anche in gruppo)"),
+                  "/sbannatutti — sblocca tutti gli utenti bannati dal bot (anche in gruppo)\n"
+                  "/sbannami — sblocca te stesso da Mio se sei stato bannato (solo proprietario)"),
             parse_mode="HTML",
             reply_markup=json.dumps(tastiera_privata()),
         )
