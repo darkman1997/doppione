@@ -7,6 +7,10 @@
   "-1005655598254": [
    7984620190
   ],
+  "-1005730282648": [
+   8798296477,
+   1363500212
+  ],
   "-1005953335102": [
    9141934989
   ],
@@ -35,6 +39,11 @@
    "banna": false,
    "cancella": false,
    "stato": "member"
+  },
+  "-1005730282648": {
+   "banna": true,
+   "cancella": true,
+   "stato": "administrator"
   },
   "-1005953335102": {
    "banna": false,
@@ -72,6 +81,10 @@
    "tipo": "supergroup",
    "titolo": "Porno"
   },
+  "-1005730282648": {
+   "tipo": "supergroup",
+   "titolo": "💦💦💦"
+  },
   "-1005953335102": {
    "tipo": "supergroup",
    "titolo": "onlynaples"
@@ -96,9 +109,14 @@
  "coda_cancellazioni": [],
  "da_cancellare_3m": [
   {
-   "chat": -5291971866,
-   "mid": 16450,
-   "t": 1797288590.0
+   "chat": -1005958997097,
+   "mid": 24975,
+   "t": 1797288999.0
+  },
+  {
+   "chat": -1005958997097,
+   "mid": 24977,
+   "t": 1797289000.6200197
   }
  ],
  "meta_visti": {
@@ -7832,6 +7850,10 @@
    "n": "David",
    "u": "david_sky9"
   },
+  "371047858": {
+   "n": "Matthew",
+   "u": "matth3wss"
+  },
   "381433881": {
    "n": "David",
    "u": "dman155"
@@ -7987,6 +8009,10 @@
   "5707282363": {
    "n": "Michele",
    "u": "mlexxxxl"
+  },
+  "5718212460": {
+   "n": "Luigi",
+   "u": "gattopollo"
   },
   "5772758654": {
    "n": "t.",
@@ -8396,6 +8422,10 @@
    "n": "Valerio",
    "u": "valerio27169"
   },
+  "801145876": {
+   "n": "Pie",
+   "u": "pibu0"
+  },
   "8048090438": {
    "n": "viktor",
    "u": ""
@@ -8700,6 +8730,10 @@
    "n": ".",
    "u": "sssbbry07"
   },
+  "8806411191": {
+   "n": "Jock",
+   "u": "joks710"
+  },
   "8807387992": {
    "n": "Thedoctor",
    "u": "rocketman861"
@@ -8884,6 +8918,10 @@
    "n": "Kev",
    "u": "anton5120"
   },
+  "9129309321": {
+   "n": ".",
+   "u": "seryiyr"
+  },
   "9129534355": {
    "n": "A -2937",
    "u": "ajdiekb"
@@ -9045,9 +9083,27 @@
    "u": "f_roma1927"
   }
  },
- "prove_utenti": {},
- "regole": {},
- "ultimo_update": 170746890,
+ "prove_utenti": {
+  "-1005958997097:9129309321": {
+   "chat": -1005958997097,
+   "inizio": 1797288999.0,
+   "minuti": 30,
+   "nome": ".",
+   "scadenza": 1797290799.0,
+   "target": 50,
+   "uid": 9129309321,
+   "username": "seryiyr",
+   "video": 0
+  }
+ },
+ "regole": {
+  "-1005730282648": {
+   "attiva": true,
+   "minuti": 30,
+   "video": 50
+  }
+ },
+ "ultimo_update": 170746917,
  "visti": {
   "d:100706582|1453|640x480": {
    "c": -1001483403269,
