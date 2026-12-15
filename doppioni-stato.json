@@ -26,6 +26,11 @@
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "1116493732": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
   "1159517067": {
    "chat": -1005730282648,
    "il": "2026-12-15",
@@ -77,6 +82,11 @@
    "motivo": "quota video non raggiunta (0/50)"
   },
   "1780494384": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
+  "1800471691": {
    "chat": -1005730282648,
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
@@ -315,6 +325,11 @@
    "chat": -1005730282648,
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
+  },
+  "795806848": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (35/50)"
   },
   "8031204186": {
    "chat": -1005730282648,
@@ -567,23 +582,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005730282648,
-   "mid": 2779,
-   "t": 1797334161.7706864
-  },
-  {
-   "chat": -1005730282648,
-   "mid": 2780,
-   "t": 1797334226.0
-  },
-  {
-   "chat": -1005730282648,
-   "mid": 2781,
-   "t": 1797334229.5854805
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "meta_visti": {
   "0": [
@@ -34328,6 +34327,10 @@
    "n": "sendfg",
    "u": "sendfg7"
   },
+  "8925333538": {
+   "n": "DV-01",
+   "u": "akrha12"
+  },
   "8932078244": {
    "n": ".",
    "u": "giangelmo"
@@ -34674,28 +34677,6 @@
   }
  },
  "prove_utenti": {
-  "-1005730282648:1116493732": {
-   "chat": -1005730282648,
-   "inizio": 1797333404.0,
-   "minuti": 15,
-   "nome": "Teo",
-   "scadenza": 1797334304.0,
-   "target": 50,
-   "uid": 1116493732,
-   "username": "teuuuzzz",
-   "video": 0
-  },
-  "-1005730282648:1800471691": {
-   "chat": -1005730282648,
-   "inizio": 1797333557.0,
-   "minuti": 15,
-   "nome": "Bao",
-   "scadenza": 1797334457.0,
-   "target": 50,
-   "uid": 1800471691,
-   "username": "caktus0137",
-   "video": 0
-  },
   "-1005730282648:631569449": {
    "chat": -1005730282648,
    "inizio": 1797334226.0,
@@ -34707,18 +34688,16 @@
    "username": "juan_paul00",
    "video": 0
   },
-  "-1005730282648:795806848": {
-   "avviso_5m_inviato": true,
+  "-1005730282648:8925333538": {
    "chat": -1005730282648,
-   "inizio": 1797333563.0,
+   "inizio": 1797334459.0,
    "minuti": 15,
-   "nome": "Morningstar 🐂🍕☕",
-   "scadenza": 1797334463.0,
+   "nome": "DV-01",
+   "scadenza": 1797335359.0,
    "target": 50,
-   "uid": 795806848,
-   "ultimo_video_ts": 1797333859.0,
-   "username": "morningstarantonio",
-   "video": 35
+   "uid": 8925333538,
+   "username": "akrha12",
+   "video": 0
   }
  },
  "regole": {
@@ -34728,7 +34707,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170749571,
+ "ultimo_update": 170749575,
  "video_utenti": {
   "-1005730282648:1005365365": 54,
   "-1005730282648:1186355932": 42,
