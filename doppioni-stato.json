@@ -31,6 +31,11 @@
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "8066933124": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
   "8102228445": {
    "chat": -1005730282648,
    "il": "2026-12-15",
@@ -77,13 +82,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005730282648,
-   "mid": 982,
-   "t": 1797294632.4015594
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "meta_visti": {
   "1": [
@@ -20357,17 +20356,6 @@
    "uid": 655888883,
    "username": "giofra_404",
    "video": 0
-  },
-  "-1005730282648:8066933124": {
-   "chat": -1005730282648,
-   "inizio": 1797293804.0,
-   "minuti": 15,
-   "nome": ".",
-   "scadenza": 1797294704.0,
-   "target": 50,
-   "uid": 8066933124,
-   "username": "tipicamejorada",
-   "video": 0
   }
  },
  "regole": {
@@ -20377,7 +20365,8 @@
    "video": 50
   }
  },
- "ultimo_update": 170747966,
+ "ultimo_update": 170747967,
+ "video_utenti": {},
  "visti": {
   "d:10020420|48|624x832": {
    "c": -1005730282648,
