@@ -321,6 +321,11 @@
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (32/50)"
   },
+  "932198859": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (35/50)"
+  },
   "949398120": {
    "chat": -1005730282648,
    "il": "2026-12-15",
@@ -26850,21 +26855,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005730282648:932198859": {
-   "avviso_5m_inviato": true,
-   "chat": -1005730282648,
-   "inizio": 1797317404.0,
-   "minuti": 15,
-   "nome": "Micol",
-   "scadenza": 1797318304.0,
-   "target": 50,
-   "uid": 932198859,
-   "ultimo_video_ts": 1797317543.0,
-   "username": "michcol9",
-   "video": 35
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1005730282648": {
    "attiva": true,
@@ -26872,7 +26863,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170748708,
+ "ultimo_update": 170748709,
  "video_utenti": {
   "-1005730282648:1005365365": 54,
   "-1005730282648:1615712354": 59,
