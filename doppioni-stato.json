@@ -11,6 +11,11 @@
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "1076876585": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
   "1159517067": {
    "chat": -1005730282648,
    "il": "2026-12-15",
@@ -287,7 +292,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005730282648,
+   "mid": 1711,
+   "t": 1797312394.088175
+  },
+  {
+   "chat": -1005730282648,
+   "mid": 1710,
+   "t": 1797312393.0
+  }
+ ],
  "da_lasciare": [],
  "meta_visti": {
   "1": [
@@ -26240,19 +26256,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005730282648:1076876585": {
-   "chat": -1005730282648,
-   "inizio": 1797311492.0,
-   "minuti": 15,
-   "nome": "Caronte",
-   "scadenza": 1797312392.0,
-   "target": 50,
-   "uid": 1076876585,
-   "username": "caronte66653",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1005730282648": {
    "attiva": true,
@@ -26260,7 +26264,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170748588,
+ "ultimo_update": 170748589,
  "video_utenti": {
   "-1005730282648:1005365365": 54,
   "-1005730282648:1615712354": 59,
