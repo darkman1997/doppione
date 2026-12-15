@@ -25571,6 +25571,10 @@
    "n": ".",
    "u": "lesner111"
   },
+  "8413223164": {
+   "n": "Vinbalx",
+   "u": "vinbalxxxx"
+  },
   "8420495028": {
    "n": "Kikko",
    "u": "chiccokikko"
@@ -26160,7 +26164,19 @@
    "u": ""
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005730282648:8413223164": {
+   "chat": -1005730282648,
+   "inizio": 1797307144.0,
+   "minuti": 15,
+   "nome": "Vinbalx",
+   "scadenza": 1797308044.0,
+   "target": 50,
+   "uid": 8413223164,
+   "username": "vinbalxxxx",
+   "video": 0
+  }
+ },
  "regole": {
   "-1005730282648": {
    "attiva": true,
@@ -26168,7 +26184,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170748569,
+ "ultimo_update": 170748570,
  "video_utenti": {
   "-1005730282648:1005365365": 54,
   "-1005730282648:1615712354": 59,
