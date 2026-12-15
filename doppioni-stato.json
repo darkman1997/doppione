@@ -286,6 +286,11 @@
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "8884361811": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
   "8970658175": {
    "chat": -1005730282648,
    "il": "2026-12-15",
@@ -26846,19 +26851,8 @@
   }
  },
  "prove_utenti": {
-  "-1005730282648:8884361811": {
-   "chat": -1005730282648,
-   "inizio": 1797316962.0,
-   "minuti": 15,
-   "nome": ".",
-   "scadenza": 1797317862.0,
-   "target": 50,
-   "uid": 8884361811,
-   "username": "neongamingshop",
-   "video": 0
-  },
   "-1005730282648:932198859": {
-   "avviso_5m_inviato": false,
+   "avviso_5m_inviato": true,
    "chat": -1005730282648,
    "inizio": 1797317404.0,
    "minuti": 15,
@@ -26878,7 +26872,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170748706,
+ "ultimo_update": 170748708,
  "video_utenti": {
   "-1005730282648:1005365365": 54,
   "-1005730282648:1615712354": 59,
