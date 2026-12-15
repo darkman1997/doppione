@@ -171,6 +171,11 @@
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "8031204186": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
   "8066933124": {
    "chat": -1005730282648,
    "il": "2026-12-15",
@@ -337,18 +342,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005730282648,
-   "mid": 1752,
-   "t": 1797316205.914211
-  },
-  {
-   "chat": -1005730282648,
-   "mid": 1751,
-   "t": 1797316205.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "meta_visti": {
   "1": [
@@ -26341,19 +26335,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005730282648:8031204186": {
-   "chat": -1005730282648,
-   "inizio": 1797315561.0,
-   "minuti": 15,
-   "nome": "A",
-   "scadenza": 1797316461.0,
-   "target": 50,
-   "uid": 8031204186,
-   "username": "a_ab_ab_ab_a",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1005730282648": {
    "attiva": true,
@@ -26361,7 +26343,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170748655,
+ "ultimo_update": 170748656,
  "video_utenti": {
   "-1005730282648:1005365365": 54,
   "-1005730282648:1615712354": 59,
