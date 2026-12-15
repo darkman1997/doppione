@@ -211,6 +211,11 @@
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "9159442982": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
   "927692991": {
    "chat": -1005730282648,
    "il": "2026-12-15",
@@ -237,18 +242,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005730282648,
-   "mid": 1613,
-   "t": 1797305518.875025
-  },
-  {
-   "chat": -1005730282648,
-   "mid": 1612,
-   "t": 1797305518.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "meta_visti": {
   "1": [
@@ -25542,33 +25536,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005730282648:791000816": {
-   "avviso_5m_inviato": false,
-   "chat": -1005730282648,
-   "completato": true,
-   "inizio": 1797304971.0,
-   "minuti": 15,
-   "nome": "R",
-   "scadenza": 1797305871.0,
-   "target": 50,
-   "uid": 791000816,
-   "ultimo_video_ts": 1797305436.0,
-   "username": "bigrichie77",
-   "video": 68
-  },
-  "-1005730282648:9159442982": {
-   "chat": -1005730282648,
-   "inizio": 1797305001.0,
-   "minuti": 15,
-   "nome": "Egal",
-   "scadenza": 1797305901.0,
-   "target": 50,
-   "uid": 9159442982,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1005730282648": {
    "attiva": true,
@@ -25576,7 +25544,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170748516,
+ "ultimo_update": 170748517,
  "video_utenti": {
   "-1005730282648:1005365365": 54,
   "-1005730282648:1615712354": 59,
