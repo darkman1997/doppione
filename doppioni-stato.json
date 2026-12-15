@@ -532,7 +532,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005730282648,
+   "mid": 2547,
+   "t": 1797329471.0
+  },
+  {
+   "chat": -1005730282648,
+   "mid": 2548,
+   "t": 1797329472.4217117
+  }
+ ],
  "da_lasciare": [],
  "meta_visti": {
   "1": [
@@ -31093,6 +31104,10 @@
    "n": "pince",
    "u": "bitchisgang"
   },
+  "713316056": {
+   "n": "Bankai",
+   "u": "neymarjrbibbi"
+  },
   "7135685573": {
    "n": "Il",
    "u": "iltanner"
@@ -31104,6 +31119,10 @@
   "7204260526": {
    "n": "Ska_8",
    "u": "ska_87"
+  },
+  "7205035841": {
+   "n": "Moi",
+   "u": ""
   },
   "7252310326": {
    "n": "Luppo",
@@ -32190,7 +32209,30 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005730282648:713316056": {
+   "chat": -1005730282648,
+   "inizio": 1797329471.0,
+   "minuti": 15,
+   "nome": "Bankai",
+   "scadenza": 1797330371.0,
+   "target": 50,
+   "uid": 713316056,
+   "username": "neymarjrbibbi",
+   "video": 0
+  },
+  "-1005730282648:7205035841": {
+   "chat": -1005730282648,
+   "inizio": 1797329302.0,
+   "minuti": 15,
+   "nome": "Moi",
+   "scadenza": 1797330202.0,
+   "target": 50,
+   "uid": 7205035841,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1005730282648": {
    "attiva": true,
@@ -32198,7 +32240,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170749356,
+ "ultimo_update": 170749358,
  "video_utenti": {
   "-1005730282648:1005365365": 54,
   "-1005730282648:1186355932": 42,
