@@ -19521,6 +19521,10 @@
    "n": "goncalo_9",
    "u": "orzowei1"
   },
+  "755927263": {
+   "n": "baby",
+   "u": "omg_kri"
+  },
   "7573329172": {
    "n": "Carlo",
    "u": "norti21"
@@ -20350,7 +20354,19 @@
    "u": ""
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005730282648:755927263": {
+   "chat": -1005730282648,
+   "inizio": 1797295748.0,
+   "minuti": 15,
+   "nome": "baby",
+   "scadenza": 1797296648.0,
+   "target": 50,
+   "uid": 755927263,
+   "username": "omg_kri",
+   "video": 0
+  }
+ },
  "regole": {
   "-1005730282648": {
    "attiva": true,
@@ -20358,7 +20374,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170747968,
+ "ultimo_update": 170747969,
  "video_utenti": {},
  "visti": {
   "d:10020420|48|624x832": {
