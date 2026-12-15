@@ -31,6 +31,11 @@
    "il": "2026-12-15",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "655888883": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
   "8066933124": {
    "chat": -1005730282648,
    "il": "2026-12-15",
@@ -20345,19 +20350,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005730282648:655888883": {
-   "chat": -1005730282648,
-   "inizio": 1797294343.0,
-   "minuti": 15,
-   "nome": "francesco",
-   "scadenza": 1797295243.0,
-   "target": 50,
-   "uid": 655888883,
-   "username": "giofra_404",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1005730282648": {
    "attiva": true,
@@ -20365,7 +20358,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170747967,
+ "ultimo_update": 170747968,
  "video_utenti": {},
  "visti": {
   "d:10020420|48|624x832": {
