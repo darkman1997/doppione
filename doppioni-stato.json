@@ -5,7 +5,53 @@
    1363500212
   ]
  },
- "bannati": {},
+ "bannati": {
+  "1626122404": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
+  "338816170": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
+  "5193075611": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (27/50)"
+  },
+  "8102228445": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
+  "8650631922": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
+  "8882260288": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
+  "9029993467": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  },
+  "927692991": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (32/50)"
+  },
+  "990109640": {
+   "chat": -1005730282648,
+   "il": "2026-12-15",
+   "motivo": "quota video non raggiunta (0/50)"
+  }
+ },
  "bot_ruolo": {
   "-1005730282648": {
    "banna": true,
@@ -21,18 +67,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005730282648,
-   "mid": 734,
-   "t": 1797293227.0
-  },
-  {
-   "chat": -1005730282648,
-   "mid": 735,
-   "t": 1797293227.8500497
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "meta_visti": {
   "1": [
@@ -16409,6 +16444,10 @@
    "n": "Samu",
    "u": "samueleee05"
   },
+  "536136115": {
+   "n": "mala",
+   "u": "mala420x"
+  },
   "5399310956": {
    "n": "Peppinz",
    "u": "peppinz24"
@@ -17627,125 +17666,37 @@
   }
  },
  "prove_utenti": {
-  "-1005730282648:1626122404": {
-   "chat": -1005730282648,
-   "inizio": 1797292136.0,
-   "minuti": 30,
-   "nome": "J",
-   "scadenza": 1797293936.0,
-   "target": 50,
-   "uid": 1626122404,
-   "username": "",
-   "video": 0
-  },
-  "-1005730282648:338816170": {
-   "chat": -1005730282648,
-   "inizio": 1797292220.0,
-   "minuti": 30,
-   "nome": "D",
-   "scadenza": 1797294020.0,
-   "target": 50,
-   "uid": 338816170,
-   "username": "",
-   "video": 0
-  },
   "-1005730282648:437125804": {
    "chat": -1005730282648,
    "inizio": 1797293227.0,
-   "minuti": 30,
+   "minuti": 15,
    "nome": "Xyxyxyxyxy",
-   "scadenza": 1797295027.0,
+   "scadenza": 1797294127.0,
    "target": 50,
    "uid": 437125804,
    "username": "sonsofanarchy2727",
    "video": 0
   },
-  "-1005730282648:5193075611": {
+  "-1005730282648:536136115": {
    "chat": -1005730282648,
-   "inizio": 1797291586.0,
-   "minuti": 30,
-   "nome": "GC",
-   "scadenza": 1797293386.0,
+   "inizio": 1797293266.0,
+   "minuti": 15,
+   "nome": "mala",
+   "scadenza": 1797294166.0,
    "target": 50,
-   "uid": 5193075611,
-   "username": "gc2901",
-   "video": 27
-  },
-  "-1005730282648:8102228445": {
-   "chat": -1005730282648,
-   "inizio": 1797292340.0,
-   "minuti": 30,
-   "nome": "freket ngul",
-   "scadenza": 1797294140.0,
-   "target": 50,
-   "uid": 8102228445,
-   "username": "frechetengul0",
-   "video": 0
-  },
-  "-1005730282648:8650631922": {
-   "chat": -1005730282648,
-   "inizio": 1797292155.0,
-   "minuti": 30,
-   "nome": "Jul",
-   "scadenza": 1797293955.0,
-   "target": 50,
-   "uid": 8650631922,
-   "username": "",
-   "video": 0
-  },
-  "-1005730282648:8882260288": {
-   "chat": -1005730282648,
-   "inizio": 1797291706.0,
-   "minuti": 30,
-   "nome": "Raffaele",
-   "scadenza": 1797293506.0,
-   "target": 50,
-   "uid": 8882260288,
-   "username": "",
-   "video": 0
-  },
-  "-1005730282648:9029993467": {
-   "chat": -1005730282648,
-   "inizio": 1797291711.0,
-   "minuti": 30,
-   "nome": "No",
-   "scadenza": 1797293511.0,
-   "target": 50,
-   "uid": 9029993467,
-   "username": "",
-   "video": 0
-  },
-  "-1005730282648:927692991": {
-   "chat": -1005730282648,
-   "inizio": 1797292449.0,
-   "minuti": 30,
-   "nome": "Mario",
-   "scadenza": 1797294249.0,
-   "target": 50,
-   "uid": 927692991,
-   "username": "mario12272",
-   "video": 32
-  },
-  "-1005730282648:990109640": {
-   "chat": -1005730282648,
-   "inizio": 1797292491.0,
-   "minuti": 30,
-   "nome": "utente3479",
-   "scadenza": 1797294291.0,
-   "target": 50,
-   "uid": 990109640,
-   "username": "",
+   "uid": 536136115,
+   "username": "mala420x",
    "video": 0
   }
  },
  "regole": {
   "-1005730282648": {
    "attiva": true,
-   "minuti": 30,
+   "minuti": 15,
    "video": 50
   }
  },
- "ultimo_update": 170747735,
+ "ultimo_update": 170747750,
  "visti": {
   "d:10020420|48|624x832": {
    "c": -1005730282648,
