@@ -573,9 +573,7 @@
  "coda_cancellazioni": [],
  "da_cancellare_3m": [],
  "da_lasciare": [],
- "da_lasciare_forzato": [
-  "-1005730282648"
- ],
+ "da_lasciare_forzato": [],
  "meta_visti": {},
  "modalita_gruppo_v1": true,
  "nomi": {
