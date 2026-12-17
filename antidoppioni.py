@@ -62,7 +62,7 @@ ADMIN_CACHE_SEC = 300
 RUOLO_CACHE_SEC = 60
 USERNAME_CACHE_SEC = 3600
 
-PROPRIETARIO_ID = 8798296477  # Francesco: controlla il bot anche se non e admin del gruppo
+PROPRIETARI_ID = {8798296477, 9079835533}  # Francesco: controlla il bot anche se non e admin del gruppo
 
 REGOLE_VIDEO_DEFAULT = 50
 REGOLE_MINUTI_DEFAULT = 30
@@ -1065,7 +1065,7 @@ def _e_admin(chat: dict, user_id, s: dict, msg: dict | None = None) -> bool:
             return True
     if user_id == 1087968824:  # GroupAnonymousBot (admin anonimo del gruppo)
         return True
-    if user_id and int(user_id) == PROPRIETARIO_ID:
+    if user_id and int(user_id) in PROPRIETARI_ID:
         return True
     if not user_id:
         return False
@@ -1646,7 +1646,7 @@ def controlla_scadenze_prove(s: dict) -> None:
             if not prova.get("ultimo_video_ts") or prova.get("avviso_5m_inviato"):
                 prove.pop(chiave, None)
             continue
-        if int(uid) == PROPRIETARIO_ID or int(uid) in _admin_del_gruppo(chat_id, s):
+        if int(uid) in PROPRIETARI_ID or int(uid) in _admin_del_gruppo(chat_id, s):
             prove.pop(chiave, None)
             continue
         try:
@@ -1906,7 +1906,7 @@ def comandi(msg: dict, s: dict) -> None:
         if bot_id and int(uid) == int(bot_id):
             _invia("Non posso bannare me stesso.", chat_id)
             return
-        if int(uid) == PROPRIETARIO_ID or int(uid) in _admin_del_gruppo(chat_id, s):
+        if int(uid) in PROPRIETARI_ID or int(uid) in _admin_del_gruppo(chat_id, s):
             _invia("Non posso bannare un amministratore del gruppo.", chat_id)
             return
         try:
