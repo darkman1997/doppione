@@ -1107,10 +1107,13 @@ def annota_chat(msg: dict, s: dict) -> None:
     c = msg.get("chat") or {}
     cid = c.get("id")
     if cid and c.get("type") in ("group", "supergroup"):
+        nuovo = str(cid) not in (s.get("chats") or {})
         s.setdefault("chats", {})[str(cid)] = {
             "titolo": c.get("title") or "",
             "tipo": c.get("type"),
         }
+        if nuovo:
+            registra_comandi(s)
 
 
 def _dimentica_chat(chat_id, s: dict) -> None:
@@ -1158,6 +1161,7 @@ def _gestisci_mio_ruolo(mcm: dict, s: dict) -> None:
             "tipo": chat.get("type"),
         }
         _aggiorna_ruolo_chat(chat_id, s, ncm)
+        registra_comandi(s)
         return
     s.setdefault("chats", {})[str(chat_id)] = {
         "titolo": titolo,
@@ -1824,26 +1828,43 @@ COMANDI_ADMIN = [
 ]
 
 
-def registra_comandi() -> None:
-    # Menu comandi visibile a tutti nei gruppi (il proprietario deve vederlo
-    # anche se non e admin); l'esecuzione resta riservata ad admin/proprietari.
+def registra_comandi(s: dict | None = None) -> None:
+    # Menu comandi visibile SOLO agli admin dei gruppi e ai proprietari
+    # (PROPRIETARI_ID), anche se non sono admin: per loro si usa lo scope
+    # chat_member su ogni gruppo conosciuto. Agli altri utenti: nessun menu.
     for scope_del in (
         {"type": "default"},
         {"type": "all_private_chats"},
+        {"type": "all_group_chats"},
     ):
         try:
             tg("deleteMyCommands", scope=json.dumps(scope_del))
         except Exception:
             pass
-    for scope in ("all_group_chats", "all_chat_administrators"):
-        try:
-            tg(
-                "setMyCommands",
-                commands=json.dumps(COMANDI_ADMIN, ensure_ascii=False),
-                scope=json.dumps({"type": scope}),
-            )
-        except Exception as e:
-            print("setMyCommands ({}): {}".format(scope, e))
+    try:
+        tg(
+            "setMyCommands",
+            commands=json.dumps(COMANDI_ADMIN, ensure_ascii=False),
+            scope=json.dumps({"type": "all_chat_administrators"}),
+        )
+    except Exception as e:
+        print("setMyCommands (admin): {}".format(e))
+    for cid in list(((s or {}).get("chats") or {}).keys()):
+        if not str(cid).startswith("-"):
+            continue
+        for uid in PROPRIETARI_ID:
+            try:
+                tg(
+                    "setMyCommands",
+                    commands=json.dumps(COMANDI_ADMIN, ensure_ascii=False),
+                    scope=json.dumps({
+                        "type": "chat_member",
+                        "chat_id": int(cid),
+                        "user_id": int(uid),
+                    }),
+                )
+            except Exception as e:
+                print("setMyCommands (proprietario in {}): {}".format(cid, e))
 
 
 def _risolvi_target_utente(testo: str, msg: dict, s: dict) -> tuple[int | None, dict | None, str]:
@@ -2063,7 +2084,7 @@ def ciclo(s: dict, secondi: int) -> None:
         except Exception as e:
             print("salto arretrato non riuscito: {}".format(e), flush=True)
     aggiorna_admin(s)
-    registra_comandi()
+    registra_comandi(s)
     allowed = json.dumps(["message", "edited_message", "my_chat_member"])
     while not _STOP_RICHIESTO and (fine == 0.0 or time.time() < fine):
         adesso = time.time()
