@@ -1,5 +1,9 @@
 {
- "admin": {},
+ "admin": {
+  "-1006095023649": [
+   1075297118
+  ]
+ },
  "bannati": {
   "1041135427": {
    "chat": -1005730282648,
@@ -567,11 +571,63 @@
    "motivo": "quota video non raggiunta (0/50)"
   }
  },
- "bot_ruolo": {},
+ "bot_ruolo": {
+  "-1006095023649": {
+   "banna": false,
+   "cancella": false,
+   "stato": "member"
+  }
+ },
  "cancellati": 0,
- "chats": {},
+ "chats": {
+  "-1006095023649": {
+   "tipo": "supergroup",
+   "titolo": "Dirette ita"
+  }
+ },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006095023649,
+   "mid": 399,
+   "t": 1797535972.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 400,
+   "t": 1797535973.7003293
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 401,
+   "t": 1797535997.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 402,
+   "t": 1797535997.926004
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 403,
+   "t": 1797536013.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 404,
+   "t": 1797536014.1094763
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 405,
+   "t": 1797536048.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 406,
+   "t": 1797536049.4320538
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {},
@@ -745,6 +801,14 @@
    "n": "Kekko",
    "u": "cicciopio18"
   },
+  "1415530946": {
+   "n": "andrea",
+   "u": "calippoo"
+  },
+  "1418774295": {
+   "n": "Andrea",
+   "u": ""
+  },
   "1433459031": {
    "n": "G.p.",
    "u": "g201173"
@@ -820,6 +884,10 @@
   "1738093442": {
    "n": ".",
    "u": "yihomeon"
+  },
+  "1746188311": {
+   "n": "F",
+   "u": "nonloso1926"
   },
   "1748732902": {
    "n": ".",
@@ -1301,6 +1369,10 @@
    "n": "Andrea",
    "u": "andreaf002"
   },
+  "606386355": {
+   "n": "Diderot",
+   "u": "diderot09"
+  },
   "6087870822": {
    "n": "Ma 9890876",
    "u": "marmar90908909"
@@ -1549,6 +1621,10 @@
    "n": "luca",
    "u": "luca4632"
   },
+  "699681660": {
+   "n": "Hhbkk",
+   "u": "snsnsnssnsnsn"
+  },
   "6999443295": {
    "n": "Alessandro",
    "u": "alessandro_00"
@@ -1568,6 +1644,10 @@
   "706688421": {
    "n": "pince",
    "u": "bitchisgang"
+  },
+  "7122209677": {
+   "n": "A DISBEKXM",
+   "u": ""
   },
   "713316056": {
    "n": "Bankai",
@@ -2726,9 +2806,76 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006095023649:1415530946": {
+   "chat": -1006095023649,
+   "inizio": 1797535997.0,
+   "minuti": 30,
+   "nome": "andrea",
+   "scadenza": 1797537797.0,
+   "target": 50,
+   "uid": 1415530946,
+   "username": "calippoo",
+   "video": 0
+  },
+  "-1006095023649:1418774295": {
+   "chat": -1006095023649,
+   "inizio": 1797535972.0,
+   "minuti": 30,
+   "nome": "Andrea",
+   "scadenza": 1797537772.0,
+   "target": 50,
+   "uid": 1418774295,
+   "username": "",
+   "video": 0
+  },
+  "-1006095023649:1746188311": {
+   "chat": -1006095023649,
+   "inizio": 1797535771.0,
+   "minuti": 30,
+   "nome": "F",
+   "scadenza": 1797537571.0,
+   "target": 50,
+   "uid": 1746188311,
+   "username": "nonloso1926",
+   "video": 0
+  },
+  "-1006095023649:606386355": {
+   "chat": -1006095023649,
+   "inizio": 1797536013.0,
+   "minuti": 30,
+   "nome": "Diderot",
+   "scadenza": 1797537813.0,
+   "target": 50,
+   "uid": 606386355,
+   "username": "diderot09",
+   "video": 0
+  },
+  "-1006095023649:699681660": {
+   "chat": -1006095023649,
+   "inizio": 1797536048.0,
+   "minuti": 30,
+   "nome": "Hhbkk",
+   "scadenza": 1797537848.0,
+   "target": 50,
+   "uid": 699681660,
+   "username": "snsnsnssnsnsn",
+   "video": 0
+  },
+  "-1006095023649:7122209677": {
+   "chat": -1006095023649,
+   "inizio": 1797535877.0,
+   "minuti": 30,
+   "nome": "A DISBEKXM",
+   "scadenza": 1797537677.0,
+   "target": 50,
+   "uid": 7122209677,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {},
- "ultimo_update": 170749724,
+ "ultimo_update": 170749732,
  "video_utenti": {},
  "visti": {}
 }
