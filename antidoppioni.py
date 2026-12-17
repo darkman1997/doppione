@@ -1825,23 +1825,25 @@ COMANDI_ADMIN = [
 
 
 def registra_comandi() -> None:
+    # Menu comandi visibile a tutti nei gruppi (il proprietario deve vederlo
+    # anche se non e admin); l'esecuzione resta riservata ad admin/proprietari.
     for scope_del in (
         {"type": "default"},
         {"type": "all_private_chats"},
-        {"type": "all_group_chats"},
     ):
         try:
             tg("deleteMyCommands", scope=json.dumps(scope_del))
         except Exception:
             pass
-    try:
-        tg(
-            "setMyCommands",
-            commands=json.dumps(COMANDI_ADMIN, ensure_ascii=False),
-            scope=json.dumps({"type": "all_chat_administrators"}),
-        )
-    except Exception as e:
-        print("setMyCommands (admin): {}".format(e))
+    for scope in ("all_group_chats", "all_chat_administrators"):
+        try:
+            tg(
+                "setMyCommands",
+                commands=json.dumps(COMANDI_ADMIN, ensure_ascii=False),
+                scope=json.dumps({"type": scope}),
+            )
+        except Exception as e:
+            print("setMyCommands ({}): {}".format(scope, e))
 
 
 def _risolvi_target_utente(testo: str, msg: dict, s: dict) -> tuple[int | None, dict | None, str]:
