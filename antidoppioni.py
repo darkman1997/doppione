@@ -1103,15 +1103,10 @@ def annota_chat(msg: dict, s: dict) -> None:
     c = msg.get("chat") or {}
     cid = c.get("id")
     if cid and c.get("type") in ("group", "supergroup"):
-        chats = s.setdefault("chats", {})
-        esistente = chats.get(str(cid)) or {}
-        voce = {
+        s.setdefault("chats", {})[str(cid)] = {
             "titolo": c.get("title") or "",
             "tipo": c.get("type"),
         }
-        if isinstance(esistente, dict) and esistente.get("in_attesa_admin_dal"):
-            voce["in_attesa_admin_dal"] = esistente["in_attesa_admin_dal"]
-        chats[str(cid)] = voce
 
 
 def _dimentica_chat(chat_id, s: dict) -> None:
@@ -1136,66 +1131,6 @@ def _dimentica_chat(chat_id, s: dict) -> None:
         s["da_lasciare"] = [x for x in s["da_lasciare"] if str(x) != cid]
 
 
-def _lascia_chat_se_non_admin(chat_id, s: dict, forza_check: bool = False, grazia_sec: int = 0) -> bool:
-    cid = str(chat_id or "")
-    if not cid or not cid.startswith("-"):
-        return False
-    ruolo = (s.get("bot_ruolo") or {}).get(cid)
-    if forza_check or ruolo is None:
-        try:
-            ruolo = _aggiorna_ruolo_chat(chat_id, s)
-        except urllib.error.HTTPError as e:
-            if e.code in (400, 403):
-                _dimentica_chat(cid, s)
-                return True
-            return False
-        except Exception:
-            return False
-    if not ruolo:
-        return False
-    stato = ruolo.get("stato") or ""
-    if stato not in ("administrator", "creator", "left", "kicked") and not forza_check:
-        try:
-            ruolo = _aggiorna_ruolo_chat(chat_id, s) or ruolo
-            stato = ruolo.get("stato") or ""
-        except Exception:
-            return False
-    if stato in ("administrator", "creator"):
-        if s.get("da_lasciare"):
-            s["da_lasciare"] = [x for x in s["da_lasciare"] if str(x) != cid]
-        info_chat = (s.get("chats") or {}).get(cid)
-        if isinstance(info_chat, dict):
-            info_chat.pop("in_attesa_admin_dal", None)
-        return False
-    if stato in ("left", "kicked"):
-        _dimentica_chat(cid, s)
-        return True
-    if grazia_sec > 0:
-        info_chat = (s.get("chats") or {}).get(cid) or {}
-        dal = float(info_chat.get("in_attesa_admin_dal") or 0)
-        if dal and (time.time() - dal < grazia_sec):
-            return False
-    try:
-        tg("leaveChat", chat_id=int(cid))
-        print("uscito dal gruppo {} perche non sono admin (stato={})".format(cid, stato))
-    except urllib.error.HTTPError as e:
-        if e.code not in (400, 403):
-            return False
-    except Exception:
-        return False
-    _dimentica_chat(cid, s)
-    return True
-
-
-def controlla_gruppi_non_admin(s: dict) -> None:
-    adesso = time.time()
-    for cid, info in list((s.get("chats") or {}).items()):
-        if not isinstance(info, dict):
-            continue
-        dal = info.get("in_attesa_admin_dal")
-        if dal and (adesso - float(dal) >= 60):
-            _lascia_chat_se_non_admin(cid, s, forza_check=True, grazia_sec=60)
-
 
 def _gestisci_mio_ruolo(mcm: dict, s: dict) -> None:
     chat = (mcm or {}).get("chat") or {}
@@ -1212,14 +1147,11 @@ def _gestisci_mio_ruolo(mcm: dict, s: dict) -> None:
         print("rimosso dal gruppo {} ({})".format(chat_id, titolo))
         return
     if new_st not in ("administrator", "creator"):
-        if old_st in ("administrator", "creator"):
-            _aggiorna_ruolo_chat(chat_id, s, ncm)
-            _lascia_chat_se_non_admin(chat_id, s, forza_check=False, grazia_sec=0)
-            return
+        # Resta nel gruppo anche senza essere admin: per moderare
+        # (cancellare/bannare) gli servono comunque i permessi admin.
         s.setdefault("chats", {})[str(chat_id)] = {
             "titolo": titolo,
             "tipo": chat.get("type"),
-            "in_attesa_admin_dal": time.time(),
         }
         _aggiorna_ruolo_chat(chat_id, s, ncm)
         return
@@ -1249,16 +1181,9 @@ def aggiorna_admin(s: dict) -> None:
             continue
         _dimentica_chat(cid, s)
     s["da_lasciare_forzato"] = restano
-    for cid in list(s.get("da_lasciare") or []):
-        if str(cid).startswith("-") and bot_id:
-            _lascia_chat_se_non_admin(cid, s, forza_check=True, grazia_sec=0)
     for chat in list((s.get("chats") or {}).keys()):
-        if not str(chat).startswith("-"):
-            continue
-        if bot_id:
-            if _lascia_chat_se_non_admin(chat, s, forza_check=True, grazia_sec=0):
-                continue
-        _admin_del_gruppo(chat, s, forza=True)
+        if str(chat).startswith("-"):
+            _admin_del_gruppo(chat, s, forza=True)
 
 
 # --------------------------------------------------------------------------
@@ -2174,10 +2099,6 @@ def ciclo(s: dict, secondi: int) -> None:
             if msg_edit and not e_arretrato(msg_edit):
                 try:
                     annota_chat(msg_edit, s)
-                    cid_e = (msg_edit.get("chat") or {}).get("id")
-                    if cid_e and (msg_edit.get("chat") or {}).get("type") in ("group", "supergroup"):
-                        if _lascia_chat_se_non_admin(cid_e, s, grazia_sec=60):
-                            continue
                     ricorda_nome(msg_edit, s)
                     controlla_link_e_username(msg_edit, s)
                 except Exception as e:
@@ -2188,10 +2109,6 @@ def ciclo(s: dict, secondi: int) -> None:
                 continue
             try:
                 annota_chat(msg, s)
-                cid_m = (msg.get("chat") or {}).get("id")
-                if cid_m and (msg.get("chat") or {}).get("type") in ("group", "supergroup"):
-                    if _lascia_chat_se_non_admin(cid_m, s, grazia_sec=60):
-                        continue
                 ricorda_nome(msg, s)
                 programma_servizio(msg, s)
                 benvenuto(msg, s)
@@ -2203,14 +2120,12 @@ def ciclo(s: dict, secondi: int) -> None:
                 comandi(msg, s)
             except Exception as e:
                 print("salto un messaggio: {}".format(e), flush=True)
-        controlla_gruppi_non_admin(s)
         cancella_scaduti_3m(s)
         controlla_scadenze_prove(s)
         controlla_avvisi_video_5m(s)
         processa_cancellazioni(s)
         salva(s)
         time.sleep(0.5 if s.get("coda_cancellazioni") else 1)
-    controlla_gruppi_non_admin(s)
     cancella_scaduti_3m(s)
     controlla_scadenze_prove(s)
     controlla_avvisi_video_5m(s)
