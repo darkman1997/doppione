@@ -137,6 +137,7 @@ def _stato_vuoto() -> dict:
         "prove_utenti": {},
         "video_utenti": {},
         "da_lasciare": [],
+        "da_lasciare_forzato": [],
         "da_cancellare_3m": [],
         "coda_cancellazioni": [],
     }
@@ -1232,6 +1233,22 @@ def _gestisci_mio_ruolo(mcm: dict, s: dict) -> None:
 
 def aggiorna_admin(s: dict) -> None:
     bot_id = _mio_bot().get("id")
+    restano = []
+    for cid in list(s.get("da_lasciare_forzato") or []):
+        if not str(cid).startswith("-"):
+            continue
+        try:
+            tg("leaveChat", chat_id=int(cid))
+            print("uscito dal gruppo {} su richiesta del proprietario".format(cid))
+        except urllib.error.HTTPError as e:
+            if e.code not in (400, 403):
+                restano.append(cid)
+                continue
+        except Exception:
+            restano.append(cid)
+            continue
+        _dimentica_chat(cid, s)
+    s["da_lasciare_forzato"] = restano
     for cid in list(s.get("da_lasciare") or []):
         if str(cid).startswith("-") and bot_id:
             _lascia_chat_se_non_admin(cid, s, forza_check=True, grazia_sec=0)
