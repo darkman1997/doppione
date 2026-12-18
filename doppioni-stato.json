@@ -594,18 +594,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006095023649,
-   "mid": 2672,
-   "t": 1797587505.0
-  },
-  {
-   "chat": -1006095023649,
-   "mid": 2673,
-   "t": 1797587506.236807
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -16213,17 +16202,6 @@
    "target": 50,
    "uid": 7940760548,
    "username": "ercoccodrillo",
-   "video": 0
-  },
-  "-1006095023649:8761946224": {
-   "chat": -1006095023649,
-   "inizio": 1797586149.0,
-   "minuti": 30,
-   "nome": "امیرمحمد",
-   "scadenza": 1797587949.0,
-   "target": 50,
-   "uid": 8761946224,
-   "username": "",
    "video": 0
   },
   "-1006095023649:8919019258": {
