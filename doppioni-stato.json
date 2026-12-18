@@ -594,18 +594,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006095023649,
-   "mid": 2727,
-   "t": 1797598686.0
-  },
-  {
-   "chat": -1006095023649,
-   "mid": 2728,
-   "t": 1797598687.2345922
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -11694,6 +11683,10 @@
    "n": "GI.",
    "u": "gdg9999"
   },
+  "1215512189": {
+   "n": "Odieuduzysus",
+   "u": "izoapaosksks"
+  },
   "1219789630": {
    "n": "mcgregor",
    "u": "cmregor"
@@ -16288,6 +16281,17 @@
   }
  },
  "prove_utenti": {
+  "-1006095023649:1215512189": {
+   "chat": -1006095023649,
+   "inizio": 1797598865.0,
+   "minuti": 30,
+   "nome": "Odieuduzysus",
+   "scadenza": 1797600665.0,
+   "target": 50,
+   "uid": 1215512189,
+   "username": "izoapaosksks",
+   "video": 0
+  },
   "-1006095023649:557889337": {
    "chat": -1006095023649,
    "inizio": 1797598011.0,
@@ -16323,7 +16327,7 @@
   }
  },
  "regole": {},
- "ultimo_update": 170751401,
+ "ultimo_update": 170751402,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
