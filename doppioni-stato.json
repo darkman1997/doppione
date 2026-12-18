@@ -17074,19 +17074,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:7738937282": {
-   "chat": -1006095023649,
-   "inizio": 1797609693.0,
-   "minuti": 30,
-   "nome": "Hsbdjnddn",
-   "scadenza": 1797611493.0,
-   "target": 50,
-   "uid": 7738937282,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751489,
  "video_utenti": {
