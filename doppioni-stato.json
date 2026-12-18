@@ -586,18 +586,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006095023649,
-   "mid": 2179,
-   "t": 1797560840.0
-  },
-  {
-   "chat": -1006095023649,
-   "mid": 2180,
-   "t": 1797560840.9584236
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -9679,6 +9668,10 @@
    "n": "Daniele",
    "u": "wana1983"
   },
+  "1013923887": {
+   "n": "succo",
+   "u": "sconosciuto00000"
+  },
   "1016598649": {
    "n": "stefan",
    "u": "stefy971"
@@ -10631,6 +10624,10 @@
    "n": "ooo",
    "u": ""
   },
+  "427503572": {
+   "n": "TRX18",
+   "u": "zippourc"
+  },
   "427982397": {
    "n": "boh",
    "u": "freazeer"
@@ -10678,6 +10675,10 @@
   "471990206": {
    "n": "Jj",
    "u": "jj122312"
+  },
+  "483740787": {
+   "n": "nocaption",
+   "u": "greater146"
   },
   "488897264": {
    "n": "Dale",
@@ -13765,18 +13766,16 @@
   }
  },
  "prove_utenti": {
-  "-1006095023649:155663739": {
-   "avviso_5m_inviato": true,
+  "-1006095023649:1013923887": {
    "chat": -1006095023649,
-   "inizio": 1797559609.0,
+   "inizio": 1797561013.0,
    "minuti": 30,
-   "nome": "☺️☺️",
-   "scadenza": 1797561409.0,
+   "nome": "succo",
+   "scadenza": 1797562813.0,
    "target": 50,
-   "uid": 155663739,
-   "ultimo_video_ts": 1797559794.0,
-   "username": "malaga_69",
-   "video": 42
+   "uid": 1013923887,
+   "username": "sconosciuto00000",
+   "video": 0
   },
   "-1006095023649:165561781": {
    "chat": -1006095023649,
@@ -13811,6 +13810,28 @@
    "username": "erbossdezona",
    "video": 0
   },
+  "-1006095023649:427503572": {
+   "chat": -1006095023649,
+   "inizio": 1797561238.0,
+   "minuti": 30,
+   "nome": "TRX18",
+   "scadenza": 1797563038.0,
+   "target": 50,
+   "uid": 427503572,
+   "username": "zippourc",
+   "video": 0
+  },
+  "-1006095023649:483740787": {
+   "chat": -1006095023649,
+   "inizio": 1797561141.0,
+   "minuti": 30,
+   "nome": "nocaption",
+   "scadenza": 1797562941.0,
+   "target": 50,
+   "uid": 483740787,
+   "username": "greater146",
+   "video": 0
+  },
   "-1006095023649:5099131003": {
    "chat": -1006095023649,
    "inizio": 1797560776.0,
@@ -13833,28 +13854,6 @@
    "username": "bdbxjzislalapapaoaooaaooa",
    "video": 0
   },
-  "-1006095023649:653874397": {
-   "chat": -1006095023649,
-   "inizio": 1797559319.0,
-   "minuti": 30,
-   "nome": "Oiiuhh",
-   "scadenza": 1797561119.0,
-   "target": 50,
-   "uid": 653874397,
-   "username": "raffae999",
-   "video": 0
-  },
-  "-1006095023649:6972537177": {
-   "chat": -1006095023649,
-   "inizio": 1797559629.0,
-   "minuti": 30,
-   "nome": "Blade",
-   "scadenza": 1797561429.0,
-   "target": 50,
-   "uid": 6972537177,
-   "username": "",
-   "video": 0
-  },
   "-1006095023649:738225954": {
    "chat": -1006095023649,
    "inizio": 1797559760.0,
@@ -13875,17 +13874,6 @@
    "target": 50,
    "uid": 7555749841,
    "username": "",
-   "video": 0
-  },
-  "-1006095023649:8540209473": {
-   "chat": -1006095023649,
-   "inizio": 1797559399.0,
-   "minuti": 30,
-   "nome": "ZÉ",
-   "scadenza": 1797561199.0,
-   "target": 50,
-   "uid": 8540209473,
-   "username": "victorylap16",
    "video": 0
   },
   "-1006095023649:8552489297": {
@@ -13920,21 +13908,10 @@
    "uid": 9236976901,
    "username": "n0nam3_666",
    "video": 0
-  },
-  "-1006095023649:963210333": {
-   "chat": -1006095023649,
-   "inizio": 1797559246.0,
-   "minuti": 30,
-   "nome": "Ggggg",
-   "scadenza": 1797561046.0,
-   "target": 50,
-   "uid": 963210333,
-   "username": "",
-   "video": 0
   }
  },
  "regole": {},
- "ultimo_update": 170751025,
+ "ultimo_update": 170751028,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
