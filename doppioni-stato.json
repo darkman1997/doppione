@@ -594,7 +594,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006095023649,
+   "mid": 2684,
+   "t": 1797589756.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 2685,
+   "t": 1797589757.3482187
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -12273,6 +12284,10 @@
    "n": "Francesco",
    "u": "carfra77"
   },
+  "216447919": {
+   "n": "Axel123",
+   "u": "axela991"
+  },
   "217087952": {
    "n": "Error3",
    "u": "asrdu33"
@@ -16101,6 +16116,10 @@
    "n": "R",
    "u": "samg289"
   },
+  "950616258": {
+   "n": "noname",
+   "u": "bull3919"
+  },
   "95220924": {
    "n": "Michele",
    "u": "omniavincitamor7"
@@ -16194,6 +16213,17 @@
    "username": "ture044",
    "video": 0
   },
+  "-1006095023649:216447919": {
+   "chat": -1006095023649,
+   "inizio": 1797589672.0,
+   "minuti": 30,
+   "nome": "Axel123",
+   "scadenza": 1797591472.0,
+   "target": 50,
+   "uid": 216447919,
+   "username": "axela991",
+   "video": 0
+  },
   "-1006095023649:413269140": {
    "chat": -1006095023649,
    "inizio": 1797588744.0,
@@ -16215,10 +16245,21 @@
    "uid": 782593038,
    "username": "borofracico",
    "video": 0
+  },
+  "-1006095023649:950616258": {
+   "chat": -1006095023649,
+   "inizio": 1797589756.0,
+   "minuti": 30,
+   "nome": "noname",
+   "scadenza": 1797591556.0,
+   "target": 50,
+   "uid": 950616258,
+   "username": "bull3919",
+   "video": 0
   }
  },
  "regole": {},
- "ultimo_update": 170751367,
+ "ultimo_update": 170751369,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
