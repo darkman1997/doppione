@@ -586,7 +586,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006095023649,
+   "mid": 2239,
+   "t": 1797566996.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 2240,
+   "t": 1797566996.8151865
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -10448,6 +10459,10 @@
    "n": "Samuel",
    "u": "wensam"
   },
+  "254619226": {
+   "n": "ㅤ.",
+   "u": "iijijijiiijjjijijijijijijijiiij"
+  },
   "255549359": {
    "n": "wenerdi019",
    "u": "wenerdi019"
@@ -11556,6 +11571,10 @@
    "n": "Andrea",
    "u": ""
   },
+  "6827425865": {
+   "n": "Niccolò",
+   "u": "godz_niky"
+  },
   "6834779644": {
    "n": "Mik",
    "u": ""
@@ -12292,6 +12311,10 @@
    "n": "Mark",
    "u": "luca1114"
   },
+  "8085317917": {
+   "n": "cicciuzzo",
+   "u": "abram2222"
+  },
   "8087307464": {
    "n": "aosish",
    "u": "eiejdhsh"
@@ -12487,6 +12510,10 @@
   "8293669690": {
    "n": "Marco",
    "u": ""
+  },
+  "8295733003": {
+   "n": "Luca",
+   "u": "sononessun00"
   },
   "8296692813": {
    "n": "...",
@@ -13854,6 +13881,17 @@
   }
  },
  "prove_utenti": {
+  "-1006095023649:254619226": {
+   "chat": -1006095023649,
+   "inizio": 1797566996.0,
+   "minuti": 30,
+   "nome": "ㅤ.",
+   "scadenza": 1797568796.0,
+   "target": 50,
+   "uid": 254619226,
+   "username": "iijijijiiijjjijijijijijijijiiij",
+   "video": 0
+  },
   "-1006095023649:655225957": {
    "chat": -1006095023649,
    "inizio": 1797565961.0,
@@ -13887,6 +13925,17 @@
    "username": "staminchiazza",
    "video": 0
   },
+  "-1006095023649:6827425865": {
+   "chat": -1006095023649,
+   "inizio": 1797566690.0,
+   "minuti": 30,
+   "nome": "Niccolò",
+   "scadenza": 1797568490.0,
+   "target": 50,
+   "uid": 6827425865,
+   "username": "godz_niky",
+   "video": 0
+  },
   "-1006095023649:6859270544": {
    "chat": -1006095023649,
    "inizio": 1797566295.0,
@@ -13898,20 +13947,31 @@
    "username": "",
    "video": 0
   },
-  "-1006095023649:698523587": {
+  "-1006095023649:8085317917": {
    "chat": -1006095023649,
-   "inizio": 1797564851.0,
+   "inizio": 1797566782.0,
    "minuti": 30,
-   "nome": "🌛🌞",
-   "scadenza": 1797566651.0,
+   "nome": "cicciuzzo",
+   "scadenza": 1797568582.0,
    "target": 50,
-   "uid": 698523587,
-   "username": "onlylifeelgood",
+   "uid": 8085317917,
+   "username": "abram2222",
+   "video": 0
+  },
+  "-1006095023649:8295733003": {
+   "chat": -1006095023649,
+   "inizio": 1797566634.0,
+   "minuti": 30,
+   "nome": "Luca",
+   "scadenza": 1797568434.0,
+   "target": 50,
+   "uid": 8295733003,
+   "username": "sononessun00",
    "video": 0
   }
  },
  "regole": {},
- "ultimo_update": 170751052,
+ "ultimo_update": 170751056,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
