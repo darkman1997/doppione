@@ -594,18 +594,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006095023649,
-   "mid": 2755,
-   "t": 1797603840.0
-  },
-  {
-   "chat": -1006095023649,
-   "mid": 2756,
-   "t": 1797603841.0067663
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -13966,6 +13955,10 @@
    "n": ".",
    "u": "username11e"
   },
+  "7314696968": {
+   "n": "CN",
+   "u": ""
+  },
   "7317607373": {
    "n": "Dave",
    "u": "vnsuuv"
@@ -16362,20 +16355,20 @@
    "username": "hamidloubia",
    "video": 0
   },
-  "-1006095023649:671099087": {
+  "-1006095023649:7314696968": {
    "chat": -1006095023649,
-   "inizio": 1797602325.0,
+   "inizio": 1797604180.0,
    "minuti": 30,
-   "nome": "cicc",
-   "scadenza": 1797604125.0,
+   "nome": "CN",
+   "scadenza": 1797605980.0,
    "target": 50,
-   "uid": 671099087,
-   "username": "midoriya_izuku1342",
+   "uid": 7314696968,
+   "username": "",
    "video": 0
   }
  },
  "regole": {},
- "ultimo_update": 170751417,
+ "ultimo_update": 170751418,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
