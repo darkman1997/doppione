@@ -17911,41 +17911,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:5673778541": {
-   "chat": -1006095023649,
-   "inizio": 1797623443.0,
-   "minuti": 30,
-   "nome": "Enzo",
-   "scadenza": 1797625243.0,
-   "target": 50,
-   "uid": 5673778541,
-   "username": "enzolau01",
-   "video": 0
-  },
-  "-1006095023649:9232816020": {
-   "chat": -1006095023649,
-   "inizio": 1797623513.0,
-   "minuti": 30,
-   "nome": "s",
-   "scadenza": 1797625313.0,
-   "target": 50,
-   "uid": 9232816020,
-   "username": "soi1aa",
-   "video": 0
-  },
-  "-1006095023649:9278834553": {
-   "chat": -1006095023649,
-   "inizio": 1797623454.0,
-   "minuti": 30,
-   "nome": ".",
-   "scadenza": 1797625254.0,
-   "target": 50,
-   "uid": 9278834553,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751569,
  "video_utenti": {
