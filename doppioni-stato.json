@@ -16215,17 +16215,6 @@
    "uid": 782593038,
    "username": "borofracico",
    "video": 0
-  },
-  "-1006095023649:8919019258": {
-   "chat": -1006095023649,
-   "inizio": 1797587505.0,
-   "minuti": 30,
-   "nome": "ftorg",
-   "scadenza": 1797589305.0,
-   "target": 50,
-   "uid": 8919019258,
-   "username": "ftorgr",
-   "video": 0
   }
  },
  "regole": {},
