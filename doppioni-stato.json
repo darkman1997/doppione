@@ -17098,19 +17098,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:5414097371": {
-   "chat": -1006095023649,
-   "inizio": 1797612467.0,
-   "minuti": 30,
-   "nome": "Matteo",
-   "scadenza": 1797614267.0,
-   "target": 50,
-   "uid": 5414097371,
-   "username": "m4tte001",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751501,
  "video_utenti": {
