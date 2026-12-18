@@ -17085,17 +17085,6 @@
    "uid": 7738937282,
    "username": "",
    "video": 0
-  },
-  "-1006095023649:8053651659": {
-   "chat": -1006095023649,
-   "inizio": 1797609064.0,
-   "minuti": 30,
-   "nome": "A",
-   "scadenza": 1797610864.0,
-   "target": 50,
-   "uid": 8053651659,
-   "username": "jauahaubsj",
-   "video": 0
   }
  },
  "regole": {},
