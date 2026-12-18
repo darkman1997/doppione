@@ -16260,19 +16260,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:145694326": {
-   "chat": -1006095023649,
-   "inizio": 1797595289.0,
-   "minuti": 30,
-   "nome": "D13g0",
-   "scadenza": 1797597089.0,
-   "target": 50,
-   "uid": 145694326,
-   "username": "d1eg066",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751391,
  "video_utenti": {
