@@ -17891,19 +17891,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:5045616971": {
-   "chat": -1006095023649,
-   "inizio": 1797617382.0,
-   "minuti": 30,
-   "nome": "Ob2543",
-   "scadenza": 1797619182.0,
-   "target": 50,
-   "uid": 5045616971,
-   "username": "tb532",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751558,
  "video_utenti": {
