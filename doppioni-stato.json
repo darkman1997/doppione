@@ -594,7 +594,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006095023649,
+   "mid": 2700,
+   "t": 1797592661.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 2701,
+   "t": 1797592662.1312718
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -14145,6 +14156,10 @@
    "n": "Mklhj",
    "u": "mkjhlopz"
   },
+  "7686164060": {
+   "n": "Giuseppe",
+   "u": "giuseppeee12"
+  },
   "768918500": {
    "n": "Pgl99",
    "u": "rhcp0"
@@ -16211,6 +16226,17 @@
   }
  },
  "prove_utenti": {
+  "-1006095023649:7686164060": {
+   "chat": -1006095023649,
+   "inizio": 1797592661.0,
+   "minuti": 30,
+   "nome": "Giuseppe",
+   "scadenza": 1797594461.0,
+   "target": 50,
+   "uid": 7686164060,
+   "username": "giuseppeee12",
+   "video": 0
+  },
   "-1006095023649:875353449": {
    "chat": -1006095023649,
    "inizio": 1797591777.0,
@@ -16224,7 +16250,7 @@
   }
  },
  "regole": {},
- "ultimo_update": 170751380,
+ "ultimo_update": 170751381,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
