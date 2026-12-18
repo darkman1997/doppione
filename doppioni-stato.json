@@ -594,7 +594,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006095023649,
+   "mid": 3012,
+   "t": 1797638141.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 3013,
+   "t": 1797638142.4472396
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -13030,6 +13041,10 @@
    "n": "——-",
    "u": "x_ntr"
   },
+  "1057910337": {
+   "n": "Pz",
+   "u": "pd1717007"
+  },
   "1058371345": {
    "n": "Hkr",
    "u": "zzzzhkr"
@@ -17935,9 +17950,21 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006095023649:1057910337": {
+   "chat": -1006095023649,
+   "inizio": 1797638141.0,
+   "minuti": 30,
+   "nome": "Pz",
+   "scadenza": 1797639941.0,
+   "target": 50,
+   "uid": 1057910337,
+   "username": "pd1717007",
+   "video": 0
+  }
+ },
  "regole": {},
- "ultimo_update": 170751749,
+ "ultimo_update": 170751750,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
