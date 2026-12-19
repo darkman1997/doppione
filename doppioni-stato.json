@@ -594,18 +594,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006095023649,
-   "mid": 3012,
-   "t": 1797638141.0
-  },
-  {
-   "chat": -1006095023649,
-   "mid": 3013,
-   "t": 1797638142.4472396
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -15641,6 +15630,10 @@
    "n": "no",
    "u": "malede77o"
   },
+  "7516302409": {
+   "n": "Fire",
+   "u": "abrarkamza"
+  },
   "7517335270": {
    "n": "er.emiti",
    "u": "scattomatto0"
@@ -17961,10 +17954,21 @@
    "uid": 1057910337,
    "username": "pd1717007",
    "video": 0
+  },
+  "-1006095023649:7516302409": {
+   "chat": -1006095023649,
+   "inizio": 1797638344.0,
+   "minuti": 30,
+   "nome": "Fire",
+   "scadenza": 1797640144.0,
+   "target": 50,
+   "uid": 7516302409,
+   "username": "abrarkamza",
+   "video": 0
   }
  },
  "regole": {},
- "ultimo_update": 170751750,
+ "ultimo_update": 170751752,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
