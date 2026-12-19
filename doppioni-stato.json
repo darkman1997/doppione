@@ -17967,19 +17967,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:1182448133": {
-   "chat": -1006095023649,
-   "inizio": 1797651000.0,
-   "minuti": 30,
-   "nome": "🤨🤨🤨🤨",
-   "scadenza": 1797652800.0,
-   "target": 50,
-   "uid": 1182448133,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751772,
  "video_utenti": {
