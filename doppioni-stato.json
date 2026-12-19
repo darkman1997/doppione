@@ -17999,19 +17999,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:5425311897": {
-   "chat": -1006095023649,
-   "inizio": 1797704352.0,
-   "minuti": 30,
-   "nome": "C",
-   "scadenza": 1797706152.0,
-   "target": 50,
-   "uid": 5425311897,
-   "username": "natasottoilsegnodeipes",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751808,
  "video_utenti": {
