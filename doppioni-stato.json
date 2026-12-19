@@ -17955,21 +17955,9 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:808452967": {
-   "chat": -1006095023649,
-   "inizio": 1797643393.0,
-   "minuti": 30,
-   "nome": "Sorpresa",
-   "scadenza": 1797645193.0,
-   "target": 50,
-   "uid": 808452967,
-   "username": "n_223",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
- "ultimo_update": 170751761,
+ "ultimo_update": 170751764,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
