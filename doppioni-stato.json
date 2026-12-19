@@ -18019,30 +18019,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:7318835579": {
-   "chat": -1006095023649,
-   "inizio": 1797718218.0,
-   "minuti": 30,
-   "nome": "alloraa",
-   "scadenza": 1797720018.0,
-   "target": 50,
-   "uid": 7318835579,
-   "username": "",
-   "video": 0
-  },
-  "-1006095023649:8988265747": {
-   "chat": -1006095023649,
-   "inizio": 1797718218.0,
-   "minuti": 30,
-   "nome": "marco",
-   "scadenza": 1797720018.0,
-   "target": 50,
-   "uid": 8988265747,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751840,
  "video_utenti": {
