@@ -594,7 +594,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006095023649,
+   "mid": 3081,
+   "t": 1797704352.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 3082,
+   "t": 1797704353.1471405
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -14546,6 +14557,10 @@
    "n": "boh",
    "u": "fuck_your_mam"
   },
+  "5425311897": {
+   "n": "C",
+   "u": "natasottoilsegnodeipes"
+  },
   "5428096884": {
    "n": "Andrea",
    "u": "andreaventuri92"
@@ -17995,9 +18010,21 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006095023649:5425311897": {
+   "chat": -1006095023649,
+   "inizio": 1797704352.0,
+   "minuti": 30,
+   "nome": "C",
+   "scadenza": 1797706152.0,
+   "target": 50,
+   "uid": 5425311897,
+   "username": "natasottoilsegnodeipes",
+   "video": 0
+  }
+ },
  "regole": {},
- "ultimo_update": 170751807,
+ "ultimo_update": 170751808,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
