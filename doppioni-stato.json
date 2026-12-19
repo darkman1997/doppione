@@ -17971,19 +17971,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:327692154": {
-   "chat": -1006095023649,
-   "inizio": 1797667738.0,
-   "minuti": 30,
-   "nome": "idie",
-   "scadenza": 1797669538.0,
-   "target": 50,
-   "uid": 327692154,
-   "username": "idiema",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751780,
  "video_utenti": {
