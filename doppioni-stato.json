@@ -13662,6 +13662,10 @@
    "n": "Simone",
    "u": ""
   },
+  "18442041": {
+   "n": "CF",
+   "u": "mimarzxc"
+  },
   "1847801587": {
    "n": "Ll",
    "u": "gfcvx12"
@@ -17614,6 +17618,10 @@
    "n": "Jason Aldean",
    "u": "jason14779"
   },
+  "9132247988": {
+   "n": ".",
+   "u": "yomamafavdealer"
+  },
   "9135073611": {
    "n": "Teen videos 5$",
    "u": ""
@@ -17971,9 +17979,21 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006095023649:18442041": {
+   "chat": -1006095023649,
+   "inizio": 1797691408.0,
+   "minuti": 30,
+   "nome": "CF",
+   "scadenza": 1797693208.0,
+   "target": 50,
+   "uid": 18442041,
+   "username": "mimarzxc",
+   "video": 0
+  }
+ },
  "regole": {},
- "ultimo_update": 170751788,
+ "ultimo_update": 170751790,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
