@@ -17995,19 +17995,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:6389092325": {
-   "chat": -1006095023649,
-   "inizio": 1797701907.0,
-   "minuti": 30,
-   "nome": "malvimalvi",
-   "scadenza": 1797703707.0,
-   "target": 50,
-   "uid": 6389092325,
-   "username": "malvimalvi101",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751807,
  "video_utenti": {
