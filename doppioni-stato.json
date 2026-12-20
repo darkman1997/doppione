@@ -594,13 +594,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006095023649,
-   "mid": 3132,
-   "t": 1797729130.5770345
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -18047,7 +18041,7 @@
   }
  },
  "regole": {},
- "ultimo_update": 170751856,
+ "ultimo_update": 170751858,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
