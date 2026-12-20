@@ -1,9 +1,24 @@
 {
- "admin": {},
+ "admin": {
+  "-1006059132895": [
+   8884969543,
+   8798296477
+  ]
+ },
  "bannati": {},
- "bot_ruolo": {},
+ "bot_ruolo": {
+  "-1006059132895": {
+   "banna": true,
+   "cancella": true,
+   "stato": "administrator"
+  }
+ },
  "cancellati": 0,
  "chats": {
+  "-1006059132895": {
+   "tipo": "supergroup",
+   "titolo": "No limit"
+  },
   "-1006095023649": {
    "tipo": "supergroup",
    "titolo": "Dirette ita"
@@ -5106,8 +5121,14 @@
   }
  },
  "prove_utenti": {},
- "regole": {},
- "ultimo_update": 170751888,
+ "regole": {
+  "-1006059132895": {
+   "attiva": true,
+   "minuti": 5,
+   "video": 20
+  }
+ },
+ "ultimo_update": 170751892,
  "video_utenti": {},
  "visti": {}
 }
