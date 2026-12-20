@@ -177,18 +177,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 348,
-   "t": 1797783669.2721715
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 347,
-   "t": 1797783668.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -6532,19 +6521,16 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:8297464892": {
-   "avviso_5m_inviato": false,
+  "-1006059132895:1432352890": {
    "chat": -1006059132895,
-   "completato": true,
-   "inizio": 1797783636.0,
+   "inizio": 1797784061.0,
    "minuti": 5,
-   "nome": "luca",
-   "scadenza": 1797783936.0,
+   "nome": ".",
+   "scadenza": 1797784361.0,
    "target": 20,
-   "uid": 8297464892,
-   "ultimo_video_ts": 1797783796.0,
-   "username": "hdoouesjdj",
-   "video": 20
+   "uid": 1432352890,
+   "username": "adjalfj",
+   "video": 0
   }
  },
  "regole": {
@@ -6554,7 +6540,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752168,
+ "ultimo_update": 170752169,
  "video_utenti": {
   "-1006059132895:8297464892": 20,
   "-1006059132895:8645080226": 36,
