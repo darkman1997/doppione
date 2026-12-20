@@ -86,6 +86,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "5582388014": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5911306051": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -181,6 +186,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "9043540719": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "9054706321": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -222,7 +232,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 417,
+   "t": 1797790260.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 418,
+   "t": 1797790260.650534
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -6590,26 +6611,15 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:5582388014": {
+  "-1006059132895:294036038": {
    "chat": -1006059132895,
-   "inizio": 1797789610.0,
+   "inizio": 1797790260.0,
    "minuti": 5,
-   "nome": "G",
-   "scadenza": 1797789910.0,
+   "nome": "Francesco",
+   "scadenza": 1797790560.0,
    "target": 20,
-   "uid": 5582388014,
-   "username": "gsswdh",
-   "video": 0
-  },
-  "-1006059132895:9043540719": {
-   "chat": -1006059132895,
-   "inizio": 1797789553.0,
-   "minuti": 5,
-   "nome": "s",
-   "scadenza": 1797789853.0,
-   "target": 20,
-   "uid": 9043540719,
-   "username": "salsi167",
+   "uid": 294036038,
+   "username": "francy0093",
    "video": 0
   }
  },
@@ -6620,7 +6630,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752190,
+ "ultimo_update": 170752193,
  "video_utenti": {
   "-1006059132895:8297464892": 20,
   "-1006059132895:8645080226": 36,
