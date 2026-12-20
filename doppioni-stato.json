@@ -1,1 +1,5376 @@
-{"admin":{"-1006059132895":[8884969543,8798296477]},"bannati":{},"bot_ruolo":{"-1006059132895":{"banna":true,"cancella":true,"stato":"administrator"}},"cancellati":0,"chats":{"-1006059132895":{"tipo":"supergroup","titolo":"No limit"},"-1006095023649":{"tipo":"supergroup","titolo":"Dirette ita"}},"coda_cancellazioni":[],"da_cancellare_3m":[],"da_lasciare":[],"da_lasciare_forzato":["-1006095023649"],"meta_visti":{},"modalita_gruppo_v1":true,"nomi":{"1002519998":{"n":"Mastiffs a guardia di una fede","u":"enzomastiffs"},"1004087343":{"n":"RichSinner","u":"b3c0888"},"1005365365":{"n":"⛓️‍💥","u":"garfdbbhttyvvvjnkjfyy"},"1008024713":{"n":"Daniele","u":"wana1983"},"1013923887":{"n":"succo","u":"sconosciuto00000"},"1014178865":{"n":"......","u":"doooo131"},"1015395132":{"n":".","u":"simomoretti"},"1016598649":{"n":"stefan","u":"stefy971"},"101733911":{"n":"Gian","u":"enjooi19"},"1021514856":{"n":"Uomo","u":"byz589"},"1028146382":{"n":"B","u":"danielpinko"},"1031229431":{"n":"Sei un","u":"matterk"},"1032076630":{"n":"🎭","u":"v5432101"},"1041135427":{"n":".","u":"pachino1011"},"1054413047":{"n":"fresco","u":"fresco684"},"1055642546":{"n":"——-","u":"x_ntr"},"1057910337":{"n":"Pz","u":"pd1717007"},"1058371345":{"n":"Hkr","u":"zzzzhkr"},"106483790":{"n":"Piersilvio","u":"piessebi01"},"1066070518":{"n":"M.m","u":"yu_a887"},"1070880502":{"n":"Nikcast","u":"nickcast"},"1071269547":{"n":"S.t","u":""},"1072378710":{"n":"Senza","u":"dimonzoul88"},"1075844428":{"n":"io","u":"niccaaallloo"},"1076876585":{"n":"Caronte","u":"caronte66653"},"1084034149":{"n":"mksjjuudhhs","u":"pkokosjsuuu"},"1085447691":{"n":"Ivan","u":"i1v2a3"},"1088238267":{"n":"Gianluca","u":"gianlumagro"},"1094306534":{"n":"Stefano","u":""},"1096063480":{"n":"Dome","u":""},"1105837555":{"n":"Greg","u":"greg_yes"},"110631824":{"n":".","u":"agisteuns"},"1106593611":{"n":"Paolo","u":"artorias_23"},"1116198181":{"n":"Walter","u":"nnnniiii"},"1116493732":{"n":"Teo","u":"teuuuzzz"},"1116895549":{"n":"king","u":"kingggggrw"},"1123864114":{"n":"Mimo","u":"mmstorm"},"1125786783":{"n":"64","u":"trdr543"},"1131508754":{"n":"LA","u":""},"1132834932":{"n":"Andrew","u":""},"1135996845":{"n":"Tg","u":"user0000700"},"1136897450":{"n":"luigi","u":"buffo_uranoso"},"1159517067":{"n":"Riccardo","u":"ricc8888"},"1160575588":{"n":"Ml","u":"ttr90l"},"1162729391":{"n":"🙃","u":"marianoemir"},"1166213360":{"n":"Miran","u":"nicl59"},"1182448133":{"n":"🤨🤨🤨🤨","u":""},"1182942171":{"n":"terminator","u":"user0293726"},"1184409907":{"n":"MAX","u":"maxhappyy"},"1186355932":{"n":"folkerradio058","u":""},"1187345550":{"n":"Basbabajanan","u":"hdhjsjssj_hahaha"},"1187590961":{"n":"Simo","u":"siimonee88"},"1188206611":{"n":"Ahahaha","u":"solarmoonli"},"1194093410":{"n":"Mm","u":"carl61"},"1202688660":{"n":"Giovanni","u":"giov4nni90"},"1209168867":{"n":"….fhjhhuh…","u":"pjd_tiogsti"},"1212407404":{"n":"massimo","u":"imassino"},"1215088717":{"n":"GI.","u":"gdg9999"},"1215512189":{"n":"Odieuduzysus","u":"izoapaosksks"},"1219789630":{"n":"mcgregor","u":"cmregor"},"1220552990":{"n":"sconosciuto8822","u":"imdiro"},"1222554618":{"n":"bologna80","u":"bologna980"},"1224380412":{"n":"V","u":"eohomvr"},"1228202586":{"n":"Sis","u":"xpressct"},"1229808454":{"n":"Angela","u":"angela24577890"},"1234488859":{"n":"Xod","u":"deketelear3"},"1235551260":{"n":"Matteo","u":"matteodalla8"},"1243835502":{"n":"Beppe","u":"porcodiocanebastard"},"1249198786":{"n":"Luca","u":"zucco_di_frutt4"},"1249239545":{"n":"..","u":"hshanddnfn"},"125089897":{"n":"Marco","u":"rrrvan"},"1257062657":{"n":"kb","u":""},"126249109":{"n":"h","u":"gurkers"},"1263630097":{"n":"Gang","u":"ng2286"},"127029726":{"n":"Salvatore","u":"banco1987"},"1270682519":{"n":"...","u":"tudurm"},"1275808256":{"n":"tregna","u":"tregn4"},"1286628144":{"n":"xjjdjsns","u":"robbertino02"},"1288959022":{"n":"Giovy💙","u":"giovy3421"},"1292629679":{"n":".","u":"p0009999"},"1296056436":{"n":"Io","u":"puykxiyb"},"1296205121":{"n":".","u":"delonolo"},"1302527226":{"n":"Grurgu","u":"kap057"},"1313882646":{"n":"Johnsoo","u":"johnsoo12"},"1326397502":{"n":"Neck","u":""},"1331874435":{"n":"Da","u":"davy2574"},"1332140243":{"n":"M.","u":"emme_pi_89"},"1332687200":{"n":"L","u":"lcimboftw"},"1334187073":{"n":"dom","u":"fozzanapoli7"},"1339506476":{"n":"Harry","u":"harryfield"},"1339809618":{"n":"!","u":"bjbjbjbl"},"1343584610":{"n":"Gisnank","u":"bsmgg"},"1344626346":{"n":"idk","u":"idkkkidkkkidkkk"},"1348638168":{"n":"Toto'","u":"urizzu"},"1351410433":{"n":"filippo","u":""},"1351457643":{"n":"Ale","u":"alessio1932"},"1353123164":{"n":"Ciliegia","u":"ciliegia99"},"1360707379":{"n":"Shaky","u":"orcoy"},"1363500212":{"n":"Oba1358","u":"oobbaa13"},"1365384620":{"n":"Matt","u":"matz84"},"1373211660":{"n":"amir","u":"boyka169"},"1382095603":{"n":"matteo","u":""},"138982944":{"n":"Samael","u":"samael97"},"1389903398":{"n":"Matte","u":""},"13916691":{"n":"Giuseppe","u":"cataldig"},"1401228207":{"n":"Kekko","u":"cicciopio18"},"140231285":{"n":"Tinotinho","u":"anoonimusss"},"1415530946":{"n":"andrea","u":"calippoo"},"1418774295":{"n":"Andrea","u":""},"1429669404":{"n":"ncxo","u":"noxfutux"},"1429975183":{"n":"Pietro","u":"pietro078"},"1432352890":{"n":".","u":"adjalfj"},"1432575029":{"n":"匚","u":"catell0"},"1433459031":{"n":"G.p.","u":"g201173"},"1433686513":{"n":"Adysvn","u":"aiahbkf"},"1442445708":{"n":"Andrea","u":"ggggggbji"},"1450572416":{"n":"daniele","u":"lelekjuk"},"145694326":{"n":"D13g0","u":"d1eg066"},"146024680":{"n":"Francesco","u":"dastan194"},"1465089151":{"n":"Fulmine","u":""},"146726444":{"n":"Proofix","u":"proofix"},"1472256391":{"n":"K","u":"chevin78"},"1473997243":{"n":"MA","u":"ma_19_87"},"1508902748":{"n":"Montevelino","u":"montevelino73"},"150938162":{"n":".","u":""},"1511656067":{"n":"Bruce","u":"l1976be"},"154350541":{"n":"Gabriele","u":"gabriele_1501"},"1553652255":{"n":"giuseppe","u":"pe069"},"155663739":{"n":"☺️☺️","u":"malaga_69"},"156272373":{"n":"Wall-e","u":"wall_e30"},"1570094494":{"n":"Gjckdb","u":""},"1570182510":{"n":"Andre","u":"andreross123"},"157384171":{"n":"Carlo","u":"nonsonocarlo"},"1591089458":{"n":"Marco","u":""},"1602254460":{"n":"Gab","u":"gabry_1_7"},"1610594655":{"n":"mnasdfqwe","u":"ciccio132"},"1615712354":{"n":"Jes","u":"stelloooff"},"1616044556":{"n":"Dream land","u":"the_bad_boy1"},"1618118127":{"n":"tyroone","u":"whyttoll"},"1626122404":{"n":"J","u":""},"1641157778":{"n":"M. Atilla","u":"maa1989"},"1647019027":{"n":"Wrt","u":"pre10000000000"},"1654489111":{"n":"..","u":""},"165561781":{"n":"king","u":"plug0101"},"1658963417":{"n":"Giacomo","u":"giacoooo_c"},"1659841589":{"n":"Bella","u":"bella_cina"},"166495166":{"n":"BlackOut","u":""},"1672797104":{"n":"Ale","u":"alessio202122"},"1674323036":{"n":"Simone","u":"simons96ax"},"1681152097":{"n":"007","u":"ct000104"},"169993457":{"n":"Miiiii","u":"vacgvdy"},"1704671324":{"n":"Mats","u":"olandesevolante2"},"1705488541":{"n":"Gianni","u":"gianniras1990"},"1708604082":{"n":"Username","u":""},"1709264778":{"n":"Gugghenheim","u":"ladydcmlt"},"1725254746":{"n":"Erik","u":""},"1738093442":{"n":".","u":"yihomeon"},"1746188311":{"n":"F","u":"nonloso1926"},"174746099":{"n":"Sick","u":"sick2308"},"1748732902":{"n":".","u":"cazzimiei22"},"1756116983":{"n":"P","u":"pom_2021"},"1757228381":{"n":".","u":""},"1764514091":{"n":"Eccomi","u":""},"176892938":{"n":"Purplelion2345","u":"purplelion1267"},"177393483":{"n":"A","u":"royrogers83"},"1780494384":{"n":"Chiara","u":"chiaretttaaa"},"178143413":{"n":"Seb","u":"hateful8"},"178677441":{"n":"G","u":"xmelagodox"},"1798603686":{"n":"Jack","u":""},"1800471691":{"n":"Bao","u":"caktus0137"},"1800916041":{"n":"🐶 Der Immer Geile Sven 44 Bi","u":""},"18133638":{"n":"Biondo","u":"talebabatto1"},"1815079209":{"n":"Ciao","u":"zltn87"},"184009236":{"n":"Simone","u":""},"18442041":{"n":"CF","u":"mimarzxc"},"1847801587":{"n":"Ll","u":"gfcvx12"},"1848316408":{"n":"Samsara","u":"samsaradeabbw"},"1857187665":{"n":"Pff","u":"essenake"},"1858530680":{"n":"Power","u":"powerneda"},"185956355":{"n":"L","u":"leonxone"},"186281933":{"n":"Dio","u":"marton090"},"1878960752":{"n":"Stefano🦾","u":"donvitosfe"},"1879412301":{"n":".","u":""},"1888383759":{"n":"I","u":""},"1890691309":{"n":"Giovanni","u":"oquca"},"1898738917":{"n":"Pierpy","u":"pierpi98"},"190144240":{"n":"S","u":"ffwm30"},"1903280355":{"n":"Marrio","u":"mariolo1"},"1906765795":{"n":"Eman","u":"eman_022"},"1914342470":{"n":"Xtmr","u":""},"1917653980":{"n":"🇪🇸🇪🇸","u":""},"1925916365":{"n":"Bonshjehwh","u":"nonsocomechiamarmi48"},"1926472175":{"n":"Leo","u":"eddy_ocame"},"1930658003":{"n":".","u":"boh550"},"1931030126":{"n":"Sa","u":"sadddeee"},"1932180072":{"n":"Malick","u":"malick15abd"},"196252388":{"n":"( ͡° ͜ʖ ͡°)","u":"bgjpn"},"196284885":{"n":"Qualcuno","u":"qualcu"},"1969282682":{"n":"🌺🌷Bobonco🌹🌺","u":"nana3666"},"1970773351":{"n":"Mas","u":"kasifla"},"1973489067":{"n":"Salvo","u":"ture044"},"1985173515":{"n":"M","u":"fantasy27d23"},"1996344809":{"n":"Mauro","u":"napoli8687"},"2002532790":{"n":"FP","u":"aaalllddr"},"2004320114":{"n":"Chimera","u":"forestaumbra"},"200561828":{"n":"eisenheim","u":"wonkasp"},"2035643378":{"n":"Mark","u":"markp_81"},"2040598193":{"n":"user","u":"utente1256"},"204231297":{"n":".Tomm","u":"tomm1111111111"},"205473454":{"n":"G.P.","u":"gp100476"},"2057725485":{"n":"bibbia preziosa","u":"gruccino"},"206302409":{"n":"Pippofranco","u":""},"2069392385":{"n":"bascaf","u":"frassig"},"2072895099":{"n":"2022","u":"utente245091"},"207842613":{"n":"Reps","u":"tgtgtg8989"},"208820140":{"n":"soffu","u":"soffunlucky"},"2101781135":{"n":"M","u":"malaui"},"2125700930":{"n":"1Fall","u":"fall_luc"},"2127608025":{"n":"Dvd","u":"dvdmrs76"},"214009696":{"n":"Patt","u":"karmaaa_42"},"2142301207":{"n":"Ky","u":"mkycr1"},"2146785482":{"n":"V86","u":"supermariobross86"},"216410477":{"n":"Francesco","u":"carfra77"},"216447919":{"n":"Axel123","u":"axela991"},"217087952":{"n":"Error3","u":"asrdu33"},"218913506":{"n":"Lore","u":"o_znero"},"228709490":{"n":"I2","u":""},"229082360":{"n":"D","u":"jjdiegzyy"},"231121185":{"n":"Solaire","u":"solaire000"},"23295066":{"n":"C","u":"thepurplegang"},"23444818":{"n":"Fra","u":"fra_1323"},"235257871":{"n":"WW","u":"ciaolino"},"236205004":{"n":"U17","u":"rufy1717"},"237334674":{"n":".","u":"mapprcodio"},"237998285":{"n":"Alex","u":"alex99798"},"249429808":{"n":"Davide","u":"ferraridavide87"},"253282065":{"n":"Samuel","u":"wensam"},"254619226":{"n":"ㅤ.","u":"iijijijiiijjjijijijijijijijiiij"},"255549359":{"n":"wenerdi019","u":"wenerdi019"},"262937945":{"n":"Mark","u":"mark19880"},"264528635":{"n":"🦁","u":"l3onaur"},"266253184":{"n":"Stankovic","u":""},"267687252":{"n":"Maister","u":"maister990"},"274564031":{"n":"er","u":"erbossdezona"},"279021821":{"n":"fino alla fine","u":"tvb83"},"28106669":{"n":"MM","u":"mm911000"},"2836280":{"n":"Alex_c","u":"alex21_ac"},"283914936":{"n":".","u":"sisiokdai"},"288189562":{"n":"VISION","u":"visionquattro"},"293181741":{"n":"Nerone196","u":"nerone196"},"294036038":{"n":"Francesco","u":"francy0093"},"294345901":{"n":"c","u":"maggicaroma10"},"294967763":{"n":"Luigi","u":"mvsn64"},"297535156":{"n":"@Aber26","u":"alidigabbiano24"},"299769408":{"n":"MAr80","u":"maverikkk"},"300356937":{"n":"​⁠﻿​⁠﻿​⁠﻿","u":""},"302291974":{"n":"Ivan🐺","u":"belvuz"},"303123521":{"n":"P","u":"pbonolis"},"303670033":{"n":"Savana","u":"shhhh_121"},"307486689":{"n":"Zaaaaach","u":"zach22222"},"309824442":{"n":"Lorenzo","u":"lorenzo86756"},"310175784":{"n":".,","u":"gryhb57"},"311587771":{"n":"Fabio","u":"fabiodib22"},"312480961":{"n":"Best in the world","u":"bestinthew"},"313616699":{"n":"SoClose","u":"soclose"},"315119186":{"n":"S","u":"irriflessivo"},"316559111":{"n":"Marco","u":"bentley99y"},"319106553":{"n":"Vi","u":"enzoba"},"320961999":{"n":"S","u":"filippo_champagne"},"321912580":{"n":"Il Notaio","u":"il_notaio"},"322374118":{"n":"S","u":"wavee93"},"325504361":{"n":"Cris","u":"crisxbx"},"327692154":{"n":"idie","u":"idiema"},"328574597":{"n":"Yolo","u":""},"334917865":{"n":"Franco","u":"francoscaleri"},"336494451":{"n":"Vitiz","u":"viphgroupo"},"336704798":{"n":"A..F","u":"afafff98"},"338660553":{"n":"white1995","u":"whiteblu1995"},"338816170":{"n":"D","u":""},"342823030":{"n":"Pablo","u":"babush14"},"351501211":{"n":"Aleale","u":"decio27"},"352840577":{"n":"😎","u":"mestesso1212"},"353328037":{"n":".","u":"srrrrda"},"360160172":{"n":"David","u":"david_sky9"},"360221415":{"n":"🖤","u":""},"371047858":{"n":"Matthew","u":"matth3wss"},"371961013":{"n":"Riccardo","u":"riccardo_19999"},"373179593":{"n":"L","u":""},"381433881":{"n":"David","u":"dman155"},"387895212":{"n":"non lo so neanche io","u":"filipp_pino"},"390331022":{"n":"Ni","u":"nih8889"},"396593531":{"n":"Non","u":""},"399912975":{"n":"Mark","u":""},"400717970":{"n":"Gianni","u":"giianniii"},"402664205":{"n":"Brz","u":"borz16"},"403535560":{"n":"Gabriele","u":"gabriwe012"},"409228643":{"n":"el chapo","u":"elchapo129"},"412153614":{"n":"Frank","u":"frankk81"},"413269140":{"n":"Beppe","u":"santo0003"},"416983663":{"n":"Kirito","u":"kirito_uchiha"},"421708892":{"n":"ooo","u":""},"426687675":{"n":"🖕🏻","u":"ton11110"},"427503572":{"n":"TRX18","u":"zippourc"},"427982397":{"n":"boh","u":"freazeer"},"437125804":{"n":"Xyxyxyxyxy","u":"sonsofanarchy2727"},"438031353":{"n":"Fraxeyy","u":"fraxey"},"439077405":{"n":"A","u":"rotywzs"},"440237817":{"n":"S","u":""},"448365709":{"n":"Andrule","u":"dnsnll"},"449873029":{"n":"Marco","u":"dark_swd"},"450017663":{"n":"Y","u":"frderichssscvg"},"451636435":{"n":"Dom","u":"dom11190"},"458411310":{"n":"Manuel","u":"gfra90"},"459393573":{"n":"$","u":"dddontkn2"},"461666847":{"n":"aiama","u":"gagagagaaga"},"463250763":{"n":"Tiz","u":"ab15052015"},"470891696":{"n":"Matteo","u":"fucksuuccc"},"471990206":{"n":"Jj","u":"jj122312"},"483740787":{"n":"nocaption","u":"greater146"},"488897264":{"n":"Dale","u":"adalgino"},"489201418":{"n":"Crab","u":"boh8992003"},"490297900":{"n":"GABBO","u":"enduni"},"490598613":{"n":"I05","u":""},"490996802":{"n":"nessuno","u":"nessun7"},"491313738":{"n":"Cas","u":"castreee"},"495592620":{"n":"Nurkao","u":"nurkao1"},"496821566":{"n":"Andrea","u":"lafenice37"},"497755211":{"n":"Ale","u":"valessrtb"},"5000364260":{"n":"Devon","u":"d3v0n77"},"5001121474":{"n":"Aaa","u":""},"5015924693":{"n":"nicola0976","u":"nicola0976"},"5016952259":{"n":".","u":"bubblegum690"},"5023945513":{"n":"Gc","u":"maghico"},"5024393154":{"n":"siocio.","u":"amighettosiccio"},"5032021063":{"n":"Andrea","u":"andrei19081"},"5039165419":{"n":".","u":""},"5041598645":{"n":"Tutu01","u":"vv01020"},"5045616971":{"n":"Ob2543","u":"tb532"},"5047137230":{"n":"Pino","u":""},"5052192651":{"n":"Batman","u":"zzjzjzhz"},"505748062":{"n":"kecor","u":"kecorp"},"5057810873":{"n":".","u":""},"506064924":{"n":"sgrogno","u":"sgrogno"},"506359573":{"n":"Hohoho","u":"hohoho202"},"507065231":{"n":"Almir","u":"akr2112"},"5074006993":{"n":"Peppi00","u":"gggiu77"},"5078025928":{"n":"..","u":"nnnmmzzh"},"507879545":{"n":"biochimico","u":"usernamefalso"},"508282754":{"n":"okk","u":"bohhhhhhhhhhhhhhhhhhhhhhhhhh"},"508514213":{"n":"Nico🛳️","u":"aaaaa124421"},"509536331":{"n":".,.","u":"tyrgu5"},"5099131003":{"n":"unknow","u":"weshpot0"},"5109019416":{"n":"Noi ❤️","u":""},"5117200770":{"n":"Nikòlaos","u":"nikolaos28"},"5123885236":{"n":"Leo","u":"giagio2026"},"513054283":{"n":"Mariuccio","u":"ilbelmario"},"513064091":{"n":"S","u":"enomis00"},"513288598":{"n":"LORIS","u":""},"513293240":{"n":"Fra","u":"ombrener"},"5148425749":{"n":",","u":"hasbullahab"},"5148841633":{"n":"Monma","u":"monma"},"515806665":{"n":"E","u":""},"5173562253":{"n":"Checcoz","u":"cit3muert0"},"517850147":{"n":"Msp37","u":"msp37"},"5193075611":{"n":"GC","u":"gc2901"},"5199340010":{"n":"Alee","u":"aleeetale"},"520020988":{"n":"🦅","u":"uccellorapace"},"5201785648":{"n":"Crepapa","u":"crepapa"},"520705431":{"n":".","u":"r13832"},"5212036208":{"n":"Jack","u":"ottonez"},"521217615":{"n":"Marco","u":"mm0789"},"5224377526":{"n":"Lunarossa","u":"stellinanotturna"},"5241968502":{"n":"Jokerinho","u":"dadone69"},"524362081":{"n":"T","u":"tbmso"},"5248212976":{"n":"Marco","u":"marcomalamala"},"5264203910":{"n":"g","u":""},"5268264119":{"n":"..","u":"antoniohdsr"},"5275478547":{"n":".","u":""},"5287309562":{"n":"oliveira80","u":"forzaroma192"},"5298194379":{"n":".","u":""},"5308666862":{"n":"_","u":"marc7001"},"5313822918":{"n":"hell0838838","u":"hell0637"},"532606832":{"n":"marco","u":"marcoxyxy"},"533067928":{"n":"Samu","u":"samueleee05"},"534277565":{"n":"Horus","u":"horus9314"},"5351161952":{"n":"Tiziano","u":""},"5353320313":{"n":"Alessandro","u":""},"5353935732":{"n":"000","u":"ciaoo22344"},"535425424":{"n":"Lewis","u":""},"536136115":{"n":"mala","u":"mala420x"},"5370716741":{"n":"Gian","u":"giann1810"},"5378361670":{"n":"Mister","u":"foreveralone89"},"5380828798":{"n":"Dos","u":"yupiter2525"},"5399310956":{"n":"Peppinz","u":"peppinz24"},"5413029165":{"n":"Danilo","u":"a65747"},"5414097371":{"n":"Matteo","u":"m4tte001"},"5421686726":{"n":"lorenzist096","u":"n0nnepossopiu"},"542498678":{"n":"boh","u":"fuck_your_mam"},"5425311897":{"n":"C","u":"natasottoilsegnodeipes"},"5428096884":{"n":"Andrea","u":"andreaventuri92"},"5446167180":{"n":"C","u":"c6990"},"5447784114":{"n":"Denny","u":""},"5457123334":{"n":"M","u":"ernesto_7337"},"545908112":{"n":"Fr","u":"rcfmp"},"5468553068":{"n":"ggdfhvx","u":""},"5471113766":{"n":"tantra 💯","u":"tantralove2"},"5476565778":{"n":"@+","u":""},"5507583699":{"n":".","u":"maroctti39"},"5513195900":{"n":"Marco","u":"astro0006"},"551373288":{"n":"Sxxxxxxxx","u":"sx_915"},"552588826":{"n":"Anto 🌈","u":"v4anto"},"5528075105":{"n":"Bad","u":"cr_dt7"},"554222094":{"n":"toppweed","u":"toppweedd"},"5543539901":{"n":"Angelo","u":""},"5550357051":{"n":"Sonoio","u":"dajeroma1927"},"5554651190":{"n":"lelelelele","u":"bdbxjzislalapapaoaooaaooa"},"5568901950":{"n":"Ale","u":"ale_ssiotv"},"557889337":{"n":"Og","u":"ogjvrt"},"5583991730":{"n":".","u":""},"558738329":{"n":"Max","u":"max_7719"},"5593269305":{"n":"Giovanni","u":"gio2592"},"5602911225":{"n":"Cicrocra","u":"cricrocra8998"},"5608539494":{"n":"G","u":"gi0610"},"561181665":{"n":"Wolfman07","u":"wolfman07"},"561236433":{"n":"La paura 90","u":"la_paura90"},"5613879668":{"n":"G&A.!","u":"pestillaqw"},"5614845083":{"n":"Bruce","u":""},"5633927341":{"n":"marco","u":"marcoss_ss"},"5644018568":{"n":"Aesse","u":"aesse88"},"5650554678":{"n":"Gabriele","u":"pioppobaudo"},"5656283675":{"n":"Buzz","u":"userbothsys"},"566083982":{"n":"Francesco","u":"papo750"},"5673778541":{"n":"Enzo","u":"enzolau01"},"5692666893":{"n":"🕷️🕷️🕷️","u":"zoro7701"},"569718820":{"n":"Pi[","u":"mcr069"},"5707282363":{"n":"Michele","u":"mlexxxxl"},"5710668863":{"n":".","u":"lillsnap"},"5717976390":{"n":"Manuel","u":"urca0"},"5718212460":{"n":"Luigi","u":"gattopollo"},"5719032232":{"n":"I","u":"green98766"},"5729135692":{"n":"Casper","u":"casp3r00"},"5734232191":{"n":"Gabriele","u":""},"5751836967":{"n":"Giova","u":"giovanniaguanno"},"5753170831":{"n":"gagagag","u":"zdzmolll"},"575427516":{"n":"OrsoBianco","u":"orsobruno80"},"5770804210":{"n":".","u":"vambra"},"5772758654":{"n":"t.","u":"s19giu"},"5778773952":{"n":".-.","u":""},"5780494137":{"n":"M","u":"vipzzzzzzzztr"},"5816899001":{"n":"D","u":"tfhbfdy"},"5833417054":{"n":"Livio","u":"ll1985t"},"5835824850":{"n":"Username","u":""},"5843295365":{"n":"Alessandro","u":"aaksndn727"},"5864746182":{"n":"👮‍♂️GUARDIA ALBANESE","u":"bingusss"},"5880546619":{"n":"😗","u":"patatino56"},"5886955180":{"n":"Masterofpain","u":"mop12340"},"58872779":{"n":"rodrigo","u":""},"5887885837":{"n":"Bull.. One","u":"gladio78"},"5897472460":{"n":"R","u":""},"5905341615":{"n":"Segolas","u":"segolas_10"},"5911306051":{"n":"Ma89","u":"marioottimo"},"592533430":{"n":"Pittat9","u":"pittat9"},"593816113":{"n":"Vincenzo","u":"v1nc30"},"5943090401":{"n":"FRÀ","u":"talefra"},"5943549233":{"n":"Sand","u":"dabadick"},"5948620898":{"n":"M","u":""},"5961089287":{"n":"E","u":"esbpsf"},"5971195609":{"n":"Andrea","u":"andrea4bleach"},"59725031":{"n":"FranCiccio☕️","u":"philo74"},"5980751621":{"n":"Ale","u":"ale097337"},"5981341086":{"n":"Utente","u":""},"600285892":{"n":"Luca","u":"luca57747"},"6010263172":{"n":"alex","u":"a19271927a"},"602128941":{"n":"Vincenzo","u":"v_d_s03"},"6034950886":{"n":"Ciro💤","u":"slenderman33333"},"604209354":{"n":"…","u":"fhdhahfja"},"6046683547":{"n":"kplo","u":"cri4568"},"605480206":{"n":"Andrea","u":"andreaf002"},"606386355":{"n":"Diderot","u":"diderot09"},"6087870822":{"n":"Ma 9890876","u":"marmar90908909"},"6102290970":{"n":"Roby","u":"olimroma"},"610517898":{"n":"Ricc","u":""},"6117116288":{"n":"?","u":"benzer899"},"6122486770":{"n":"Antonio1970","u":""},"6127712357":{"n":"Simone","u":"pixies3"},"613967370":{"n":"F","u":""},"6141041970":{"n":"Nawafar","u":"zuzzibus6"},"6146131388":{"n":"Shenaz","u":""},"6167054819":{"n":"Trinacria ☕","u":"punto86"},"6170229400":{"n":"boh.","u":"non_so_come_mi_chiamo"},"6194994782":{"n":"Nessuno","u":""},"619660955":{"n":"…","u":"fns125"},"621213279":{"n":"A","u":""},"622735581":{"n":"Hamidloubia","u":"hamidloubia"},"623157097":{"n":"torre","u":""},"624618802":{"n":"Argo","u":"ulysseide"},"6254034308":{"n":"Aa","u":""},"626750747":{"n":"rick","u":"oiufnf"},"6279361":{"n":"🔃☕️ⓜⒶⓇⓀⓄ","u":"markopot"},"628795529":{"n":".","u":"vicio10"},"6298206552":{"n":"Gc","u":"uragano_folle"},"630052851":{"n":"Xxe","u":"giacomino_123"},"631114325":{"n":"Lello","u":"nap574"},"631569449":{"n":"Juan Paul","u":"juan_paul00"},"6318499696":{"n":"Marco","u":"marcoooookk"},"632279909":{"n":"Stefano160721","u":"adabadai"},"632701586":{"n":"Traff","u":"p_skinnt"},"633961618":{"n":"Chris","u":"user54902"},"6346270142":{"n":"Il camionista ☕️☕️☕️","u":"il_siciliano"},"634972760":{"n":"Davide","u":"da90211"},"6352934422":{"n":"Tizy381x","u":""},"6353963750":{"n":"lghwt","u":"marvkffj"},"636620756":{"n":".","u":"sampei2004"},"638176863":{"n":"Djjxizsndkcn","u":"hdjdbdjxdhhd"},"6389092325":{"n":"malvimalvi","u":"malvimalvi101"},"6389826303":{"n":"E vabbè 😂","u":"e_vabbe"},"6395893068":{"n":"filullo","u":""},"639707151":{"n":"Gabri","u":""},"640014641":{"n":"Bra","u":"bibo334"},"640820430":{"n":"David Bowman","u":"davidbooman"},"640853160":{"n":"ViNc","u":"machete84b"},"6410853983":{"n":"Beppe","u":"beppetek"},"644695978":{"n":"Fabrizio","u":"zfireflash"},"6452501653":{"n":"Giuseppe","u":"peppe_1995"},"6462255945":{"n":"MS","u":"sa_ma_0000"},"646717224":{"n":"Michele Morelli Iliadtemp","u":"michelemorelli"},"6473284462":{"n":"..","u":"sandokan12345"},"647502968":{"n":"Marzio","u":"bellafratj"},"647592969":{"n":"Elkan","u":"ekolex123"},"6483979825":{"n":"MrP","u":"pawn43"},"648501714":{"n":"t","u":"marcoblanc80"},"6489485526":{"n":"RoBBê","u":"robbrobbxxx"},"65012438":{"n":"Gianmarco","u":""},"652678292":{"n":"John","u":"realjohnwic"},"652999466":{"n":".","u":""},"653275126":{"n":"Edoardo","u":"rello96"},"6537577081":{"n":"Autotreno","u":"samoa62"},"653874397":{"n":"Oiiuhh","u":"raffae999"},"654982489":{"n":"Cooler","u":"pierreterre"},"6551446958":{"n":"Fede","u":"fede1298"},"655225957":{"n":"aura","u":"rafa066"},"6557171132":{"n":"bellofigo00","u":"succgia"},"655888883":{"n":"francesco","u":"giofra_404"},"655945397":{"n":"..","u":"gsjsbsbsbsj"},"6561622956":{"n":".","u":"qualcuno6"},"6563125701":{"n":"Rocco","u":"roccoilbello"},"656930370":{"n":"MA","u":"nbd812012"},"6571405985":{"n":"ææpøłłœ","u":""},"65810087":{"n":"Urban_","u":""},"658873189":{"n":"Denzel","u":"abarth5955"},"659602499":{"n":"Lilmoney","u":"stslsss"},"6606464041":{"n":"Famelico","u":"palledi"},"6618172095":{"n":"andrea","u":"surciuco"},"6622420001":{"n":"Lazybis","u":"lazarsept"},"6626989190":{"n":"Ciro","u":"alessioscale"},"6636829622":{"n":"🃏","u":""},"6637919774":{"n":"Maicol","u":"sbraunis"},"664367182":{"n":"Pako","u":"zerokami04"},"664655255":{"n":"mario","u":"staminchiazza"},"6649338235":{"n":"aura","u":"auradj"},"6652853708":{"n":"Mat","u":"ghemon13"},"666851504":{"n":"Davide","u":""},"667052647":{"n":"Tonio","u":"tonioo14"},"6670870718":{"n":"banfi","u":"banfi1"},"667159801":{"n":"Akka","u":"akka321"},"6676419990":{"n":".","u":""},"6682343180":{"n":"Marco","u":"spider_pork"},"6683717990":{"n":"Achille","u":"akyll3"},"6685093415":{"n":"Bull","u":"thebullo5"},"668728805":{"n":"Irmm","u":"mar12111120"},"6697103638":{"n":"big","u":"bigboy0000000"},"6701434661":{"n":"Luigi","u":""},"670172757":{"n":"Nicola","u":""},"671099087":{"n":"cicc","u":"midoriya_izuku1342"},"671170566":{"n":"Da","u":""},"672066144":{"n":"boh","u":"boh0019"},"6725243189":{"n":"UG","u":"player271"},"6728074149":{"n":"N.","u":"sultimano"},"6731681516":{"n":"Samuele","u":""},"6737321345":{"n":"Jack Sparrow","u":"jsparrow13"},"6747529791":{"n":"Ideapoipouu","u":"cioehoht"},"6748654982":{"n":"Godot Godot","u":"godot81"},"6755674435":{"n":"Da2902","u":"da2902"},"675607257":{"n":"Lorenzo","u":"lorenzogh"},"677451348":{"n":"Mattia","u":"mattia1208"},"6785616676":{"n":"Gb","u":"gg_b156"},"678734120":{"n":"Feskio","u":"fes93"},"6791032973":{"n":"🎓","u":"fubgnb"},"6791807721":{"n":"Andrea","u":""},"680622182":{"n":"Andrea","u":"andread199"},"6827425865":{"n":"Niccolò","u":"godz_niky"},"6834779644":{"n":"Mik","u":""},"684350724":{"n":"Eagles","u":"grrpowssg"},"684374429":{"n":"B","u":""},"6854401959":{"n":"Logh","u":""},"6855943802":{"n":"el locoo","u":"el_chiaphito"},"6859270544":{"n":".","u":""},"685941674":{"n":"Andre","u":"blacksets"},"6865005555":{"n":".","u":"mbland11"},"6866201281":{"n":"Demoon-.-2","u":"demoonf1"},"6867641222":{"n":"andrea","u":"giuseppe90728"},"6872907078":{"n":"Fio","u":"dfghjae"},"6893513086":{"n":"Mike","u":""},"689969870":{"n":"Tammy","u":""},"6902858666":{"n":".","u":""},"6906529297":{"n":"Nonloso","u":"nonloso099"},"6909226839":{"n":"CORTER","u":"corterhacks"},"6912381876":{"n":"T","u":""},"6925497687":{"n":"Andrea","u":"ilfopp"},"693214187":{"n":"Seb","u":"starkadh97"},"6932455333":{"n":".","u":""},"6940923468":{"n":"Cobra🐍","u":""},"69483800":{"n":"NaFe83","u":"nafe83"},"6966041891":{"n":"Fra","u":"bellapete02"},"6968593800":{"n":"federico","u":"federicocristante"},"6972537177":{"n":"Blade","u":""},"698523587":{"n":"🌛🌞","u":"onlylifeelgood"},"6995095645":{"n":"luca","u":"luca4632"},"699681660":{"n":"Hhbkk","u":"snsnsnssnsnsn"},"6999443295":{"n":"Alessandro","u":"alessandro_00"},"701238845":{"n":"🤩","u":"straccm_ammo"},"704435408":{"n":"Senza","u":"lukystrike86"},"7059722565":{"n":"Gar","u":""},"706257527":{"n":"Intruder","u":"intruder1985"},"7066040139":{"n":"naja j","u":"ahhjjjjhsshsjsjwhs"},"706688421":{"n":"pince","u":"bitchisgang"},"707243262":{"n":".","u":"jado367"},"7087683839":{"n":"Spyttfun","u":"sku8sku"},"709464274":{"n":"MusicLife","u":"neverstory_100"},"7096713514":{"n":"Igor","u":"igormiiti"},"711224056":{"n":"Gigi","u":"dspp77pp218pp7"},"7122209677":{"n":"A DISBEKXM","u":""},"712806515":{"n":"𝒜𝓃𝓉ℴ𝓃𝒾ℴ","u":"tonino9193"},"713316056":{"n":"Bankai","u":"neymarjrbibbi"},"7135685573":{"n":"Il","u":"iltanner"},"713812587":{"n":"Christian","u":"uohwkdinkm"},"714395838":{"n":"Kun","u":"kun2507"},"714561517":{"n":"bohhhhhhh","u":"sjsisisisshejehsjsj"},"716508348":{"n":"stefano","u":"azzerol12"},"7196216110":{"n":"Mi78","u":"isetto78"},"7204260526":{"n":"Ska_8","u":"ska_87"},"7205035841":{"n":"Moi","u":""},"7208079159":{"n":"Riccardo","u":"ragtimestupendo"},"722667505":{"n":"Francesco","u":"ciccio02213"},"7252310326":{"n":"Luppo","u":"locaccio"},"7276509151":{"n":"Kks","u":"ksksssita"},"7286031064":{"n":"M","u":""},"7286566502":{"n":"Lorisss","u":""},"728912394":{"n":"Nic","u":""},"729269404":{"n":"Luca","u":""},"729998287":{"n":"…","u":"mattialo"},"7300020256":{"n":"M","u":"mik_778"},"7304913821":{"n":"i don’t know","u":"ovi00070"},"7313445044":{"n":".","u":"username11e"},"7314696968":{"n":"CN","u":""},"7317607373":{"n":"Dave","u":"vnsuuv"},"7318835579":{"n":"alloraa","u":""},"732162997":{"n":"Egor","u":""},"7326482053":{"n":"Andre","u":"andre2044858"},"733060733":{"n":"...","u":"boh82"},"7334095615":{"n":"siumsiummico","u":"siumsiummico"},"733589761":{"n":"Matteo","u":""},"7342038897":{"n":"Sparapappo","u":"ea8063"},"7343196548":{"n":"Pddy","u":"pddyyyy"},"7345623270":{"n":"Ciro","u":"ciro0304"},"736012785":{"n":"Din don","u":"raimondooo"},"736414401":{"n":"Diva","u":"cirionichanel11"},"737495118":{"n":"Michele","u":"michele112269"},"7379881935":{"n":"Fichi","u":""},"738225954":{"n":"Bodo","u":"gilosrels"},"7402167079":{"n":"39.","u":"bomberz4"},"7404658839":{"n":"Kikko","u":""},"741271161":{"n":"Michele Radicchi","u":"miker17"},"7416225464":{"n":"..","u":"pgljkh"},"741822839":{"n":"Matteo.0123","u":"matteo0123"},"74295914":{"n":"Marco","u":"pizzinnu"},"7445536990":{"n":"Gm","u":"viandante75"},"745459112":{"n":"Lollo","u":"lollolacus"},"7456053549":{"n":"RR","u":""},"7456401594":{"n":"foszzz","u":""},"746173006":{"n":"Nessuno","u":"nessunoquellovero"},"7480028483":{"n":"?!?!","u":""},"7507787130":{"n":"no","u":"malede77o"},"7516302409":{"n":"Fire","u":"abrarkamza"},"7517335270":{"n":"er.emiti","u":"scattomatto0"},"7520993347":{"n":".","u":"nicopaz1000000"},"7521460627":{"n":".","u":"ydsefef"},"7525330600":{"n":"Io","u":"iosoime"},"752690981":{"n":"c a r l o","u":"carloneporton237"},"753185695":{"n":"Francy 79","u":"frammcy"},"7539377605":{"n":"Bifol","u":"aaaa27555a"},"7539860919":{"n":"Ert1981","u":"ert1981"},"754470024":{"n":"Luca Baldassarre","u":"elmitodio"},"754739270":{"n":"nddodb","u":""},"7549161798":{"n":"Leon","u":"leon007abc"},"7549962854":{"n":"P","u":"ppp909090"},"7555749841":{"n":"submaryy","u":""},"7557957387":{"n":"goncalo_9","u":"orzowei1"},"755927263":{"n":"baby","u":"omg_kri"},"757293449":{"n":"Key","u":"krystyan8"},"7573329172":{"n":"Carlo","u":"norti21"},"757587139":{"n":"R","u":"erre_gi"},"7578746321":{"n":"V","u":"vittt22222"},"7582797376":{"n":"Jj","u":"ant20035"},"7587815755":{"n":"Davide","u":"david000e0"},"7588869261":{"n":". . .","u":"sashated"},"759963619":{"n":"Yuri","u":""},"7606001662":{"n":"Rambo","u":"carlitosbenny"},"760612898":{"n":"Sagittario","u":"bella_partita"},"7609451870":{"n":"Clara","u":"clarasmithx"},"7609480853":{"n":"Lucano82","u":"lucano1982"},"7609739815":{"n":"S.S","u":"ststta"},"761292269":{"n":"AR","u":"thegreenmile76"},"7620294023":{"n":"io","u":"io234026"},"762251042":{"n":"Francesco","u":"francescodipietri"},"7622796070":{"n":"Nicola","u":"nickrossonero71"},"7638813195":{"n":"Twent1one","u":"twent1one0"},"7643533259":{"n":".","u":"wrd700"},"765228889":{"n":"Luca","u":"lucaa020202"},"7656387202":{"n":"Sansonite","u":"sansonitew"},"765699639":{"n":"judging","u":"imjuj"},"7657695339":{"n":"Marco","u":"cbncxrt"},"766522892":{"n":"boh","u":"bohk88990076"},"7672269798":{"n":"X","u":"xfraxxxx"},"7679668163":{"n":"Soul ☕️","u":"aosoyt1"},"7683485518":{"n":"bbbbooossss","u":"bbssoossbb"},"76852870":{"n":"Mklhj","u":"mkjhlopz"},"7686164060":{"n":"Giuseppe","u":"giuseppeee12"},"768918500":{"n":"Pgl99","u":"rhcp0"},"768997681":{"n":"andrea","u":"nsnaoe"},"7696736876":{"n":"Le","u":"noipersempre7"},"771062639":{"n":"😄😄😄","u":"king1987776"},"7712374689":{"n":"mirko","u":"mirkonotaro"},"7712995074":{"n":"Leo","u":"ggggg45677"},"7714090409":{"n":"⁠","u":"poteretaa"},"7719094711":{"n":"Cicho","u":"gertinx"},"7724017401":{"n":"g","u":"gooop456"},"7725137411":{"n":"Stay","u":"magdade"},"7729459577":{"n":"Francesco","u":"kekkopazz"},"77330394":{"n":"Giacomo","u":"jay_ck"},"7738890906":{"n":"A","u":"aw9183"},"7738937282":{"n":"Hsbdjnddn","u":""},"774097306":{"n":"Dm","u":"dm33709"},"7756664528":{"n":"15200","u":""},"777787822":{"n":"rino","u":""},"7794928917":{"n":"ma_scX_","u":"gr6fs"},"779638480":{"n":"∆","u":"user17d"},"7796784664":{"n":"Mario","u":"mrossi00"},"780940063":{"n":"Zai","u":"duckaur"},"781040223":{"n":"Marco","u":"marcoconti_08"},"781839547":{"n":"Seby","u":"seby89"},"782593038":{"n":"Matteo","u":"borofracico"},"7844155711":{"n":"Fra","u":"fra_m01"},"7856538006":{"n":"Mario","u":"geekslaby"},"7859817674":{"n":"T","u":"mecc234"},"7860904340":{"n":"Sissi","u":""},"787139704":{"n":"Kazui","u":"kazui1"},"787157836":{"n":"..","u":"cume1011"},"7882042609":{"n":".","u":"alberto4500"},"7900848672":{"n":"tjino","u":"tijno33"},"7901334423":{"n":"Bonuscash","u":"komagonplus1"},"7905524243":{"n":"Riccardo","u":"riccardo8484"},"791000816":{"n":"R","u":"bigrichie77"},"7916374445":{"n":".","u":"ecervee"},"7926367963":{"n":".","u":""},"7926875388":{"n":"unknown","u":""},"793536001":{"n":"MenegOx","u":"menegox"},"793701163":{"n":"🆘️","u":"d2407004"},"7940760548":{"n":"er🐊","u":"ercoccodrillo"},"7944625828":{"n":"G.","u":"gc0314"},"7948358425":{"n":"seeven7up","u":"seveen7upp"},"7950836456":{"n":"Michele","u":"michelealegna"},"7954963231":{"n":"Andrea","u":"martibucci06"},"795806848":{"n":"Morningstar 🐂🍕☕","u":"morningstarantonio"},"7958666821":{"n":"Gian","u":"gian9088"},"7961018051":{"n":"T","u":""},"7968607872":{"n":"Cristina","u":"cristina_dellafiore"},"7977083745":{"n":"cirostrano_","u":"ciruzzo0009"},"7979036510":{"n":"fg","u":"fgbruno89"},"7981239266":{"n":"Ale","u":"peter_pan_0"},"7982732437":{"n":"Andrea","u":""},"798290180":{"n":"WwW","u":"luposalmone"},"798976894":{"n":"ant","u":"toniolalal"},"799187545":{"n":"Trallallero","u":"trallallero9"},"7993163397":{"n":".","u":"boh203"},"7999953976":{"n":"G","u":"peppe090309"},"8002559576":{"n":"L","u":"tuttoinwendighito"},"8010771102":{"n":"Valerio","u":"valerio27169"},"801145876":{"n":"Pie","u":"pibu0"},"8016482607":{"n":"Marco","u":""},"801983267":{"n":"C","u":""},"802147986":{"n":"luca","u":"liciu44"},"8021626733":{"n":"Giovanni","u":""},"8026261845":{"n":"M","u":""},"8031204186":{"n":"A","u":"a_ab_ab_ab_a"},"8040629397":{"n":"Albertone_96","u":"albertone969696"},"8048090438":{"n":"viktor","u":""},"8050548042":{"n":"Same","u":"samantain"},"805117954":{"n":"puff","u":"shahahahabx"},"8052950330":{"n":"Fulminino10","u":"fulminino10"},"8053651659":{"n":"A","u":"jauahaubsj"},"8058251701":{"n":"Frank","u":"frank88506"},"806676004":{"n":"Andy","u":"andrea91189"},"8066933124":{"n":".","u":""},"8073919131":{"n":"....","u":""},"8077166201":{"n":".","u":"sgk4l"},"8078763931":{"n":"Gli","u":"glicinex"},"8078770103":{"n":"Buds","u":"nadial7"},"8079827814":{"n":"Matty","u":""},"8080685609":{"n":"yeh","u":""},"8081594642":{"n":"13/12","u":""},"808295653":{"n":"Mark","u":"luca1114"},"808452967":{"n":"Sorpresa","u":"n_223"},"8085317917":{"n":"cicciuzzo","u":"abram2222"},"8087307464":{"n":"aosish","u":"eiejdhsh"},"8088633454":{"n":".","u":"qwert8363"},"8095185172":{"n":"Niu","u":"gom89k"},"8096359636":{"n":"Kevin","u":"superin654"},"8100166054":{"n":"B","u":"airlghost"},"8100679665":{"n":"Antono","u":""},"8102228445":{"n":"freket ngul","u":"frechetengul0"},"8133477036":{"n":"Sexy","u":"tramknto"},"8134990356":{"n":"leo1899","u":""},"8137560590":{"n":"Manu","u":""},"8146153139":{"n":"Mammt","u":""},"8150951061":{"n":"😋","u":""},"8158435659":{"n":"Tony","u":""},"8162052264":{"n":".","u":"djangooolll"},"8163549938":{"n":".","u":"shdhkkr"},"816447182":{"n":"giociu","u":""},"8165024180":{"n":"TEEN video 5$","u":"gifgj786f"},"816880441":{"n":"Carmine","u":""},"8176718891":{"n":"Marco","u":"mkx068"},"8176974030":{"n":"Mm:3426012","u":"saretta_sor"},"8181118826":{"n":"Alberto","u":"albi9797"},"8187051338":{"n":"B","u":"tartenpionbis"},"8193888671":{"n":"Trax186","u":"pospsjaheu345"},"819427855":{"n":"Bho1211","u":""},"8196579889":{"n":". Jfdh","u":"sjruif"},"819948824":{"n":"Viola Ricci","u":"viooo_007"},"8206210198":{"n":"Gia","u":"caro1780"},"8209449973":{"n":"Francesco","u":"francesc0805"},"8209632753":{"n":"Leo","u":"sventro1"},"8213400650":{"n":"Tigre","u":""},"821672299":{"n":"Cristian","u":"cristian_7_7_7"},"821856257":{"n":"…","u":"sbjdbdhjsvs"},"8219320216":{"n":"800A🤭","u":""},"8219962944":{"n":".","u":"jxxrdd"},"8224334683":{"n":"Ejjsjsksksk","u":"maurizio0983"},"822468183":{"n":"TopScorer22⚽️⚽️","u":"neymarc22"},"8225028607":{"n":"Pingo","u":""},"8227182722":{"n":"Spaghetti","u":"jajajdkaknd"},"8227798731":{"n":"maig","u":""},"822839153":{"n":"man","u":"alberoenorme"},"8235066689":{"n":"Ciao","u":""},"8236353547":{"n":"Francesco","u":"peppe2l"},"8241689919":{"n":"Bellebuon","u":"batistanon"},"8250261250":{"n":"Sconosciuto_110511","u":"sconosciuto_171105"},"825286255":{"n":"wanted","u":"iliiililliiii"},"825332247":{"n":"Fra","u":"franchito18"},"8254639500":{"n":"Max","u":""},"825674171":{"n":"Manu","u":"manu1268"},"825868330":{"n":"Filippo","u":"filippoknu"},"8259009576":{"n":"Pie","u":"pie_8_8"},"827629246":{"n":"Baglio","u":"baglio3"},"8287681637":{"n":"Lokomotiv44","u":"lokomotiv44it"},"8288961408":{"n":"Dhsbgshej","u":""},"828987624":{"n":"kenzo","u":""},"8291767756":{"n":"rni","u":"lastofgen"},"8293669690":{"n":"Marco","u":""},"8295733003":{"n":"Luca","u":"sononessun00"},"8296692813":{"n":"...","u":"sir2019"},"8297464892":{"n":"luca","u":"hdoouesjdj"},"8298722632":{"n":"Riccardo","u":"potato3049"},"8298740357":{"n":"Fix","u":"fix00998"},"8302393829":{"n":".","u":""},"8303794583":{"n":"Jack","u":"jonnyxx908"},"830753542":{"n":"Cristian","u":"cristian5555555511"},"8313520919":{"n":"D","u":""},"8313670476":{"n":"Monica","u":"monica_sole"},"8314401784":{"n":"M","u":"matt4539"},"8318408967":{"n":"Michele","u":""},"8322805403":{"n":"manu","u":"manustani1"},"8323982301":{"n":"Marco","u":"forzainter115"},"8331615583":{"n":"Leonardo","u":"leobusca"},"8333080849":{"n":"Sehut","u":""},"833558988":{"n":"Free","u":"foveaimpera"},"8336213545":{"n":"444frezyou","u":""},"8337263534":{"n":"Snyper","u":"silentvctr"},"8340293077":{"n":"F","u":"mah_4321"},"8342111437":{"n":"Sam","u":"sjdf_qlwrr"},"834272827":{"n":"ajahsvwks","u":"snqbsis"},"8344098098":{"n":"Fb","u":"asdru21"},"834615348":{"n":"jfjfb","u":"ghfjfnddk"},"8354238759":{"n":"lof","u":"srrfdwetgf"},"835645402":{"n":"_-_","u":""},"835888809":{"n":"Rob","u":"ro0obs"},"8359938639":{"n":"Ndkdkdksnsk","u":"nfisnlnfitb"},"8373104415":{"n":"Napoli","u":"napoletanox"},"8374966135":{"n":"Ciao","u":"ronny10007"},"8377963754":{"n":".. ..","u":"coronist"},"8378017009":{"n":"Riccardo","u":""},"8380329314":{"n":".","u":""},"8381136436":{"n":".,.,.,.,.,.,.,.,.,.,.,.","u":""},"8386426247":{"n":"Jacopo","u":""},"8387119580":{"n":"❤️‍🔥❤️‍🔥❤️‍🔥","u":""},"8398414442":{"n":"Mirko","u":""},"8402262356":{"n":"Davide","u":"davide1936"},"8402816214":{"n":"lestg","u":"lest_ski"},"8407214175":{"n":"Ganjalf4316","u":""},"8407279077":{"n":".","u":""},"840732001":{"n":"Antonio","u":""},"8407796431":{"n":".","u":"lesner111"},"8413223164":{"n":"Vinbalx","u":"vinbalxxxx"},"8414752858":{"n":"W","u":""},"8416347707":{"n":".","u":"username0123456889"},"8417774179":{"n":"Stepino1000","u":"stepino1000"},"8420032608":{"n":"Franx","u":"u12345b"},"8420495028":{"n":"Kikko","u":"chiccokikko"},"8434278604":{"n":"Tony Montana","u":"la_paura909"},"8445324292":{"n":"Roberta🥰","u":"creatoesb"},"8445498944":{"n":"leone307","u":"leone307"},"8448120594":{"n":"d","u":"tddd123"},"8452125939":{"n":"Gian","u":""},"8453008882":{"n":"Gabriele","u":"diogabe"},"8453576808":{"n":".","u":"thenagivatore"},"84562497":{"n":"Mmm","u":"mmm02020203"},"8459775604":{"n":"Ansa","u":"masculiddu"},"8459963908":{"n":"Gianni","u":"gianni233333"},"8461753223":{"n":"احمد","u":""},"8464170735":{"n":"Yass in","u":""},"8465746332":{"n":"Parnassus","u":"nerodimante"},"846729484":{"n":"Antonio","u":"sonoionorman"},"8472126245":{"n":"Redssss","u":"redsssssssssss"},"8473516566":{"n":"pop","u":"aiwiwisanah"},"8481064690":{"n":"Chdbdb","u":"siaisug"},"848310298":{"n":"Gufo","u":"lmrs69"},"8490720425":{"n":"Edward21","u":"edward23334"},"8513227476":{"n":"mamsckmfmd","u":"mnggyn_ccg"},"8514736108":{"n":"SHIJAKS","u":"useeer007"},"851637056":{"n":"Tony-_-","u":"a4nto0"},"8524874869":{"n":"E","u":"sscnaples1926"},"853199309":{"n":".","u":"dksjsjatt"},"8537113151":{"n":"Alex","u":"alexm8906"},"8539954402":{"n":"Mirko","u":"mirkoaru"},"8540209473":{"n":"ZÉ","u":"victorylap16"},"85425691":{"n":"MTV","u":"mtv48"},"8545473219":{"n":"decvh","u":"xxscvgf"},"8547837167":{"n":"𝖌𝖆𝖇𝖊𝖊","u":"gabrielhatepedos"},"8552489297":{"n":"ciao","u":"ciaociaoiiiio"},"8552686884":{"n":"Davide","u":"vudko1994"},"8554375060":{"n":"Xxx","u":"xxxjklmn"},"855631261":{"n":"marcello","u":"marcy9281"},"8557198836":{"n":"marco","u":"marco_0100"},"8559435775":{"n":"Lucro","u":""},"8559491228":{"n":"Vi","u":"ivey0017"},"8562338015":{"n":"Zero","u":""},"8564285421":{"n":"Poll","u":"poll19888"},"8565044792":{"n":"💸$€Møňëý💸🎰","u":""},"8575725857":{"n":"z","u":""},"8581696508":{"n":"A","u":"ace9900"},"8581839922":{"n":"trattavamo","u":"tratavamo"},"858418817":{"n":"Ale","u":"planetalexx"},"8591977672":{"n":".","u":""},"8593505340":{"n":"Snakerex99","u":"devilman1890"},"8594893249":{"n":"No","u":""},"860183034":{"n":"Canguro fattone","u":"il_tipo_carino"},"8602764494":{"n":"John","u":""},"8604701739":{"n":"Fhgh","u":"fghgghhgghg"},"8606037163":{"n":"gagdhgf","u":"utente1364263"},"8606659364":{"n":"Chris_02","u":"chris_459"},"8609364280":{"n":".","u":""},"8610457018":{"n":"boh","u":"tfufiej"},"861145010":{"n":"..","u":"djdncnddndkxj"},"8611602982":{"n":"Fabio Mpapq","u":"fabio9800"},"8616038661":{"n":".","u":""},"8617026279":{"n":"Kekko","u":"bambinoneee"},"8618223228":{"n":"Scono","u":"scono123"},"8619997854":{"n":"Antonio","u":"whitewalt00"},"8622337893":{"n":"RR27006","u":"ricric27006"},"8625119502":{"n":"Opou","u":""},"8627057972":{"n":".","u":"psoslb"},"8629183278":{"n":"No","u":"nonamebkp"},"8636962124":{"n":"sjsk","u":""},"8638190572":{"n":"Zixi","u":""},"8638342048":{"n":".","u":"hhhjjjjhhhhajwks"},"8645972319":{"n":"Vincenzo","u":"wrstwerl"},"8646234513":{"n":"Rob","u":"robbyfrost"},"8646705646":{"n":"Ale","u":"der2vi"},"8649706128":{"n":"Shakespeare","u":"shakespeare666"},"8650631922":{"n":"Jul","u":""},"8652145768":{"n":"Fves","u":"embeeea"},"8653997229":{"n":"Alfredo","u":"luchino530"},"8655226203":{"n":"JPK","u":""},"866281866":{"n":".","u":"riccinhoooo"},"8667555704":{"n":"tommy","u":"tttt8967"},"8669144806":{"n":"enea","u":"ene_227"},"867173522":{"n":"FR","u":"fr23plus"},"8673460976":{"n":"Mario","u":"mario0588"},"8674780927":{"n":"ale","u":"alerx04"},"8679443226":{"n":"user_00","u":""},"8682741973":{"n":"Sandokan","u":"sandokan9595"},"8684098712":{"n":"L","u":""},"8687495454":{"n":"Camillo","u":"camillocamillato"},"8687993530":{"n":"Davide","u":"simonsikh"},"8688122512":{"n":"Just 5 Pix🇧🇷🇨🇦🇱🇷🇰🇾","u":"vngu64u"},"8689282296":{"n":"Bruno","u":"prmcap"},"8690096515":{"n":"Gesù","u":"il_big_gesu"},"8693143914":{"n":"Io","u":"doom211021"},"8694411060":{"n":"…","u":""},"8695213286":{"n":"-.-","u":""},"8697223829":{"n":".","u":""},"869829652":{"n":"piupiu","u":"extremis999"},"8701878012":{"n":"Estremo","u":"cvmsety"},"8708555025":{"n":"fabio","u":""},"8709066499":{"n":"kratos","u":"kingkratosss"},"8710873547":{"n":"andre bertolacci","u":""},"8714218747":{"n":"User2737","u":"dangerous1233882"},"8714744005":{"n":"Waxion","u":""},"8716062750":{"n":"Sus","u":""},"8720493867":{"n":"Luc","u":"luc666787"},"8721120257":{"n":"Giovanni","u":""},"8730165691":{"n":".","u":""},"8739061192":{"n":"Never","u":"neveer_69"},"8741194112":{"n":"Por","u":""},"8744688340":{"n":"alfred","u":"alfred191839"},"874600059":{"n":"Marco","u":"mm1897bs"},"8749800074":{"n":".","u":""},"8750689200":{"n":".","u":"vbkptu"},"8752811498":{"n":".","u":""},"875353449":{"n":".","u":"gigi046773"},"8761946224":{"n":"امیرمحمد","u":""},"8764853175":{"n":".","u":"diegozzone"},"8765367857":{"n":"La","u":"fattituoi456"},"8765621154":{"n":"antony","u":"peaceyu_010"},"8769034633":{"n":"C","u":"cafr16"},"8769872439":{"n":"Daddo","u":""},"8770682749":{"n":"سانی","u":""},"8771455384":{"n":"VIP ACCESS","u":"vipaccess99k"},"8773691383":{"n":"X","u":""},"8780097580":{"n":"-","u":"vmzpol"},"878786233":{"n":"Fi","u":"fbntgly"},"8789107298":{"n":"Mattia","u":"mattix280"},"8789869934":{"n":"Mnk11","u":"monkey18235"},"8795933192":{"n":"gi","u":"gi19271"},"8798296477":{"n":"Dark","u":"man97x"},"8802752670":{"n":".","u":"sssbbry07"},"8803124399":{"n":"Filippo","u":"filippo1245"},"8806411191":{"n":"Jock","u":"joks710"},"8807387992":{"n":"Thedoctor","u":"rocketman861"},"8814113212":{"n":".","u":""},"8814911028":{"n":"francesco","u":""},"881672038":{"n":"Bro","u":"diocosp"},"8818555799":{"n":"Vice96","u":"sicilyboy96"},"8818794537":{"n":"sley","u":"sbc82828"},"8819113513":{"n":"10","u":"momo_20_m"},"882577587":{"n":"Gabriele","u":"gabri4748"},"8829912396":{"n":"Fk","u":"azze44"},"8832758702":{"n":"Principepirata","u":"principepirata"},"8835408768":{"n":"Ng","u":"ng9761k"},"8837379282":{"n":"Flint","u":"flintttttttttttttttt"},"8837480300":{"n":"Welcome","u":"tishehdh"},"8840056378":{"n":"Itachi","u":"alex23345678"},"8842725992":{"n":"Alessandro","u":"olachicoxxx"},"8843657810":{"n":"Alberto","u":"b_busines"},"8843960637":{"n":"R","u":"r934_n"},"8843972523":{"n":"Jakko","u":"jakko_z"},"8844046918":{"n":"Fabio","u":"miohfg"},"8844745571":{"n":"Larry","u":""},"8845676064":{"n":"Donald McDonald","u":"bakekaboy77"},"8849412921":{"n":"Giorgio","u":""},"8851101589":{"n":"M","u":"daviddeeee"},"8851371375":{"n":"Daft punk","u":"mcdonald86"},"8861610534":{"n":"Alessandro","u":"alessandro_010"},"8862028378":{"n":"BATMAN","u":"aleplg"},"8869264872":{"n":"Giangi","u":""},"8869878469":{"n":"Nick","u":""},"8869893374":{"n":"Franko","u":"gino_32456"},"8869928824":{"n":".","u":""},"8872943500":{"n":"M","u":"aaabbbaaa123584"},"8877236687":{"n":"Divertiamoci ☺️","u":"divertimento_1"},"8882260288":{"n":"Raffaele","u":""},"8882586414":{"n":"Rodotodok","u":"rodorok_0"},"8884361811":{"n":".","u":"neongamingshop"},"8886231462":{"n":"A","u":"locoloco327"},"888624462":{"n":"Pewpew","u":""},"888775468":{"n":".","u":""},"8892522682":{"n":"Gioba","u":"grsfgg"},"8899304179":{"n":"m","u":""},"8902954616":{"n":"DurinV","u":""},"8905278846":{"n":"Bornout","u":"bornuttt"},"8908923359":{"n":",","u":"fantasy01100"},"8913975434":{"n":"Gioele","u":"freloop"},"8916222314":{"n":"S","u":""},"8916695811":{"n":"Lele","u":"lele_189"},"8919019258":{"n":"ftorg","u":"ftorgr"},"8919661985":{"n":"sendfg","u":"sendfg7"},"8919754072":{"n":"Naplbia","u":"naplbia"},"892113776":{"n":"Frandamm","u":"frandamm83"},"8921538780":{"n":"M","u":""},"8924741134":{"n":"..","u":""},"8925333538":{"n":"DV-01","u":"akrha12"},"8929075851":{"n":"Lello","u":""},"893042845":{"n":"Fabrizio","u":"groghy"},"8931416877":{"n":"9t8gh3","u":"fop93456"},"8932078244":{"n":".","u":"giangelmo"},"8933036685":{"n":"ciao","u":"onoroso"},"8934773715":{"n":"Samu","u":"samuking2"},"8934849440":{"n":"Alex","u":"alex20260000"},"893837598":{"n":"Giovane","u":"giovanniacquafina"},"8946013038":{"n":"Pippo Inzaghi","u":""},"8947661353":{"n":"Luca","u":"lucalol2001"},"895076091":{"n":"Ok","u":"the_big_gio"},"8952778329":{"n":"Waltema","u":""},"8953717042":{"n":"gesxhes","u":""},"8956754052":{"n":"Redline","u":"vicenza04"},"896806673":{"n":"ADMIN TOP ARCHIVIO","u":"vip_use01"},"8968216978":{"n":"Luca","u":"luca0414"},"8970591148":{"n":"Thck","u":"ydfgvufcu"},"8970658175":{"n":"A","u":""},"8971097053":{"n":"Ayeye","u":"sax7370"},"8973801826":{"n":"Ajeje","u":""},"8976950589":{"n":"Vincenzo","u":"gattomammone70"},"8977657573":{"n":"Undrees","u":"undress202"},"8979419837":{"n":"Bho489","u":"bho4507"},"8987213379":{"n":"A","u":"abababa82"},"8988265747":{"n":"marco","u":""},"8988762281":{"n":"A","u":"iobel90"},"8990879606":{"n":"...","u":"gibiuo"},"8997013179":{"n":"D","u":""},"9002118585":{"n":"o","u":""},"9002212752":{"n":"Azzzz","u":"azzzzz4564"},"9005717319":{"n":"Da","u":""},"9010101183":{"n":"Vale","u":""},"9010850568":{"n":"Vfft","u":""},"9014546105":{"n":"...","u":""},"9014874405":{"n":"….","u":"io1_2_2"},"9016125112":{"n":"𝑳𝒖𝒄𝒊𝒍𝒍𝒆","u":""},"9016477570":{"n":"Fastest43","u":"fastest43"},"9017595358":{"n":"M","u":"cazzoduro513"},"9023783980":{"n":"Ruus","u":"rastrello12345"},"9026874089":{"n":"Antonio","u":"ant5dlg"},"902828450":{"n":". .","u":""},"9029993467":{"n":"No","u":""},"9030890013":{"n":"Giovanni","u":""},"9032357511":{"n":"Giulio Cesare","u":""},"9033783988":{"n":"Bu","u":""},"903384035":{"n":"…","u":"moha16088"},"9035422470":{"n":"Miguel","u":"nymr100"},"9039318018":{"n":"Dm T££N Videos","u":""},"9040215063":{"n":"hskcouf","u":""},"9043540719":{"n":"s","u":"salsi167"},"9049612861":{"n":"libero","u":"viveremorire"},"9054706321":{"n":"o","u":""},"9069606299":{"n":"All","u":"cos9mwnc"},"906983466":{"n":"Hit","u":"ghost2000000001"},"9070354116":{"n":"Men","u":""},"9070828505":{"n":"@","u":""},"9076994154":{"n":".","u":"aerre018"},"907767972":{"n":"fAA","u":"deciones"},"9079835533":{"n":"Darkman","u":""},"9081021257":{"n":"Luther","u":""},"9082625497":{"n":"A.","u":"genova1983"},"9083459740":{"n":"(:)(:)","u":""},"9091061906":{"n":"alibaba","u":""},"9091601627":{"n":".","u":""},"909253133":{"n":"_","u":""},"9095112617":{"n":"M","u":""},"9102359004":{"n":"Nino","u":""},"9105430008":{"n":"Fred","u":"fafree11"},"9107086499":{"n":"Lulu","u":""},"9111915339":{"n":"Gio","u":""},"9112389565":{"n":"Sparkys","u":""},"9113747046":{"n":"Rush","u":""},"9123536982":{"n":"Jj","u":""},"9124318472":{"n":"TCBJ","u":"tbcjcv"},"9124536291":{"n":"Kev","u":"anton5120"},"9129309321":{"n":".","u":"seryiyr"},"9129534355":{"n":"A -2937","u":"ajdiekb"},"9131127661":{"n":"Jason Aldean","u":"jason14779"},"9132247988":{"n":".","u":"yomamafavdealer"},"9135073611":{"n":"Teen videos 5$","u":""},"9138270324":{"n":"Finti","u":"tuttifinti"},"9139789101":{"n":"Fabio","u":"ccc777hh"},"914503811":{"n":"Ludo","u":"ludovicop11"},"9145435359":{"n":"Luk","u":"iceman0888"},"9148666853":{"n":"Grotn","u":""},"9151925571":{"n":"Daniele","u":""},"9154903556":{"n":"Bho 12","u":"reic28"},"9159442982":{"n":"Egal","u":""},"9164990897":{"n":"Blondie77","u":"anticacittagreca77"},"9167813269":{"n":".","u":"luca00092"},"9168621489":{"n":"Pol","u":""},"9170905541":{"n":"David","u":"davtari"},"9179713922":{"n":"Carlitos2026","u":""},"9180858562":{"n":"D,D,D","u":"group25991"},"9185600680":{"n":"IiiiiiiiI","u":"rrrtttiii11"},"9188864493":{"n":"CP videos 5$","u":""},"919420787":{"n":"..","u":"yessa24_c"},"9195294887":{"n":"Assess Dm","u":""},"9195840333":{"n":"Antonella","u":"antonellina11111"},"9196776703":{"n":"🅱️🅴🅻🅻🅰️","u":""},"919771903":{"n":"aino","u":""},"9199122986":{"n":"X","u":"opoqpow"},"9200475636":{"n":"Mos","u":"moschis"},"9200932762":{"n":"","u":""},"9201261490":{"n":"Dexva","u":""},"9201438994":{"n":"Grr","u":""},"921314081":{"n":"£","u":"error3135"},"9219199645":{"n":"S","u":""},"9226193065":{"n":"P","u":"pelato28"},"9232816020":{"n":"s","u":"soi1aa"},"923450098":{"n":"Mms","u":""},"9236976901":{"n":"No Name","u":"n0nam3_666"},"9238554781":{"n":"Gg","u":""},"9240899286":{"n":"kaiser2600","u":"kaiser2600"},"9250202045":{"n":"Io","u":"io124436"},"925372139":{"n":"Nome","u":"chgi07"},"9254405233":{"n":"yoto","u":""},"9254764802":{"n":"K","u":"ggffggffggffggff22"},"9256743894":{"n":"Yo","u":"yoyo77790"},"9261150229":{"n":"Teen video 5$","u":""},"9264516103":{"n":"Kmma","u":"kmvacm"},"9265610414":{"n":"Fjgugjigkkigkkbfkgj","u":"gjgjuihkoihkkkujgjj"},"9268357738":{"n":"tony boy","u":""},"9272486296":{"n":"ALIYAH TEEN","u":""},"927692991":{"n":"Mario","u":"mario12272"},"9278834553":{"n":".","u":""},"927995773":{"n":"Great","u":"tramonto77"},"9284427124":{"n":"Halalll","u":"hshshshjaj"},"9286957657":{"n":"CP video 5$","u":"riskii473"},"9288344334":{"n":"F","u":"francyyy002"},"9291298521":{"n":"I","u":"illa1112"},"9298991409":{"n":"N8 G","u":"nathanielgz"},"930143502":{"n":"Chico","u":"assodibastone"},"932198859":{"n":"Micol","u":"michcol9"},"933299364":{"n":"Mattia","u":"mattia_boffa"},"933489659":{"n":"ciccio","u":"tramp11097"},"934262288":{"n":".","u":""},"93839537":{"n":"Claudicante","u":"pinkopallo76"},"93941711":{"n":"Matt","u":"mtt812"},"94055360":{"n":"Andrea","u":"andrea2121970"},"940664837":{"n":"mane","u":"saidialiali"},"94131315":{"n":"FFF","u":"pomp_oggi"},"942133164":{"n":"Stock","u":"a8769cz368t"},"942789787":{"n":".","u":"l3ll036"},"943157443":{"n":"Dd","u":"ahrirbxirjejdkek"},"948850198":{"n":"Mad journey","u":"cino98_5"},"949398120":{"n":"Matteo","u":"matteino1985"},"949555520":{"n":"R","u":"samg289"},"950616258":{"n":"noname","u":"bull3919"},"95220924":{"n":"Michele","u":"omniavincitamor7"},"953644173":{"n":"Alexx","u":"aymo05"},"954717978":{"n":"Giorgio","u":"giorgio0026"},"956196587":{"n":"anonimo123","u":"an0nim04"},"958538297":{"n":"Simone","u":"patrickjane13"},"958777616":{"n":"Luc","u":"uloti1"},"962768449":{"n":"Bob7","u":"bobofan778"},"962972682":{"n":"Giovi","u":"giovinco35"},"963210333":{"n":"Ggggg","u":""},"966721947":{"n":"😂😂😂😂😂","u":"h725m"},"969089549":{"n":"😘","u":"ciao77787"},"969528239":{"n":"no","u":"unnae0"},"97074298":{"n":"Niccolò","u":"marselo_o_o"},"971663554":{"n":"Marco","u":""},"972958919":{"n":"Domenico","u":"f_roma1927"},"974819645":{"n":"Bbbb","u":"maxprun"},"979445344":{"n":"Io","u":"gustavolasorca"},"980165661":{"n":"M","u":""},"989300736":{"n":"Giannii","u":""},"990109640":{"n":"utente3479","u":""},"991163707":{"n":"elking23","u":"elking234"}},"prove_utenti":{},"regole":{"-1006059132895":{"attiva":true,"minuti":5,"video":20}},"ultimo_update":170751892,"video_utenti":{},"visti":{}}
+{
+ "admin": {
+  "-1006059132895": [
+   8884969543,
+   8798296477
+  ]
+ },
+ "bannati": {
+  "1050722823": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "1071269547": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "1309011118": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "1758972729": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "5196502245": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "557889337": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "8916695811": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  }
+ },
+ "bot_ruolo": {
+  "-1006059132895": {
+   "banna": true,
+   "cancella": true,
+   "stato": "administrator"
+  }
+ },
+ "cancellati": 0,
+ "chats": {
+  "-1006059132895": {
+   "tipo": "supergroup",
+   "titolo": "No limit"
+  }
+ },
+ "coda_cancellazioni": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 165,
+   "t": 1797778841.7087538
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 164,
+   "t": 1797778841.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 166,
+   "t": 1797778869.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 167,
+   "t": 1797778869.7049832
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 168,
+   "t": 1797778881.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 169,
+   "t": 1797778882.2196918
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 170,
+   "t": 1797778889.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 171,
+   "t": 1797778889.8860116
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 173,
+   "t": 1797778923.3682086
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 172,
+   "t": 1797778922.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 174,
+   "t": 1797778941.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 175,
+   "t": 1797778941.9413347
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 177,
+   "t": 1797778960.734476
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 176,
+   "t": 1797778960.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 179,
+   "t": 1797778964.141639
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 178,
+   "t": 1797778963.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 181,
+   "t": 1797778973.7692287
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 180,
+   "t": 1797778973.0
+  }
+ ],
+ "da_lasciare": [],
+ "da_lasciare_forzato": [],
+ "meta_visti": {
+  "2": [
+   {
+    "ah": "c1e1ffe180d83c0c",
+    "ar": 0.5472,
+    "b": 304780,
+    "cvec": "767776676666967799988aa9a99a6a99",
+    "d": "2026-12-20",
+    "dh": "fcb474f0e9ce0b26",
+    "dur": 2,
+    "h": 848,
+    "t": 8413,
+    "var": 34,
+    "vec": "ba530018ecc7763cdf9aa88cf886477897754566f97cc62467ad8c650162aa44",
+    "w": 464
+   }
+  ]
+ },
+ "modalita_gruppo_v1": true,
+ "nomi": {
+  "1002519998": {
+   "n": "Mastiffs a guardia di una fede",
+   "u": "enzomastiffs"
+  },
+  "1004087343": {
+   "n": "RichSinner",
+   "u": "b3c0888"
+  },
+  "1005365365": {
+   "n": "⛓️‍💥",
+   "u": "garfdbbhttyvvvjnkjfyy"
+  },
+  "1008024713": {
+   "n": "Daniele",
+   "u": "wana1983"
+  },
+  "1013923887": {
+   "n": "succo",
+   "u": "sconosciuto00000"
+  },
+  "1014178865": {
+   "n": "......",
+   "u": "doooo131"
+  },
+  "1015395132": {
+   "n": ".",
+   "u": "simomoretti"
+  },
+  "1016598649": {
+   "n": "stefan",
+   "u": "stefy971"
+  },
+  "101733911": {
+   "n": "Gian",
+   "u": "enjooi19"
+  },
+  "1021514856": {
+   "n": "Uomo",
+   "u": "byz589"
+  },
+  "1028146382": {
+   "n": "B",
+   "u": "danielpinko"
+  },
+  "1031229431": {
+   "n": "Sei un",
+   "u": "matterk"
+  },
+  "1032076630": {
+   "n": "🎭",
+   "u": "v5432101"
+  },
+  "1041135427": {
+   "n": ".",
+   "u": "pachino1011"
+  },
+  "1050722823": {
+   "n": "Nessuno",
+   "u": "zorro7pro"
+  },
+  "1054413047": {
+   "n": "fresco",
+   "u": "fresco684"
+  },
+  "1055642546": {
+   "n": "——-",
+   "u": "x_ntr"
+  },
+  "1055939137": {
+   "n": "bahah",
+   "u": ""
+  },
+  "1057910337": {
+   "n": "Pz",
+   "u": "pd1717007"
+  },
+  "1058371345": {
+   "n": "Hkr",
+   "u": "zzzzhkr"
+  },
+  "106483790": {
+   "n": "Piersilvio",
+   "u": "piessebi01"
+  },
+  "1066070518": {
+   "n": "M.m",
+   "u": "yu_a887"
+  },
+  "1070880502": {
+   "n": "Nikcast",
+   "u": "nickcast"
+  },
+  "1071269547": {
+   "n": "S.t",
+   "u": ""
+  },
+  "1072378710": {
+   "n": "Senza",
+   "u": "dimonzoul88"
+  },
+  "1075844428": {
+   "n": "io",
+   "u": "niccaaallloo"
+  },
+  "1076876585": {
+   "n": "Caronte",
+   "u": "caronte66653"
+  },
+  "1084034149": {
+   "n": "mksjjuudhhs",
+   "u": "pkokosjsuuu"
+  },
+  "1085447691": {
+   "n": "Ivan",
+   "u": "i1v2a3"
+  },
+  "1088238267": {
+   "n": "Gianluca",
+   "u": "gianlumagro"
+  },
+  "1094306534": {
+   "n": "Stefano",
+   "u": ""
+  },
+  "1096063480": {
+   "n": "Dome",
+   "u": ""
+  },
+  "1105837555": {
+   "n": "Greg",
+   "u": "greg_yes"
+  },
+  "110631824": {
+   "n": ".",
+   "u": "agisteuns"
+  },
+  "1106593611": {
+   "n": "Paolo",
+   "u": "artorias_23"
+  },
+  "1116198181": {
+   "n": "Walter",
+   "u": "nnnniiii"
+  },
+  "1116493732": {
+   "n": "Teo",
+   "u": "teuuuzzz"
+  },
+  "1116895549": {
+   "n": "king",
+   "u": "kingggggrw"
+  },
+  "1123864114": {
+   "n": "Mimo",
+   "u": "mmstorm"
+  },
+  "1125786783": {
+   "n": "64",
+   "u": "trdr543"
+  },
+  "1131508754": {
+   "n": "LA",
+   "u": ""
+  },
+  "1132834932": {
+   "n": "Andrew",
+   "u": ""
+  },
+  "1135996845": {
+   "n": "Tg",
+   "u": "user0000700"
+  },
+  "1136897450": {
+   "n": "luigi",
+   "u": "buffo_uranoso"
+  },
+  "1159517067": {
+   "n": "Riccardo",
+   "u": "ricc8888"
+  },
+  "1160575588": {
+   "n": "Ml",
+   "u": "ttr90l"
+  },
+  "1162729391": {
+   "n": "🙃",
+   "u": "marianoemir"
+  },
+  "1166213360": {
+   "n": "Miran",
+   "u": "nicl59"
+  },
+  "1182448133": {
+   "n": "🤨🤨🤨🤨",
+   "u": ""
+  },
+  "1182942171": {
+   "n": "terminator",
+   "u": "user0293726"
+  },
+  "1184409907": {
+   "n": "MAX",
+   "u": "maxhappyy"
+  },
+  "1186355932": {
+   "n": "folkerradio058",
+   "u": ""
+  },
+  "1187345550": {
+   "n": "Basbabajanan",
+   "u": "hdhjsjssj_hahaha"
+  },
+  "1187590961": {
+   "n": "Simo",
+   "u": "siimonee88"
+  },
+  "1188206611": {
+   "n": "Ahahaha",
+   "u": "solarmoonli"
+  },
+  "1194093410": {
+   "n": "Mm",
+   "u": "carl61"
+  },
+  "1202688660": {
+   "n": "Giovanni",
+   "u": "giov4nni90"
+  },
+  "1209168867": {
+   "n": "….fhjhhuh…",
+   "u": "pjd_tiogsti"
+  },
+  "1212407404": {
+   "n": "massimo",
+   "u": "imassino"
+  },
+  "1215088717": {
+   "n": "GI.",
+   "u": "gdg9999"
+  },
+  "1215512189": {
+   "n": "Odieuduzysus",
+   "u": "izoapaosksks"
+  },
+  "1219789630": {
+   "n": "mcgregor",
+   "u": "cmregor"
+  },
+  "1220552990": {
+   "n": "sconosciuto8822",
+   "u": "imdiro"
+  },
+  "1222554618": {
+   "n": "bologna80",
+   "u": "bologna980"
+  },
+  "1224380412": {
+   "n": "V",
+   "u": "eohomvr"
+  },
+  "1228202586": {
+   "n": "Sis",
+   "u": "xpressct"
+  },
+  "1229808454": {
+   "n": "Angela",
+   "u": "angela24577890"
+  },
+  "1234488859": {
+   "n": "Xod",
+   "u": "deketelear3"
+  },
+  "1235551260": {
+   "n": "Matteo",
+   "u": "matteodalla8"
+  },
+  "1243835502": {
+   "n": "Beppe",
+   "u": "porcodiocanebastard"
+  },
+  "1249198786": {
+   "n": "Luca",
+   "u": "zucco_di_frutt4"
+  },
+  "1249239545": {
+   "n": "..",
+   "u": "hshanddnfn"
+  },
+  "125089897": {
+   "n": "Marco",
+   "u": "rrrvan"
+  },
+  "1257062657": {
+   "n": "kb",
+   "u": ""
+  },
+  "126249109": {
+   "n": "h",
+   "u": "gurkers"
+  },
+  "1263630097": {
+   "n": "Gang",
+   "u": "ng2286"
+  },
+  "127029726": {
+   "n": "Salvatore",
+   "u": "banco1987"
+  },
+  "1270682519": {
+   "n": "...",
+   "u": "tudurm"
+  },
+  "1275808256": {
+   "n": "tregna",
+   "u": "tregn4"
+  },
+  "1286628144": {
+   "n": "xjjdjsns",
+   "u": "robbertino02"
+  },
+  "1288959022": {
+   "n": "Giovy💙",
+   "u": "giovy3421"
+  },
+  "1292629679": {
+   "n": ".",
+   "u": "p0009999"
+  },
+  "1296056436": {
+   "n": "Io",
+   "u": "puykxiyb"
+  },
+  "1296205121": {
+   "n": ".",
+   "u": "delonolo"
+  },
+  "1302527226": {
+   "n": "Grurgu",
+   "u": "kap057"
+  },
+  "1309011118": {
+   "n": "…….",
+   "u": ""
+  },
+  "1313882646": {
+   "n": "Johnsoo",
+   "u": "johnsoo12"
+  },
+  "1326397502": {
+   "n": "Neck",
+   "u": ""
+  },
+  "1331874435": {
+   "n": "Da",
+   "u": "davy2574"
+  },
+  "1332140243": {
+   "n": "M.",
+   "u": "emme_pi_89"
+  },
+  "1332687200": {
+   "n": "L",
+   "u": "lcimboftw"
+  },
+  "1334187073": {
+   "n": "dom",
+   "u": "fozzanapoli7"
+  },
+  "1339506476": {
+   "n": "Harry",
+   "u": "harryfield"
+  },
+  "1339809618": {
+   "n": "!",
+   "u": "bjbjbjbl"
+  },
+  "1343584610": {
+   "n": "Gisnank",
+   "u": "bsmgg"
+  },
+  "1344626346": {
+   "n": "idk",
+   "u": "idkkkidkkkidkkk"
+  },
+  "1348638168": {
+   "n": "Toto'",
+   "u": "urizzu"
+  },
+  "1351410433": {
+   "n": "filippo",
+   "u": ""
+  },
+  "1351457643": {
+   "n": "Ale",
+   "u": "alessio1932"
+  },
+  "1353123164": {
+   "n": "Ciliegia",
+   "u": "ciliegia99"
+  },
+  "1360707379": {
+   "n": "Shaky",
+   "u": "orcoy"
+  },
+  "1363500212": {
+   "n": "Oba1358",
+   "u": "oobbaa13"
+  },
+  "1365384620": {
+   "n": "Matt",
+   "u": "matz84"
+  },
+  "1373211660": {
+   "n": "amir",
+   "u": "boyka169"
+  },
+  "1382095603": {
+   "n": "matteo",
+   "u": ""
+  },
+  "138982944": {
+   "n": "Samael",
+   "u": "samael97"
+  },
+  "1389903398": {
+   "n": "Matte",
+   "u": ""
+  },
+  "13916691": {
+   "n": "Giuseppe",
+   "u": "cataldig"
+  },
+  "1401228207": {
+   "n": "Kekko",
+   "u": "cicciopio18"
+  },
+  "140231285": {
+   "n": "Tinotinho",
+   "u": "anoonimusss"
+  },
+  "1415530946": {
+   "n": "andrea",
+   "u": "calippoo"
+  },
+  "1418774295": {
+   "n": "Andrea",
+   "u": ""
+  },
+  "1429669404": {
+   "n": "ncxo",
+   "u": "noxfutux"
+  },
+  "1429975183": {
+   "n": "Pietro",
+   "u": "pietro078"
+  },
+  "1432352890": {
+   "n": ".",
+   "u": "adjalfj"
+  },
+  "1432575029": {
+   "n": "匚",
+   "u": "catell0"
+  },
+  "1433459031": {
+   "n": "G.p.",
+   "u": "g201173"
+  },
+  "1433686513": {
+   "n": "Adysvn",
+   "u": "aiahbkf"
+  },
+  "1442445708": {
+   "n": "Andrea",
+   "u": "ggggggbji"
+  },
+  "1450572416": {
+   "n": "daniele",
+   "u": "lelekjuk"
+  },
+  "145694326": {
+   "n": "D13g0",
+   "u": "d1eg066"
+  },
+  "146024680": {
+   "n": "Francesco",
+   "u": "dastan194"
+  },
+  "1465089151": {
+   "n": "Fulmine",
+   "u": ""
+  },
+  "146726444": {
+   "n": "Proofix",
+   "u": "proofix"
+  },
+  "1472256391": {
+   "n": "K",
+   "u": "chevin78"
+  },
+  "1473997243": {
+   "n": "MA",
+   "u": "ma_19_87"
+  },
+  "1508902748": {
+   "n": "Montevelino",
+   "u": "montevelino73"
+  },
+  "150938162": {
+   "n": ".",
+   "u": ""
+  },
+  "1511656067": {
+   "n": "Bruce",
+   "u": "l1976be"
+  },
+  "154350541": {
+   "n": "Gabriele",
+   "u": "gabriele_1501"
+  },
+  "1553652255": {
+   "n": "giuseppe",
+   "u": "pe069"
+  },
+  "155663739": {
+   "n": "☺️☺️",
+   "u": "malaga_69"
+  },
+  "156272373": {
+   "n": "Wall-e",
+   "u": "wall_e30"
+  },
+  "1570094494": {
+   "n": "Gjckdb",
+   "u": ""
+  },
+  "1570182510": {
+   "n": "Andre",
+   "u": "andreross123"
+  },
+  "157384171": {
+   "n": "Carlo",
+   "u": "nonsonocarlo"
+  },
+  "1591089458": {
+   "n": "Marco",
+   "u": ""
+  },
+  "1602254460": {
+   "n": "Gab",
+   "u": "gabry_1_7"
+  },
+  "1610594655": {
+   "n": "mnasdfqwe",
+   "u": "ciccio132"
+  },
+  "1615712354": {
+   "n": "Jes",
+   "u": "stelloooff"
+  },
+  "1616044556": {
+   "n": "Dream land",
+   "u": "the_bad_boy1"
+  },
+  "1618118127": {
+   "n": "tyroone",
+   "u": "whyttoll"
+  },
+  "1626122404": {
+   "n": "J",
+   "u": ""
+  },
+  "1641157778": {
+   "n": "M. Atilla",
+   "u": "maa1989"
+  },
+  "1647019027": {
+   "n": "Wrt",
+   "u": "pre10000000000"
+  },
+  "1654489111": {
+   "n": "..",
+   "u": ""
+  },
+  "165561781": {
+   "n": "king",
+   "u": "plug0101"
+  },
+  "1658963417": {
+   "n": "Giacomo",
+   "u": "giacoooo_c"
+  },
+  "1659841589": {
+   "n": "Bella",
+   "u": "bella_cina"
+  },
+  "166495166": {
+   "n": "BlackOut",
+   "u": ""
+  },
+  "1672797104": {
+   "n": "Ale",
+   "u": "alessio202122"
+  },
+  "1674323036": {
+   "n": "Simone",
+   "u": "simons96ax"
+  },
+  "1681152097": {
+   "n": "007",
+   "u": "ct000104"
+  },
+  "169993457": {
+   "n": "Miiiii",
+   "u": "vacgvdy"
+  },
+  "1704671324": {
+   "n": "Mats",
+   "u": "olandesevolante2"
+  },
+  "1705488541": {
+   "n": "Gianni",
+   "u": "gianniras1990"
+  },
+  "1708604082": {
+   "n": "Username",
+   "u": ""
+  },
+  "1709264778": {
+   "n": "Gugghenheim",
+   "u": "ladydcmlt"
+  },
+  "1725254746": {
+   "n": "Erik",
+   "u": ""
+  },
+  "1738093442": {
+   "n": ".",
+   "u": "yihomeon"
+  },
+  "1746188311": {
+   "n": "F",
+   "u": "nonloso1926"
+  },
+  "174746099": {
+   "n": "Sick",
+   "u": "sick2308"
+  },
+  "1748732902": {
+   "n": ".",
+   "u": "cazzimiei22"
+  },
+  "1756116983": {
+   "n": "P",
+   "u": "pom_2021"
+  },
+  "1757228381": {
+   "n": ".",
+   "u": ""
+  },
+  "1758972729": {
+   "n": "Serenity",
+   "u": ""
+  },
+  "1764514091": {
+   "n": "Eccomi",
+   "u": ""
+  },
+  "176892938": {
+   "n": "Purplelion2345",
+   "u": "purplelion1267"
+  },
+  "177393483": {
+   "n": "A",
+   "u": "royrogers83"
+  },
+  "1780494384": {
+   "n": "Chiara",
+   "u": "chiaretttaaa"
+  },
+  "178143413": {
+   "n": "Seb",
+   "u": "hateful8"
+  },
+  "178677441": {
+   "n": "G",
+   "u": "xmelagodox"
+  },
+  "1798603686": {
+   "n": "Jack",
+   "u": ""
+  },
+  "1800471691": {
+   "n": "Bao",
+   "u": "caktus0137"
+  },
+  "1800916041": {
+   "n": "🐶 Der Immer Geile Sven 44 Bi",
+   "u": ""
+  },
+  "18133638": {
+   "n": "Biondo",
+   "u": "talebabatto1"
+  },
+  "1815079209": {
+   "n": "Ciao",
+   "u": "zltn87"
+  },
+  "184009236": {
+   "n": "Simone",
+   "u": ""
+  },
+  "18442041": {
+   "n": "CF",
+   "u": "mimarzxc"
+  },
+  "1847801587": {
+   "n": "Ll",
+   "u": "gfcvx12"
+  },
+  "1848316408": {
+   "n": "Samsara",
+   "u": "samsaradeabbw"
+  },
+  "1857187665": {
+   "n": "Pff",
+   "u": "essenake"
+  },
+  "1858530680": {
+   "n": "Power",
+   "u": "powerneda"
+  },
+  "185956355": {
+   "n": "L",
+   "u": "leonxone"
+  },
+  "186281933": {
+   "n": "Dio",
+   "u": "marton090"
+  },
+  "1878960752": {
+   "n": "Stefano🦾",
+   "u": "donvitosfe"
+  },
+  "1879412301": {
+   "n": ".",
+   "u": ""
+  },
+  "1888383759": {
+   "n": "I",
+   "u": ""
+  },
+  "1890691309": {
+   "n": "Giovanni",
+   "u": "oquca"
+  },
+  "1898738917": {
+   "n": "Pierpy",
+   "u": "pierpi98"
+  },
+  "190144240": {
+   "n": "S",
+   "u": "ffwm30"
+  },
+  "1903280355": {
+   "n": "Marrio",
+   "u": "mariolo1"
+  },
+  "1906765795": {
+   "n": "Eman",
+   "u": "eman_022"
+  },
+  "1914342470": {
+   "n": "Xtmr",
+   "u": ""
+  },
+  "1917653980": {
+   "n": "🇪🇸🇪🇸",
+   "u": ""
+  },
+  "1925916365": {
+   "n": "Bonshjehwh",
+   "u": "nonsocomechiamarmi48"
+  },
+  "1926472175": {
+   "n": "Leo",
+   "u": "eddy_ocame"
+  },
+  "1930658003": {
+   "n": ".",
+   "u": "boh550"
+  },
+  "1931030126": {
+   "n": "Sa",
+   "u": "sadddeee"
+  },
+  "1932180072": {
+   "n": "Malick",
+   "u": "malick15abd"
+  },
+  "196252388": {
+   "n": "( ͡° ͜ʖ ͡°)",
+   "u": "bgjpn"
+  },
+  "196284885": {
+   "n": "Qualcuno",
+   "u": "qualcu"
+  },
+  "1969282682": {
+   "n": "🌺🌷Bobonco🌹🌺",
+   "u": "nana3666"
+  },
+  "1970773351": {
+   "n": "Mas",
+   "u": "kasifla"
+  },
+  "1973489067": {
+   "n": "Salvo",
+   "u": "ture044"
+  },
+  "1985173515": {
+   "n": "M",
+   "u": "fantasy27d23"
+  },
+  "1996344809": {
+   "n": "Mauro",
+   "u": "napoli8687"
+  },
+  "2002532790": {
+   "n": "FP",
+   "u": "aaalllddr"
+  },
+  "2004320114": {
+   "n": "Chimera",
+   "u": "forestaumbra"
+  },
+  "200561828": {
+   "n": "eisenheim",
+   "u": "wonkasp"
+  },
+  "2035643378": {
+   "n": "Mark",
+   "u": "markp_81"
+  },
+  "2040598193": {
+   "n": "user",
+   "u": "utente1256"
+  },
+  "204231297": {
+   "n": ".Tomm",
+   "u": "tomm1111111111"
+  },
+  "205473454": {
+   "n": "G.P.",
+   "u": "gp100476"
+  },
+  "2057725485": {
+   "n": "bibbia preziosa",
+   "u": "gruccino"
+  },
+  "206302409": {
+   "n": "Pippofranco",
+   "u": ""
+  },
+  "2069392385": {
+   "n": "bascaf",
+   "u": "frassig"
+  },
+  "2072895099": {
+   "n": "2022",
+   "u": "utente245091"
+  },
+  "207842613": {
+   "n": "Reps",
+   "u": "tgtgtg8989"
+  },
+  "208820140": {
+   "n": "soffu",
+   "u": "soffunlucky"
+  },
+  "2101781135": {
+   "n": "M",
+   "u": "malaui"
+  },
+  "2125700930": {
+   "n": "1Fall",
+   "u": "fall_luc"
+  },
+  "2127608025": {
+   "n": "Dvd",
+   "u": "dvdmrs76"
+  },
+  "214009696": {
+   "n": "Patt",
+   "u": "karmaaa_42"
+  },
+  "2142301207": {
+   "n": "Ky",
+   "u": "mkycr1"
+  },
+  "2146785482": {
+   "n": "V86",
+   "u": "supermariobross86"
+  },
+  "216410477": {
+   "n": "Francesco",
+   "u": "carfra77"
+  },
+  "216447919": {
+   "n": "Axel123",
+   "u": "axela991"
+  },
+  "217087952": {
+   "n": "Error3",
+   "u": "asrdu33"
+  },
+  "218913506": {
+   "n": "Lore",
+   "u": "o_znero"
+  },
+  "228709490": {
+   "n": "I2",
+   "u": ""
+  },
+  "229082360": {
+   "n": "D",
+   "u": "jjdiegzyy"
+  },
+  "231121185": {
+   "n": "Solaire",
+   "u": "solaire000"
+  },
+  "23295066": {
+   "n": "C",
+   "u": "thepurplegang"
+  },
+  "23444818": {
+   "n": "Fra",
+   "u": "fra_1323"
+  },
+  "235257871": {
+   "n": "WW",
+   "u": "ciaolino"
+  },
+  "236205004": {
+   "n": "U17",
+   "u": "rufy1717"
+  },
+  "237334674": {
+   "n": ".",
+   "u": "mapprcodio"
+  },
+  "237998285": {
+   "n": "Alex",
+   "u": "alex99798"
+  },
+  "249429808": {
+   "n": "Davide",
+   "u": "ferraridavide87"
+  },
+  "253282065": {
+   "n": "Samuel",
+   "u": "wensam"
+  },
+  "254619226": {
+   "n": "ㅤ.",
+   "u": "iijijijiiijjjijijijijijijijiiij"
+  },
+  "255549359": {
+   "n": "wenerdi019",
+   "u": "wenerdi019"
+  },
+  "262937945": {
+   "n": "Mark",
+   "u": "mark19880"
+  },
+  "264528635": {
+   "n": "🦁",
+   "u": "l3onaur"
+  },
+  "266253184": {
+   "n": "Stankovic",
+   "u": ""
+  },
+  "267687252": {
+   "n": "Maister",
+   "u": "maister990"
+  },
+  "274564031": {
+   "n": "er",
+   "u": "erbossdezona"
+  },
+  "279021821": {
+   "n": "fino alla fine",
+   "u": "tvb83"
+  },
+  "28106669": {
+   "n": "MM",
+   "u": "mm911000"
+  },
+  "2836280": {
+   "n": "Alex_c",
+   "u": "alex21_ac"
+  },
+  "283914936": {
+   "n": ".",
+   "u": "sisiokdai"
+  },
+  "288189562": {
+   "n": "VISION",
+   "u": "visionquattro"
+  },
+  "293181741": {
+   "n": "Nerone196",
+   "u": "nerone196"
+  },
+  "294036038": {
+   "n": "Francesco",
+   "u": "francy0093"
+  },
+  "294345901": {
+   "n": "c",
+   "u": "maggicaroma10"
+  },
+  "294967763": {
+   "n": "Luigi",
+   "u": "mvsn64"
+  },
+  "297535156": {
+   "n": "@Aber26",
+   "u": "alidigabbiano24"
+  },
+  "299769408": {
+   "n": "MAr80",
+   "u": "maverikkk"
+  },
+  "300356937": {
+   "n": "​⁠﻿​⁠﻿​⁠﻿",
+   "u": ""
+  },
+  "302291974": {
+   "n": "Ivan🐺",
+   "u": "belvuz"
+  },
+  "303123521": {
+   "n": "P",
+   "u": "pbonolis"
+  },
+  "303670033": {
+   "n": "Savana",
+   "u": "shhhh_121"
+  },
+  "307486689": {
+   "n": "Zaaaaach",
+   "u": "zach22222"
+  },
+  "309824442": {
+   "n": "Lorenzo",
+   "u": "lorenzo86756"
+  },
+  "310175784": {
+   "n": ".,",
+   "u": "gryhb57"
+  },
+  "311587771": {
+   "n": "Fabio",
+   "u": "fabiodib22"
+  },
+  "312480961": {
+   "n": "Best in the world",
+   "u": "bestinthew"
+  },
+  "313616699": {
+   "n": "SoClose",
+   "u": "soclose"
+  },
+  "315119186": {
+   "n": "S",
+   "u": "irriflessivo"
+  },
+  "316559111": {
+   "n": "Marco",
+   "u": "bentley99y"
+  },
+  "319106553": {
+   "n": "Vi",
+   "u": "enzoba"
+  },
+  "320961999": {
+   "n": "S",
+   "u": "filippo_champagne"
+  },
+  "321912580": {
+   "n": "Il Notaio",
+   "u": "il_notaio"
+  },
+  "322374118": {
+   "n": "S",
+   "u": "wavee93"
+  },
+  "325504361": {
+   "n": "Cris",
+   "u": "crisxbx"
+  },
+  "327692154": {
+   "n": "idie",
+   "u": "idiema"
+  },
+  "328574597": {
+   "n": "Yolo",
+   "u": ""
+  },
+  "334917865": {
+   "n": "Franco",
+   "u": "francoscaleri"
+  },
+  "336494451": {
+   "n": "Vitiz",
+   "u": "viphgroupo"
+  },
+  "336704798": {
+   "n": "A..F",
+   "u": "afafff98"
+  },
+  "338660553": {
+   "n": "white1995",
+   "u": "whiteblu1995"
+  },
+  "338816170": {
+   "n": "D",
+   "u": ""
+  },
+  "342823030": {
+   "n": "Pablo",
+   "u": "babush14"
+  },
+  "351501211": {
+   "n": "Aleale",
+   "u": "decio27"
+  },
+  "352840577": {
+   "n": "😎",
+   "u": "mestesso1212"
+  },
+  "353328037": {
+   "n": ".",
+   "u": "srrrrda"
+  },
+  "360160172": {
+   "n": "David",
+   "u": "david_sky9"
+  },
+  "360221415": {
+   "n": "🖤",
+   "u": ""
+  },
+  "371047858": {
+   "n": "Matthew",
+   "u": "matth3wss"
+  },
+  "371961013": {
+   "n": "Riccardo",
+   "u": "riccardo_19999"
+  },
+  "373179593": {
+   "n": "L",
+   "u": ""
+  },
+  "381433881": {
+   "n": "David",
+   "u": "dman155"
+  },
+  "387895212": {
+   "n": "non lo so neanche io",
+   "u": "filipp_pino"
+  },
+  "390331022": {
+   "n": "Ni",
+   "u": "nih8889"
+  },
+  "396593531": {
+   "n": "Non",
+   "u": ""
+  },
+  "399912975": {
+   "n": "Mark",
+   "u": ""
+  },
+  "400717970": {
+   "n": "Gianni",
+   "u": "giianniii"
+  },
+  "402664205": {
+   "n": "Brz",
+   "u": "borz16"
+  },
+  "403535560": {
+   "n": "Gabriele",
+   "u": "gabriwe012"
+  },
+  "409228643": {
+   "n": "el chapo",
+   "u": "elchapo129"
+  },
+  "412153614": {
+   "n": "Frank",
+   "u": "frankk81"
+  },
+  "413269140": {
+   "n": "Beppe",
+   "u": "santo0003"
+  },
+  "416983663": {
+   "n": "Kirito",
+   "u": "kirito_uchiha"
+  },
+  "421708892": {
+   "n": "ooo",
+   "u": ""
+  },
+  "426687675": {
+   "n": "🖕🏻",
+   "u": "ton11110"
+  },
+  "427503572": {
+   "n": "TRX18",
+   "u": "zippourc"
+  },
+  "427982397": {
+   "n": "boh",
+   "u": "freazeer"
+  },
+  "437125804": {
+   "n": "Xyxyxyxyxy",
+   "u": "sonsofanarchy2727"
+  },
+  "438031353": {
+   "n": "Fraxeyy",
+   "u": "fraxey"
+  },
+  "439077405": {
+   "n": "A",
+   "u": "rotywzs"
+  },
+  "440237817": {
+   "n": "S",
+   "u": ""
+  },
+  "448365709": {
+   "n": "Andrule",
+   "u": "dnsnll"
+  },
+  "449873029": {
+   "n": "Marco",
+   "u": "dark_swd"
+  },
+  "450017663": {
+   "n": "Y",
+   "u": "frderichssscvg"
+  },
+  "451636435": {
+   "n": "Dom",
+   "u": "dom11190"
+  },
+  "458411310": {
+   "n": "Manuel",
+   "u": "gfra90"
+  },
+  "459393573": {
+   "n": "$",
+   "u": "dddontkn2"
+  },
+  "461666847": {
+   "n": "aiama",
+   "u": "gagagagaaga"
+  },
+  "463250763": {
+   "n": "Tiz",
+   "u": "ab15052015"
+  },
+  "470891696": {
+   "n": "Matteo",
+   "u": "fucksuuccc"
+  },
+  "471990206": {
+   "n": "Jj",
+   "u": "jj122312"
+  },
+  "483740787": {
+   "n": "nocaption",
+   "u": "greater146"
+  },
+  "488897264": {
+   "n": "Dale",
+   "u": "adalgino"
+  },
+  "489201418": {
+   "n": "Crab",
+   "u": "boh8992003"
+  },
+  "490297900": {
+   "n": "GABBO",
+   "u": "enduni"
+  },
+  "490598613": {
+   "n": "I05",
+   "u": ""
+  },
+  "490996802": {
+   "n": "nessuno",
+   "u": "nessun7"
+  },
+  "491313738": {
+   "n": "Cas",
+   "u": "castreee"
+  },
+  "495592620": {
+   "n": "Nurkao",
+   "u": "nurkao1"
+  },
+  "496821566": {
+   "n": "Andrea",
+   "u": "lafenice37"
+  },
+  "497755211": {
+   "n": "Ale",
+   "u": "valessrtb"
+  },
+  "5000364260": {
+   "n": "Devon",
+   "u": "d3v0n77"
+  },
+  "5001121474": {
+   "n": "Aaa",
+   "u": ""
+  },
+  "5015924693": {
+   "n": "nicola0976",
+   "u": "nicola0976"
+  },
+  "5016952259": {
+   "n": ".",
+   "u": "bubblegum690"
+  },
+  "5023945513": {
+   "n": "Gc",
+   "u": "maghico"
+  },
+  "5024393154": {
+   "n": "siocio.",
+   "u": "amighettosiccio"
+  },
+  "5032021063": {
+   "n": "Andrea",
+   "u": "andrei19081"
+  },
+  "5039165419": {
+   "n": ".",
+   "u": ""
+  },
+  "5041598645": {
+   "n": "Tutu01",
+   "u": "vv01020"
+  },
+  "5045616971": {
+   "n": "Ob2543",
+   "u": "tb532"
+  },
+  "5047137230": {
+   "n": "Pino",
+   "u": ""
+  },
+  "5052192651": {
+   "n": "Batman",
+   "u": "zzjzjzhz"
+  },
+  "505748062": {
+   "n": "kecor",
+   "u": "kecorp"
+  },
+  "5057810873": {
+   "n": ".",
+   "u": ""
+  },
+  "506064924": {
+   "n": "sgrogno",
+   "u": "sgrogno"
+  },
+  "506359573": {
+   "n": "Hohoho",
+   "u": "hohoho202"
+  },
+  "507065231": {
+   "n": "Almir",
+   "u": "akr2112"
+  },
+  "5074006993": {
+   "n": "Peppi00",
+   "u": "gggiu77"
+  },
+  "5078025928": {
+   "n": "..",
+   "u": "nnnmmzzh"
+  },
+  "507879545": {
+   "n": "biochimico",
+   "u": "usernamefalso"
+  },
+  "508282754": {
+   "n": "okk",
+   "u": "bohhhhhhhhhhhhhhhhhhhhhhhhhh"
+  },
+  "508514213": {
+   "n": "Nico🛳️",
+   "u": "aaaaa124421"
+  },
+  "509536331": {
+   "n": ".,.",
+   "u": "tyrgu5"
+  },
+  "5099131003": {
+   "n": "unknow",
+   "u": "weshpot0"
+  },
+  "5109019416": {
+   "n": "Noi ❤️",
+   "u": ""
+  },
+  "5117200770": {
+   "n": "Nikòlaos",
+   "u": "nikolaos28"
+  },
+  "5123885236": {
+   "n": "Leo",
+   "u": "giagio2026"
+  },
+  "513054283": {
+   "n": "Mariuccio",
+   "u": "ilbelmario"
+  },
+  "513064091": {
+   "n": "S",
+   "u": "enomis00"
+  },
+  "513288598": {
+   "n": "LORIS",
+   "u": ""
+  },
+  "513293240": {
+   "n": "Fra",
+   "u": "ombrener"
+  },
+  "5148425749": {
+   "n": ",",
+   "u": "hasbullahab"
+  },
+  "5148841633": {
+   "n": "Monma",
+   "u": "monma"
+  },
+  "515806665": {
+   "n": "E",
+   "u": ""
+  },
+  "5173562253": {
+   "n": "Checcoz",
+   "u": "cit3muert0"
+  },
+  "517850147": {
+   "n": "Msp37",
+   "u": "msp37"
+  },
+  "5193075611": {
+   "n": "GC",
+   "u": "gc2901"
+  },
+  "5196502245": {
+   "n": ".s.",
+   "u": "yeayea1234567"
+  },
+  "5199340010": {
+   "n": "Alee",
+   "u": "aleeetale"
+  },
+  "520020988": {
+   "n": "🦅",
+   "u": "uccellorapace"
+  },
+  "5201785648": {
+   "n": "Crepapa",
+   "u": "crepapa"
+  },
+  "520705431": {
+   "n": ".",
+   "u": "r13832"
+  },
+  "5212036208": {
+   "n": "Jack",
+   "u": "ottonez"
+  },
+  "521217615": {
+   "n": "Marco",
+   "u": "mm0789"
+  },
+  "5224377526": {
+   "n": "Lunarossa",
+   "u": "stellinanotturna"
+  },
+  "5241968502": {
+   "n": "Jokerinho",
+   "u": "dadone69"
+  },
+  "524362081": {
+   "n": "T",
+   "u": "tbmso"
+  },
+  "5248212976": {
+   "n": "Marco",
+   "u": "marcomalamala"
+  },
+  "5264203910": {
+   "n": "g",
+   "u": ""
+  },
+  "5268264119": {
+   "n": "..",
+   "u": "antoniohdsr"
+  },
+  "5275478547": {
+   "n": ".",
+   "u": ""
+  },
+  "5287309562": {
+   "n": "oliveira80",
+   "u": "forzaroma192"
+  },
+  "5298194379": {
+   "n": ".",
+   "u": ""
+  },
+  "5308666862": {
+   "n": "_",
+   "u": "marc7001"
+  },
+  "5313822918": {
+   "n": "hell0838838",
+   "u": "hell0637"
+  },
+  "532606832": {
+   "n": "marco",
+   "u": "marcoxyxy"
+  },
+  "533067928": {
+   "n": "Samu",
+   "u": "samueleee05"
+  },
+  "534277565": {
+   "n": "Horus",
+   "u": "horus9314"
+  },
+  "5351161952": {
+   "n": "Tiziano",
+   "u": ""
+  },
+  "5353320313": {
+   "n": "Alessandro",
+   "u": ""
+  },
+  "5353935732": {
+   "n": "000",
+   "u": "ciaoo22344"
+  },
+  "535425424": {
+   "n": "Lewis",
+   "u": ""
+  },
+  "536136115": {
+   "n": "mala",
+   "u": "mala420x"
+  },
+  "5370716741": {
+   "n": "Gian",
+   "u": "giann1810"
+  },
+  "5378361670": {
+   "n": "Mister",
+   "u": "foreveralone89"
+  },
+  "5380828798": {
+   "n": "Dos",
+   "u": "yupiter2525"
+  },
+  "5399310956": {
+   "n": "Peppinz",
+   "u": "peppinz24"
+  },
+  "5413029165": {
+   "n": "Danilo",
+   "u": "a65747"
+  },
+  "5414097371": {
+   "n": "Matteo",
+   "u": "m4tte001"
+  },
+  "5421686726": {
+   "n": "lorenzist096",
+   "u": "n0nnepossopiu"
+  },
+  "542498678": {
+   "n": "boh",
+   "u": "fuck_your_mam"
+  },
+  "5425311897": {
+   "n": "C",
+   "u": "natasottoilsegnodeipes"
+  },
+  "5428096884": {
+   "n": "Andrea",
+   "u": "andreaventuri92"
+  },
+  "5446167180": {
+   "n": "C",
+   "u": "c6990"
+  },
+  "5447784114": {
+   "n": "Denny",
+   "u": ""
+  },
+  "5457123334": {
+   "n": "M",
+   "u": "ernesto_7337"
+  },
+  "545908112": {
+   "n": "Fr",
+   "u": "rcfmp"
+  },
+  "5468553068": {
+   "n": "ggdfhvx",
+   "u": ""
+  },
+  "5471113766": {
+   "n": "tantra 💯",
+   "u": "tantralove2"
+  },
+  "5476565778": {
+   "n": "@+",
+   "u": ""
+  },
+  "5507583699": {
+   "n": ".",
+   "u": "maroctti39"
+  },
+  "5513195900": {
+   "n": "Marco",
+   "u": "astro0006"
+  },
+  "551373288": {
+   "n": "Sxxxxxxxx",
+   "u": "sx_915"
+  },
+  "552588826": {
+   "n": "Anto 🌈",
+   "u": "v4anto"
+  },
+  "5528075105": {
+   "n": "Bad",
+   "u": "cr_dt7"
+  },
+  "554222094": {
+   "n": "toppweed",
+   "u": "toppweedd"
+  },
+  "5543539901": {
+   "n": "Angelo",
+   "u": ""
+  },
+  "5550357051": {
+   "n": "Sonoio",
+   "u": "dajeroma1927"
+  },
+  "5554651190": {
+   "n": "lelelelele",
+   "u": "bdbxjzislalapapaoaooaaooa"
+  },
+  "5568901950": {
+   "n": "Ale",
+   "u": "ale_ssiotv"
+  },
+  "557889337": {
+   "n": "Og",
+   "u": "ogjvrt"
+  },
+  "5583991730": {
+   "n": ".",
+   "u": ""
+  },
+  "558738329": {
+   "n": "Max",
+   "u": "max_7719"
+  },
+  "5593269305": {
+   "n": "Giovanni",
+   "u": "gio2592"
+  },
+  "5602911225": {
+   "n": "Cicrocra",
+   "u": "cricrocra8998"
+  },
+  "5608539494": {
+   "n": "G",
+   "u": "gi0610"
+  },
+  "561181665": {
+   "n": "Wolfman07",
+   "u": "wolfman07"
+  },
+  "561236433": {
+   "n": "La paura 90",
+   "u": "la_paura90"
+  },
+  "5613879668": {
+   "n": "G&A.!",
+   "u": "pestillaqw"
+  },
+  "5614845083": {
+   "n": "Bruce",
+   "u": ""
+  },
+  "5633927341": {
+   "n": "marco",
+   "u": "marcoss_ss"
+  },
+  "5644018568": {
+   "n": "Aesse",
+   "u": "aesse88"
+  },
+  "5650554678": {
+   "n": "Gabriele",
+   "u": "pioppobaudo"
+  },
+  "5656283675": {
+   "n": "Buzz",
+   "u": "userbothsys"
+  },
+  "566083982": {
+   "n": "Francesco",
+   "u": "papo750"
+  },
+  "5673778541": {
+   "n": "Enzo",
+   "u": "enzolau01"
+  },
+  "5692666893": {
+   "n": "🕷️🕷️🕷️",
+   "u": "zoro7701"
+  },
+  "569718820": {
+   "n": "Pi[",
+   "u": "mcr069"
+  },
+  "5707282363": {
+   "n": "Michele",
+   "u": "mlexxxxl"
+  },
+  "5710668863": {
+   "n": ".",
+   "u": "lillsnap"
+  },
+  "5717976390": {
+   "n": "Manuel",
+   "u": "urca0"
+  },
+  "5718212460": {
+   "n": "Luigi",
+   "u": "gattopollo"
+  },
+  "5719032232": {
+   "n": "I",
+   "u": "green98766"
+  },
+  "5729135692": {
+   "n": "Casper",
+   "u": "casp3r00"
+  },
+  "5734232191": {
+   "n": "Gabriele",
+   "u": ""
+  },
+  "5751836967": {
+   "n": "Giova",
+   "u": "giovanniaguanno"
+  },
+  "5753170831": {
+   "n": "gagagag",
+   "u": "zdzmolll"
+  },
+  "575427516": {
+   "n": "OrsoBianco",
+   "u": "orsobruno80"
+  },
+  "5770804210": {
+   "n": ".",
+   "u": "vambra"
+  },
+  "5772758654": {
+   "n": "t.",
+   "u": "s19giu"
+  },
+  "5778773952": {
+   "n": ".-.",
+   "u": ""
+  },
+  "5780494137": {
+   "n": "M",
+   "u": "vipzzzzzzzztr"
+  },
+  "5816899001": {
+   "n": "D",
+   "u": "tfhbfdy"
+  },
+  "5833417054": {
+   "n": "Livio",
+   "u": "ll1985t"
+  },
+  "5835824850": {
+   "n": "Username",
+   "u": ""
+  },
+  "5843295365": {
+   "n": "Alessandro",
+   "u": "aaksndn727"
+  },
+  "5864746182": {
+   "n": "👮‍♂️GUARDIA ALBANESE",
+   "u": "bingusss"
+  },
+  "5880546619": {
+   "n": "😗",
+   "u": "patatino56"
+  },
+  "5886955180": {
+   "n": "Masterofpain",
+   "u": "mop12340"
+  },
+  "58872779": {
+   "n": "rodrigo",
+   "u": ""
+  },
+  "5887885837": {
+   "n": "Bull.. One",
+   "u": "gladio78"
+  },
+  "5897472460": {
+   "n": "R",
+   "u": ""
+  },
+  "5905341615": {
+   "n": "Segolas",
+   "u": "segolas_10"
+  },
+  "5911306051": {
+   "n": "Ma89",
+   "u": "marioottimo"
+  },
+  "592533430": {
+   "n": "Pittat9",
+   "u": "pittat9"
+  },
+  "593816113": {
+   "n": "Vincenzo",
+   "u": "v1nc30"
+  },
+  "5943090401": {
+   "n": "FRÀ",
+   "u": "talefra"
+  },
+  "5943549233": {
+   "n": "Sand",
+   "u": "dabadick"
+  },
+  "5948620898": {
+   "n": "M",
+   "u": ""
+  },
+  "5961089287": {
+   "n": "E",
+   "u": "esbpsf"
+  },
+  "5971195609": {
+   "n": "Andrea",
+   "u": "andrea4bleach"
+  },
+  "59725031": {
+   "n": "FranCiccio☕️",
+   "u": "philo74"
+  },
+  "5980751621": {
+   "n": "Ale",
+   "u": "ale097337"
+  },
+  "5981341086": {
+   "n": "Utente",
+   "u": ""
+  },
+  "600285892": {
+   "n": "Luca",
+   "u": "luca57747"
+  },
+  "6010263172": {
+   "n": "alex",
+   "u": "a19271927a"
+  },
+  "602128941": {
+   "n": "Vincenzo",
+   "u": "v_d_s03"
+  },
+  "6034950886": {
+   "n": "Ciro💤",
+   "u": "slenderman33333"
+  },
+  "604209354": {
+   "n": "…",
+   "u": "fhdhahfja"
+  },
+  "6046683547": {
+   "n": "kplo",
+   "u": "cri4568"
+  },
+  "605480206": {
+   "n": "Andrea",
+   "u": "andreaf002"
+  },
+  "606386355": {
+   "n": "Diderot",
+   "u": "diderot09"
+  },
+  "6087870822": {
+   "n": "Ma 9890876",
+   "u": "marmar90908909"
+  },
+  "6102290970": {
+   "n": "Roby",
+   "u": "olimroma"
+  },
+  "610517898": {
+   "n": "Ricc",
+   "u": ""
+  },
+  "6117116288": {
+   "n": "?",
+   "u": "benzer899"
+  },
+  "6122486770": {
+   "n": "Antonio1970",
+   "u": ""
+  },
+  "6127712357": {
+   "n": "Simone",
+   "u": "pixies3"
+  },
+  "613967370": {
+   "n": "F",
+   "u": ""
+  },
+  "6141041970": {
+   "n": "Nawafar",
+   "u": "zuzzibus6"
+  },
+  "6146131388": {
+   "n": "Shenaz",
+   "u": ""
+  },
+  "6167054819": {
+   "n": "Trinacria ☕",
+   "u": "punto86"
+  },
+  "6170229400": {
+   "n": "boh.",
+   "u": "non_so_come_mi_chiamo"
+  },
+  "6194994782": {
+   "n": "Nessuno",
+   "u": ""
+  },
+  "619660955": {
+   "n": "…",
+   "u": "fns125"
+  },
+  "621213279": {
+   "n": "A",
+   "u": ""
+  },
+  "622735581": {
+   "n": "Hamidloubia",
+   "u": "hamidloubia"
+  },
+  "623157097": {
+   "n": "torre",
+   "u": ""
+  },
+  "624618802": {
+   "n": "Argo",
+   "u": "ulysseide"
+  },
+  "6254034308": {
+   "n": "Aa",
+   "u": ""
+  },
+  "626750747": {
+   "n": "rick",
+   "u": "oiufnf"
+  },
+  "6279361": {
+   "n": "🔃☕️ⓜⒶⓇⓀⓄ",
+   "u": "markopot"
+  },
+  "628795529": {
+   "n": ".",
+   "u": "vicio10"
+  },
+  "6298206552": {
+   "n": "Gc",
+   "u": "uragano_folle"
+  },
+  "630052851": {
+   "n": "Xxe",
+   "u": "giacomino_123"
+  },
+  "631114325": {
+   "n": "Lello",
+   "u": "nap574"
+  },
+  "631569449": {
+   "n": "Juan Paul",
+   "u": "juan_paul00"
+  },
+  "6318499696": {
+   "n": "Marco",
+   "u": "marcoooookk"
+  },
+  "632279909": {
+   "n": "Stefano160721",
+   "u": "adabadai"
+  },
+  "632701586": {
+   "n": "Traff",
+   "u": "p_skinnt"
+  },
+  "633961618": {
+   "n": "Chris",
+   "u": "user54902"
+  },
+  "6346270142": {
+   "n": "Il camionista ☕️☕️☕️",
+   "u": "il_siciliano"
+  },
+  "634972760": {
+   "n": "Davide",
+   "u": "da90211"
+  },
+  "6352934422": {
+   "n": "Tizy381x",
+   "u": ""
+  },
+  "6353963750": {
+   "n": "lghwt",
+   "u": "marvkffj"
+  },
+  "636620756": {
+   "n": ".",
+   "u": "sampei2004"
+  },
+  "638176863": {
+   "n": "Djjxizsndkcn",
+   "u": "hdjdbdjxdhhd"
+  },
+  "6389092325": {
+   "n": "malvimalvi",
+   "u": "malvimalvi101"
+  },
+  "6389826303": {
+   "n": "E vabbè 😂",
+   "u": "e_vabbe"
+  },
+  "6395893068": {
+   "n": "filullo",
+   "u": ""
+  },
+  "639707151": {
+   "n": "Gabri",
+   "u": ""
+  },
+  "640014641": {
+   "n": "Bra",
+   "u": "bibo334"
+  },
+  "640820430": {
+   "n": "David Bowman",
+   "u": "davidbooman"
+  },
+  "640853160": {
+   "n": "ViNc",
+   "u": "machete84b"
+  },
+  "6410853983": {
+   "n": "Beppe",
+   "u": "beppetek"
+  },
+  "644695978": {
+   "n": "Fabrizio",
+   "u": "zfireflash"
+  },
+  "6452501653": {
+   "n": "Giuseppe",
+   "u": "peppe_1995"
+  },
+  "6462255945": {
+   "n": "MS",
+   "u": "sa_ma_0000"
+  },
+  "646717224": {
+   "n": "Michele Morelli Iliadtemp",
+   "u": "michelemorelli"
+  },
+  "6473284462": {
+   "n": "..",
+   "u": "sandokan12345"
+  },
+  "647502968": {
+   "n": "Marzio",
+   "u": "bellafratj"
+  },
+  "647592969": {
+   "n": "Elkan",
+   "u": "ekolex123"
+  },
+  "6483979825": {
+   "n": "MrP",
+   "u": "pawn43"
+  },
+  "648501714": {
+   "n": "t",
+   "u": "marcoblanc80"
+  },
+  "6489485526": {
+   "n": "RoBBê",
+   "u": "robbrobbxxx"
+  },
+  "65012438": {
+   "n": "Gianmarco",
+   "u": ""
+  },
+  "652678292": {
+   "n": "John",
+   "u": "realjohnwic"
+  },
+  "652999466": {
+   "n": ".",
+   "u": ""
+  },
+  "653275126": {
+   "n": "Edoardo",
+   "u": "rello96"
+  },
+  "6537577081": {
+   "n": "Autotreno",
+   "u": "samoa62"
+  },
+  "653874397": {
+   "n": "Oiiuhh",
+   "u": "raffae999"
+  },
+  "654982489": {
+   "n": "Cooler",
+   "u": "pierreterre"
+  },
+  "6551446958": {
+   "n": "Fede",
+   "u": "fede1298"
+  },
+  "655225957": {
+   "n": "aura",
+   "u": "rafa066"
+  },
+  "6557171132": {
+   "n": "bellofigo00",
+   "u": "succgia"
+  },
+  "655888883": {
+   "n": "francesco",
+   "u": "giofra_404"
+  },
+  "655945397": {
+   "n": "..",
+   "u": "gsjsbsbsbsj"
+  },
+  "6561622956": {
+   "n": ".",
+   "u": "qualcuno6"
+  },
+  "6563125701": {
+   "n": "Rocco",
+   "u": "roccoilbello"
+  },
+  "656930370": {
+   "n": "MA",
+   "u": "nbd812012"
+  },
+  "6571405985": {
+   "n": "ææpøłłœ",
+   "u": ""
+  },
+  "65810087": {
+   "n": "Urban_",
+   "u": ""
+  },
+  "658873189": {
+   "n": "Denzel",
+   "u": "abarth5955"
+  },
+  "659602499": {
+   "n": "Lilmoney",
+   "u": "stslsss"
+  },
+  "6606464041": {
+   "n": "Famelico",
+   "u": "palledi"
+  },
+  "6618172095": {
+   "n": "andrea",
+   "u": "surciuco"
+  },
+  "6622420001": {
+   "n": "Lazybis",
+   "u": "lazarsept"
+  },
+  "6626989190": {
+   "n": "Ciro",
+   "u": "alessioscale"
+  },
+  "6636829622": {
+   "n": "🃏",
+   "u": ""
+  },
+  "6637919774": {
+   "n": "Maicol",
+   "u": "sbraunis"
+  },
+  "664367182": {
+   "n": "Pako",
+   "u": "zerokami04"
+  },
+  "664655255": {
+   "n": "mario",
+   "u": "staminchiazza"
+  },
+  "6649338235": {
+   "n": "aura",
+   "u": "auradj"
+  },
+  "6652853708": {
+   "n": "Mat",
+   "u": "ghemon13"
+  },
+  "666851504": {
+   "n": "Davide",
+   "u": ""
+  },
+  "667052647": {
+   "n": "Tonio",
+   "u": "tonioo14"
+  },
+  "6670870718": {
+   "n": "banfi",
+   "u": "banfi1"
+  },
+  "667159801": {
+   "n": "Akka",
+   "u": "akka321"
+  },
+  "6676419990": {
+   "n": ".",
+   "u": ""
+  },
+  "6682343180": {
+   "n": "Marco",
+   "u": "spider_pork"
+  },
+  "6683717990": {
+   "n": "Achille",
+   "u": "akyll3"
+  },
+  "6685093415": {
+   "n": "Bull",
+   "u": "thebullo5"
+  },
+  "668728805": {
+   "n": "Irmm",
+   "u": "mar12111120"
+  },
+  "6697103638": {
+   "n": "big",
+   "u": "bigboy0000000"
+  },
+  "6701434661": {
+   "n": "Luigi",
+   "u": ""
+  },
+  "670172757": {
+   "n": "Nicola",
+   "u": ""
+  },
+  "671099087": {
+   "n": "cicc",
+   "u": "midoriya_izuku1342"
+  },
+  "671170566": {
+   "n": "Da",
+   "u": ""
+  },
+  "672066144": {
+   "n": "boh",
+   "u": "boh0019"
+  },
+  "6725243189": {
+   "n": "UG",
+   "u": "player271"
+  },
+  "6728074149": {
+   "n": "N.",
+   "u": "sultimano"
+  },
+  "6731681516": {
+   "n": "Samuele",
+   "u": ""
+  },
+  "6737321345": {
+   "n": "Jack Sparrow",
+   "u": "jsparrow13"
+  },
+  "6747529791": {
+   "n": "Ideapoipouu",
+   "u": "cioehoht"
+  },
+  "6748654982": {
+   "n": "Godot Godot",
+   "u": "godot81"
+  },
+  "6755674435": {
+   "n": "Da2902",
+   "u": "da2902"
+  },
+  "675607257": {
+   "n": "Lorenzo",
+   "u": "lorenzogh"
+  },
+  "677451348": {
+   "n": "Mattia",
+   "u": "mattia1208"
+  },
+  "6785616676": {
+   "n": "Gb",
+   "u": "gg_b156"
+  },
+  "678734120": {
+   "n": "Feskio",
+   "u": "fes93"
+  },
+  "6791032973": {
+   "n": "🎓",
+   "u": "fubgnb"
+  },
+  "6791807721": {
+   "n": "Andrea",
+   "u": ""
+  },
+  "680622182": {
+   "n": "Andrea",
+   "u": "andread199"
+  },
+  "6827425865": {
+   "n": "Niccolò",
+   "u": "godz_niky"
+  },
+  "6834779644": {
+   "n": "Mik",
+   "u": ""
+  },
+  "684350724": {
+   "n": "Eagles",
+   "u": "grrpowssg"
+  },
+  "684374429": {
+   "n": "B",
+   "u": ""
+  },
+  "6854401959": {
+   "n": "Logh",
+   "u": ""
+  },
+  "6855943802": {
+   "n": "el locoo",
+   "u": "el_chiaphito"
+  },
+  "6859270544": {
+   "n": ".",
+   "u": ""
+  },
+  "685941674": {
+   "n": "Andre",
+   "u": "blacksets"
+  },
+  "6865005555": {
+   "n": ".",
+   "u": "mbland11"
+  },
+  "6866201281": {
+   "n": "Demoon-.-2",
+   "u": "demoonf1"
+  },
+  "6867641222": {
+   "n": "andrea",
+   "u": "giuseppe90728"
+  },
+  "6872907078": {
+   "n": "Fio",
+   "u": "dfghjae"
+  },
+  "6893513086": {
+   "n": "Mike",
+   "u": ""
+  },
+  "689969870": {
+   "n": "Tammy",
+   "u": ""
+  },
+  "6902858666": {
+   "n": ".",
+   "u": ""
+  },
+  "6906529297": {
+   "n": "Nonloso",
+   "u": "nonloso099"
+  },
+  "6909226839": {
+   "n": "CORTER",
+   "u": "corterhacks"
+  },
+  "6912381876": {
+   "n": "T",
+   "u": ""
+  },
+  "6925497687": {
+   "n": "Andrea",
+   "u": "ilfopp"
+  },
+  "693214187": {
+   "n": "Seb",
+   "u": "starkadh97"
+  },
+  "6932455333": {
+   "n": ".",
+   "u": ""
+  },
+  "6940923468": {
+   "n": "Cobra🐍",
+   "u": ""
+  },
+  "69483800": {
+   "n": "NaFe83",
+   "u": "nafe83"
+  },
+  "6966041891": {
+   "n": "Fra",
+   "u": "bellapete02"
+  },
+  "6968593800": {
+   "n": "federico",
+   "u": "federicocristante"
+  },
+  "6972537177": {
+   "n": "Blade",
+   "u": ""
+  },
+  "698523587": {
+   "n": "🌛🌞",
+   "u": "onlylifeelgood"
+  },
+  "6995095645": {
+   "n": "luca",
+   "u": "luca4632"
+  },
+  "699681660": {
+   "n": "Hhbkk",
+   "u": "snsnsnssnsnsn"
+  },
+  "6999443295": {
+   "n": "Alessandro",
+   "u": "alessandro_00"
+  },
+  "701238845": {
+   "n": "🤩",
+   "u": "straccm_ammo"
+  },
+  "704435408": {
+   "n": "Senza",
+   "u": "lukystrike86"
+  },
+  "7059722565": {
+   "n": "Gar",
+   "u": ""
+  },
+  "706257527": {
+   "n": "Intruder",
+   "u": "intruder1985"
+  },
+  "7066040139": {
+   "n": "naja j",
+   "u": "ahhjjjjhsshsjsjwhs"
+  },
+  "706688421": {
+   "n": "pince",
+   "u": "bitchisgang"
+  },
+  "707243262": {
+   "n": ".",
+   "u": "jado367"
+  },
+  "7087683839": {
+   "n": "Spyttfun",
+   "u": "sku8sku"
+  },
+  "709464274": {
+   "n": "MusicLife",
+   "u": "neverstory_100"
+  },
+  "7096713514": {
+   "n": "Igor",
+   "u": "igormiiti"
+  },
+  "711224056": {
+   "n": "Gigi",
+   "u": "dspp77pp218pp7"
+  },
+  "7122209677": {
+   "n": "A DISBEKXM",
+   "u": ""
+  },
+  "712806515": {
+   "n": "𝒜𝓃𝓉ℴ𝓃𝒾ℴ",
+   "u": "tonino9193"
+  },
+  "713316056": {
+   "n": "Bankai",
+   "u": "neymarjrbibbi"
+  },
+  "7135685573": {
+   "n": "Il",
+   "u": "iltanner"
+  },
+  "713812587": {
+   "n": "Christian",
+   "u": "uohwkdinkm"
+  },
+  "714395838": {
+   "n": "Kun",
+   "u": "kun2507"
+  },
+  "714561517": {
+   "n": "bohhhhhhh",
+   "u": "sjsisisisshejehsjsj"
+  },
+  "716508348": {
+   "n": "stefano",
+   "u": "azzerol12"
+  },
+  "7196216110": {
+   "n": "Mi78",
+   "u": "isetto78"
+  },
+  "7204260526": {
+   "n": "Ska_8",
+   "u": "ska_87"
+  },
+  "7205035841": {
+   "n": "Moi",
+   "u": ""
+  },
+  "7208079159": {
+   "n": "Riccardo",
+   "u": "ragtimestupendo"
+  },
+  "722667505": {
+   "n": "Francesco",
+   "u": "ciccio02213"
+  },
+  "7252310326": {
+   "n": "Luppo",
+   "u": "locaccio"
+  },
+  "7276509151": {
+   "n": "Kks",
+   "u": "ksksssita"
+  },
+  "7286031064": {
+   "n": "M",
+   "u": ""
+  },
+  "7286566502": {
+   "n": "Lorisss",
+   "u": ""
+  },
+  "728912394": {
+   "n": "Nic",
+   "u": ""
+  },
+  "729269404": {
+   "n": "Luca",
+   "u": ""
+  },
+  "729998287": {
+   "n": "…",
+   "u": "mattialo"
+  },
+  "7300020256": {
+   "n": "M",
+   "u": "mik_778"
+  },
+  "7304913821": {
+   "n": "i don’t know",
+   "u": "ovi00070"
+  },
+  "7313445044": {
+   "n": ".",
+   "u": "username11e"
+  },
+  "7314696968": {
+   "n": "CN",
+   "u": ""
+  },
+  "7317607373": {
+   "n": "Dave",
+   "u": "vnsuuv"
+  },
+  "7318835579": {
+   "n": "alloraa",
+   "u": ""
+  },
+  "732162997": {
+   "n": "Egor",
+   "u": ""
+  },
+  "7326482053": {
+   "n": "Andre",
+   "u": "andre2044858"
+  },
+  "733060733": {
+   "n": "...",
+   "u": "boh82"
+  },
+  "7334095615": {
+   "n": "siumsiummico",
+   "u": "siumsiummico"
+  },
+  "733589761": {
+   "n": "Matteo",
+   "u": ""
+  },
+  "7342038897": {
+   "n": "Sparapappo",
+   "u": "ea8063"
+  },
+  "7343196548": {
+   "n": "Pddy",
+   "u": "pddyyyy"
+  },
+  "7345623270": {
+   "n": "Ciro",
+   "u": "ciro0304"
+  },
+  "736012785": {
+   "n": "Din don",
+   "u": "raimondooo"
+  },
+  "736414401": {
+   "n": "Diva",
+   "u": "cirionichanel11"
+  },
+  "737495118": {
+   "n": "Michele",
+   "u": "michele112269"
+  },
+  "7379881935": {
+   "n": "Fichi",
+   "u": ""
+  },
+  "738225954": {
+   "n": "Bodo",
+   "u": "gilosrels"
+  },
+  "7402167079": {
+   "n": "39.",
+   "u": "bomberz4"
+  },
+  "7404658839": {
+   "n": "Kikko",
+   "u": ""
+  },
+  "741271161": {
+   "n": "Michele Radicchi",
+   "u": "miker17"
+  },
+  "7416225464": {
+   "n": "..",
+   "u": "pgljkh"
+  },
+  "741822839": {
+   "n": "Matteo.0123",
+   "u": "matteo0123"
+  },
+  "74295914": {
+   "n": "Marco",
+   "u": "pizzinnu"
+  },
+  "7445536990": {
+   "n": "Gm",
+   "u": "viandante75"
+  },
+  "745459112": {
+   "n": "Lollo",
+   "u": "lollolacus"
+  },
+  "7456053549": {
+   "n": "RR",
+   "u": ""
+  },
+  "7456401594": {
+   "n": "foszzz",
+   "u": ""
+  },
+  "746173006": {
+   "n": "Nessuno",
+   "u": "nessunoquellovero"
+  },
+  "7480028483": {
+   "n": "?!?!",
+   "u": ""
+  },
+  "7507787130": {
+   "n": "no",
+   "u": "malede77o"
+  },
+  "7516302409": {
+   "n": "Fire",
+   "u": "abrarkamza"
+  },
+  "7517335270": {
+   "n": "er.emiti",
+   "u": "scattomatto0"
+  },
+  "7520993347": {
+   "n": ".",
+   "u": "nicopaz1000000"
+  },
+  "7521460627": {
+   "n": ".",
+   "u": "ydsefef"
+  },
+  "7525330600": {
+   "n": "Io",
+   "u": "iosoime"
+  },
+  "752690981": {
+   "n": "c a r l o",
+   "u": "carloneporton237"
+  },
+  "753185695": {
+   "n": "Francy 79",
+   "u": "frammcy"
+  },
+  "7539377605": {
+   "n": "Bifol",
+   "u": "aaaa27555a"
+  },
+  "7539860919": {
+   "n": "Ert1981",
+   "u": "ert1981"
+  },
+  "754470024": {
+   "n": "Luca Baldassarre",
+   "u": "elmitodio"
+  },
+  "754739270": {
+   "n": "nddodb",
+   "u": ""
+  },
+  "7549161798": {
+   "n": "Leon",
+   "u": "leon007abc"
+  },
+  "7549962854": {
+   "n": "P",
+   "u": "ppp909090"
+  },
+  "7555749841": {
+   "n": "submaryy",
+   "u": ""
+  },
+  "7557957387": {
+   "n": "goncalo_9",
+   "u": "orzowei1"
+  },
+  "755927263": {
+   "n": "baby",
+   "u": "omg_kri"
+  },
+  "757293449": {
+   "n": "Key",
+   "u": "krystyan8"
+  },
+  "7573329172": {
+   "n": "Carlo",
+   "u": "norti21"
+  },
+  "757587139": {
+   "n": "R",
+   "u": "erre_gi"
+  },
+  "7578746321": {
+   "n": "V",
+   "u": "vittt22222"
+  },
+  "7582797376": {
+   "n": "Jj",
+   "u": "ant20035"
+  },
+  "7587815755": {
+   "n": "Davide",
+   "u": "david000e0"
+  },
+  "7588869261": {
+   "n": ". . .",
+   "u": "sashated"
+  },
+  "759963619": {
+   "n": "Yuri",
+   "u": ""
+  },
+  "7606001662": {
+   "n": "Rambo",
+   "u": "carlitosbenny"
+  },
+  "760612898": {
+   "n": "Sagittario",
+   "u": "bella_partita"
+  },
+  "7609451870": {
+   "n": "Clara",
+   "u": "clarasmithx"
+  },
+  "7609480853": {
+   "n": "Lucano82",
+   "u": "lucano1982"
+  },
+  "7609739815": {
+   "n": "S.S",
+   "u": "ststta"
+  },
+  "761292269": {
+   "n": "AR",
+   "u": "thegreenmile76"
+  },
+  "7620294023": {
+   "n": "io",
+   "u": "io234026"
+  },
+  "762251042": {
+   "n": "Francesco",
+   "u": "francescodipietri"
+  },
+  "7622796070": {
+   "n": "Nicola",
+   "u": "nickrossonero71"
+  },
+  "7638813195": {
+   "n": "Twent1one",
+   "u": "twent1one0"
+  },
+  "7643533259": {
+   "n": ".",
+   "u": "wrd700"
+  },
+  "765228889": {
+   "n": "Luca",
+   "u": "lucaa020202"
+  },
+  "7656387202": {
+   "n": "Sansonite",
+   "u": "sansonitew"
+  },
+  "765699639": {
+   "n": "judging",
+   "u": "imjuj"
+  },
+  "7657695339": {
+   "n": "Marco",
+   "u": "cbncxrt"
+  },
+  "766522892": {
+   "n": "boh",
+   "u": "bohk88990076"
+  },
+  "7672269798": {
+   "n": "X",
+   "u": "xfraxxxx"
+  },
+  "7679668163": {
+   "n": "Soul ☕️",
+   "u": "aosoyt1"
+  },
+  "7683485518": {
+   "n": "bbbbooossss",
+   "u": "bbssoossbb"
+  },
+  "76852870": {
+   "n": "Mklhj",
+   "u": "mkjhlopz"
+  },
+  "7686164060": {
+   "n": "Giuseppe",
+   "u": "giuseppeee12"
+  },
+  "768918500": {
+   "n": "Pgl99",
+   "u": "rhcp0"
+  },
+  "768997681": {
+   "n": "andrea",
+   "u": "nsnaoe"
+  },
+  "7696736876": {
+   "n": "Le",
+   "u": "noipersempre7"
+  },
+  "771062639": {
+   "n": "😄😄😄",
+   "u": "king1987776"
+  },
+  "7712374689": {
+   "n": "mirko",
+   "u": "mirkonotaro"
+  },
+  "7712995074": {
+   "n": "Leo",
+   "u": "ggggg45677"
+  },
+  "7714090409": {
+   "n": "⁠",
+   "u": "poteretaa"
+  },
+  "7719094711": {
+   "n": "Cicho",
+   "u": "gertinx"
+  },
+  "7724017401": {
+   "n": "g",
+   "u": "gooop456"
+  },
+  "7725137411": {
+   "n": "Stay",
+   "u": "magdade"
+  },
+  "7729459577": {
+   "n": "Francesco",
+   "u": "kekkopazz"
+  },
+  "77330394": {
+   "n": "Giacomo",
+   "u": "jay_ck"
+  },
+  "7738890906": {
+   "n": "A",
+   "u": "aw9183"
+  },
+  "7738937282": {
+   "n": "Hsbdjnddn",
+   "u": ""
+  },
+  "774097306": {
+   "n": "Dm",
+   "u": "dm33709"
+  },
+  "7756664528": {
+   "n": "15200",
+   "u": ""
+  },
+  "777787822": {
+   "n": "rino",
+   "u": ""
+  },
+  "7794928917": {
+   "n": "ma_scX_",
+   "u": "gr6fs"
+  },
+  "779638480": {
+   "n": "∆",
+   "u": "user17d"
+  },
+  "7796784664": {
+   "n": "Mario",
+   "u": "mrossi00"
+  },
+  "780940063": {
+   "n": "Zai",
+   "u": "duckaur"
+  },
+  "781040223": {
+   "n": "Marco",
+   "u": "marcoconti_08"
+  },
+  "781839547": {
+   "n": "Seby",
+   "u": "seby89"
+  },
+  "782593038": {
+   "n": "Matteo",
+   "u": "borofracico"
+  },
+  "7844155711": {
+   "n": "Fra",
+   "u": "fra_m01"
+  },
+  "7856538006": {
+   "n": "Mario",
+   "u": "geekslaby"
+  },
+  "7859817674": {
+   "n": "T",
+   "u": "mecc234"
+  },
+  "7860904340": {
+   "n": "Sissi",
+   "u": ""
+  },
+  "787139704": {
+   "n": "Kazui",
+   "u": "kazui1"
+  },
+  "787157836": {
+   "n": "..",
+   "u": "cume1011"
+  },
+  "7882042609": {
+   "n": ".",
+   "u": "alberto4500"
+  },
+  "7900848672": {
+   "n": "tjino",
+   "u": "tijno33"
+  },
+  "7901334423": {
+   "n": "Bonuscash",
+   "u": "komagonplus1"
+  },
+  "7905524243": {
+   "n": "Riccardo",
+   "u": "riccardo8484"
+  },
+  "791000816": {
+   "n": "R",
+   "u": "bigrichie77"
+  },
+  "7916374445": {
+   "n": ".",
+   "u": "ecervee"
+  },
+  "7926367963": {
+   "n": ".",
+   "u": ""
+  },
+  "7926875388": {
+   "n": "unknown",
+   "u": ""
+  },
+  "793536001": {
+   "n": "MenegOx",
+   "u": "menegox"
+  },
+  "793701163": {
+   "n": "🆘️",
+   "u": "d2407004"
+  },
+  "7940760548": {
+   "n": "er🐊",
+   "u": "ercoccodrillo"
+  },
+  "7944625828": {
+   "n": "G.",
+   "u": "gc0314"
+  },
+  "7948358425": {
+   "n": "seeven7up",
+   "u": "seveen7upp"
+  },
+  "7950836456": {
+   "n": "Michele",
+   "u": "michelealegna"
+  },
+  "7954963231": {
+   "n": "Andrea",
+   "u": "martibucci06"
+  },
+  "795806848": {
+   "n": "Morningstar 🐂🍕☕",
+   "u": "morningstarantonio"
+  },
+  "7958666821": {
+   "n": "Gian",
+   "u": "gian9088"
+  },
+  "7961018051": {
+   "n": "T",
+   "u": ""
+  },
+  "7968607872": {
+   "n": "Cristina",
+   "u": "cristina_dellafiore"
+  },
+  "7977083745": {
+   "n": "cirostrano_",
+   "u": "ciruzzo0009"
+  },
+  "7979036510": {
+   "n": "fg",
+   "u": "fgbruno89"
+  },
+  "7981239266": {
+   "n": "Ale",
+   "u": "peter_pan_0"
+  },
+  "7982732437": {
+   "n": "Andrea",
+   "u": ""
+  },
+  "798290180": {
+   "n": "WwW",
+   "u": "luposalmone"
+  },
+  "798976894": {
+   "n": "ant",
+   "u": "toniolalal"
+  },
+  "799187545": {
+   "n": "Trallallero",
+   "u": "trallallero9"
+  },
+  "7993163397": {
+   "n": ".",
+   "u": "boh203"
+  },
+  "7999953976": {
+   "n": "G",
+   "u": "peppe090309"
+  },
+  "8002559576": {
+   "n": "L",
+   "u": "tuttoinwendighito"
+  },
+  "8010771102": {
+   "n": "Valerio",
+   "u": "valerio27169"
+  },
+  "801145876": {
+   "n": "Pie",
+   "u": "pibu0"
+  },
+  "8016482607": {
+   "n": "Marco",
+   "u": ""
+  },
+  "801983267": {
+   "n": "C",
+   "u": ""
+  },
+  "802147986": {
+   "n": "luca",
+   "u": "liciu44"
+  },
+  "8021626733": {
+   "n": "Giovanni",
+   "u": ""
+  },
+  "8026261845": {
+   "n": "M",
+   "u": ""
+  },
+  "8031204186": {
+   "n": "A",
+   "u": "a_ab_ab_ab_a"
+  },
+  "8040629397": {
+   "n": "Albertone_96",
+   "u": "albertone969696"
+  },
+  "8048090438": {
+   "n": "viktor",
+   "u": ""
+  },
+  "8050548042": {
+   "n": "Same",
+   "u": "samantain"
+  },
+  "805117954": {
+   "n": "puff",
+   "u": "shahahahabx"
+  },
+  "8052950330": {
+   "n": "Fulminino10",
+   "u": "fulminino10"
+  },
+  "8053651659": {
+   "n": "A",
+   "u": "jauahaubsj"
+  },
+  "8058251701": {
+   "n": "Frank",
+   "u": "frank88506"
+  },
+  "806676004": {
+   "n": "Andy",
+   "u": "andrea91189"
+  },
+  "8066933124": {
+   "n": ".",
+   "u": ""
+  },
+  "8073919131": {
+   "n": "....",
+   "u": ""
+  },
+  "8077166201": {
+   "n": ".",
+   "u": "sgk4l"
+  },
+  "8078763931": {
+   "n": "Gli",
+   "u": "glicinex"
+  },
+  "8078770103": {
+   "n": "Buds",
+   "u": "nadial7"
+  },
+  "8079827814": {
+   "n": "Matty",
+   "u": ""
+  },
+  "8080685609": {
+   "n": "yeh",
+   "u": ""
+  },
+  "8081594642": {
+   "n": "13/12",
+   "u": ""
+  },
+  "808295653": {
+   "n": "Mark",
+   "u": "luca1114"
+  },
+  "808452967": {
+   "n": "Sorpresa",
+   "u": "n_223"
+  },
+  "8085317917": {
+   "n": "cicciuzzo",
+   "u": "abram2222"
+  },
+  "8087307464": {
+   "n": "aosish",
+   "u": "eiejdhsh"
+  },
+  "8088633454": {
+   "n": ".",
+   "u": "qwert8363"
+  },
+  "8095185172": {
+   "n": "Niu",
+   "u": "gom89k"
+  },
+  "8096359636": {
+   "n": "Kevin",
+   "u": "superin654"
+  },
+  "8100166054": {
+   "n": "B",
+   "u": "airlghost"
+  },
+  "8100679665": {
+   "n": "Antono",
+   "u": ""
+  },
+  "8102228445": {
+   "n": "freket ngul",
+   "u": "frechetengul0"
+  },
+  "8133477036": {
+   "n": "Sexy",
+   "u": "tramknto"
+  },
+  "8134990356": {
+   "n": "leo1899",
+   "u": ""
+  },
+  "8137560590": {
+   "n": "Manu",
+   "u": ""
+  },
+  "8146153139": {
+   "n": "Mammt",
+   "u": ""
+  },
+  "8150951061": {
+   "n": "😋",
+   "u": ""
+  },
+  "8158435659": {
+   "n": "Tony",
+   "u": ""
+  },
+  "8162052264": {
+   "n": ".",
+   "u": "djangooolll"
+  },
+  "8163549938": {
+   "n": ".",
+   "u": "shdhkkr"
+  },
+  "816447182": {
+   "n": "giociu",
+   "u": ""
+  },
+  "8165024180": {
+   "n": "TEEN video 5$",
+   "u": "gifgj786f"
+  },
+  "816880441": {
+   "n": "Carmine",
+   "u": ""
+  },
+  "8176718891": {
+   "n": "Marco",
+   "u": "mkx068"
+  },
+  "8176974030": {
+   "n": "Mm:3426012",
+   "u": "saretta_sor"
+  },
+  "8181118826": {
+   "n": "Alberto",
+   "u": "albi9797"
+  },
+  "8187051338": {
+   "n": "B",
+   "u": "tartenpionbis"
+  },
+  "8193888671": {
+   "n": "Trax186",
+   "u": "pospsjaheu345"
+  },
+  "819427855": {
+   "n": "Bho1211",
+   "u": ""
+  },
+  "8196579889": {
+   "n": ". Jfdh",
+   "u": "sjruif"
+  },
+  "819948824": {
+   "n": "Viola Ricci",
+   "u": "viooo_007"
+  },
+  "8206210198": {
+   "n": "Gia",
+   "u": "caro1780"
+  },
+  "8209449973": {
+   "n": "Francesco",
+   "u": "francesc0805"
+  },
+  "8209632753": {
+   "n": "Leo",
+   "u": "sventro1"
+  },
+  "8213400650": {
+   "n": "Tigre",
+   "u": ""
+  },
+  "821672299": {
+   "n": "Cristian",
+   "u": "cristian_7_7_7"
+  },
+  "821856257": {
+   "n": "…",
+   "u": "sbjdbdhjsvs"
+  },
+  "8219320216": {
+   "n": "800A🤭",
+   "u": ""
+  },
+  "8219962944": {
+   "n": ".",
+   "u": "jxxrdd"
+  },
+  "8224334683": {
+   "n": "Ejjsjsksksk",
+   "u": "maurizio0983"
+  },
+  "822468183": {
+   "n": "TopScorer22⚽️⚽️",
+   "u": "neymarc22"
+  },
+  "8225028607": {
+   "n": "Pingo",
+   "u": ""
+  },
+  "8227182722": {
+   "n": "Spaghetti",
+   "u": "jajajdkaknd"
+  },
+  "8227798731": {
+   "n": "maig",
+   "u": ""
+  },
+  "822839153": {
+   "n": "man",
+   "u": "alberoenorme"
+  },
+  "8235066689": {
+   "n": "Ciao",
+   "u": ""
+  },
+  "8236353547": {
+   "n": "Francesco",
+   "u": "peppe2l"
+  },
+  "8241689919": {
+   "n": "Bellebuon",
+   "u": "batistanon"
+  },
+  "8250261250": {
+   "n": "Sconosciuto_110511",
+   "u": "sconosciuto_171105"
+  },
+  "825286255": {
+   "n": "wanted",
+   "u": "iliiililliiii"
+  },
+  "825332247": {
+   "n": "Fra",
+   "u": "franchito18"
+  },
+  "8254639500": {
+   "n": "Max",
+   "u": ""
+  },
+  "825674171": {
+   "n": "Manu",
+   "u": "manu1268"
+  },
+  "825868330": {
+   "n": "Filippo",
+   "u": "filippoknu"
+  },
+  "8259009576": {
+   "n": "Pie",
+   "u": "pie_8_8"
+  },
+  "827629246": {
+   "n": "Baglio",
+   "u": "baglio3"
+  },
+  "8287681637": {
+   "n": "Lokomotiv44",
+   "u": "lokomotiv44it"
+  },
+  "8288961408": {
+   "n": "Dhsbgshej",
+   "u": ""
+  },
+  "828987624": {
+   "n": "kenzo",
+   "u": ""
+  },
+  "8291767756": {
+   "n": "rni",
+   "u": "lastofgen"
+  },
+  "8293669690": {
+   "n": "Marco",
+   "u": ""
+  },
+  "8295733003": {
+   "n": "Luca",
+   "u": "sononessun00"
+  },
+  "8296692813": {
+   "n": "...",
+   "u": "sir2019"
+  },
+  "8297464892": {
+   "n": "luca",
+   "u": "hdoouesjdj"
+  },
+  "8298722632": {
+   "n": "Riccardo",
+   "u": "potato3049"
+  },
+  "8298740357": {
+   "n": "Fix",
+   "u": "fix00998"
+  },
+  "8302393829": {
+   "n": ".",
+   "u": ""
+  },
+  "8303794583": {
+   "n": "Jack",
+   "u": "jonnyxx908"
+  },
+  "830753542": {
+   "n": "Cristian",
+   "u": "cristian5555555511"
+  },
+  "8313520919": {
+   "n": "D",
+   "u": ""
+  },
+  "8313670476": {
+   "n": "Monica",
+   "u": "monica_sole"
+  },
+  "8314401784": {
+   "n": "M",
+   "u": "matt4539"
+  },
+  "8318408967": {
+   "n": "Michele",
+   "u": ""
+  },
+  "8322805403": {
+   "n": "manu",
+   "u": "manustani1"
+  },
+  "8323982301": {
+   "n": "Marco",
+   "u": "forzainter115"
+  },
+  "8331615583": {
+   "n": "Leonardo",
+   "u": "leobusca"
+  },
+  "8333080849": {
+   "n": "Sehut",
+   "u": ""
+  },
+  "833558988": {
+   "n": "Free",
+   "u": "foveaimpera"
+  },
+  "8336213545": {
+   "n": "444frezyou",
+   "u": ""
+  },
+  "8337263534": {
+   "n": "Snyper",
+   "u": "silentvctr"
+  },
+  "8340293077": {
+   "n": "F",
+   "u": "mah_4321"
+  },
+  "8342111437": {
+   "n": "Sam",
+   "u": "sjdf_qlwrr"
+  },
+  "834272827": {
+   "n": "ajahsvwks",
+   "u": "snqbsis"
+  },
+  "8344098098": {
+   "n": "Fb",
+   "u": "asdru21"
+  },
+  "834615348": {
+   "n": "jfjfb",
+   "u": "ghfjfnddk"
+  },
+  "8354238759": {
+   "n": "lof",
+   "u": "srrfdwetgf"
+  },
+  "835645402": {
+   "n": "_-_",
+   "u": ""
+  },
+  "835888809": {
+   "n": "Rob",
+   "u": "ro0obs"
+  },
+  "8359938639": {
+   "n": "Ndkdkdksnsk",
+   "u": "nfisnlnfitb"
+  },
+  "8373104415": {
+   "n": "Napoli",
+   "u": "napoletanox"
+  },
+  "8374966135": {
+   "n": "Ciao",
+   "u": "ronny10007"
+  },
+  "8377963754": {
+   "n": ".. ..",
+   "u": "coronist"
+  },
+  "8378017009": {
+   "n": "Riccardo",
+   "u": ""
+  },
+  "8380329314": {
+   "n": ".",
+   "u": ""
+  },
+  "8381136436": {
+   "n": ".,.,.,.,.,.,.,.,.,.,.,.",
+   "u": ""
+  },
+  "8386426247": {
+   "n": "Jacopo",
+   "u": ""
+  },
+  "8387119580": {
+   "n": "❤️‍🔥❤️‍🔥❤️‍🔥",
+   "u": ""
+  },
+  "8398414442": {
+   "n": "Mirko",
+   "u": ""
+  },
+  "8402262356": {
+   "n": "Davide",
+   "u": "davide1936"
+  },
+  "8402816214": {
+   "n": "lestg",
+   "u": "lest_ski"
+  },
+  "8407214175": {
+   "n": "Ganjalf4316",
+   "u": ""
+  },
+  "8407279077": {
+   "n": ".",
+   "u": ""
+  },
+  "840732001": {
+   "n": "Antonio",
+   "u": ""
+  },
+  "8407796431": {
+   "n": ".",
+   "u": "lesner111"
+  },
+  "8413223164": {
+   "n": "Vinbalx",
+   "u": "vinbalxxxx"
+  },
+  "8414752858": {
+   "n": "W",
+   "u": ""
+  },
+  "8416347707": {
+   "n": ".",
+   "u": "username0123456889"
+  },
+  "8417774179": {
+   "n": "Stepino1000",
+   "u": "stepino1000"
+  },
+  "8420032608": {
+   "n": "Franx",
+   "u": "u12345b"
+  },
+  "8420495028": {
+   "n": "Kikko",
+   "u": "chiccokikko"
+  },
+  "8434278604": {
+   "n": "Tony Montana",
+   "u": "la_paura909"
+  },
+  "8445324292": {
+   "n": "Roberta🥰",
+   "u": "creatoesb"
+  },
+  "8445498944": {
+   "n": "leone307",
+   "u": "leone307"
+  },
+  "8448120594": {
+   "n": "d",
+   "u": "tddd123"
+  },
+  "8452125939": {
+   "n": "Gian",
+   "u": ""
+  },
+  "8453008882": {
+   "n": "Gabriele",
+   "u": "diogabe"
+  },
+  "8453576808": {
+   "n": ".",
+   "u": "thenagivatore"
+  },
+  "84562497": {
+   "n": "Mmm",
+   "u": "mmm02020203"
+  },
+  "8459775604": {
+   "n": "Ansa",
+   "u": "masculiddu"
+  },
+  "8459963908": {
+   "n": "Gianni",
+   "u": "gianni233333"
+  },
+  "8461753223": {
+   "n": "احمد",
+   "u": ""
+  },
+  "8464170735": {
+   "n": "Yass in",
+   "u": ""
+  },
+  "8465746332": {
+   "n": "Parnassus",
+   "u": "nerodimante"
+  },
+  "846729484": {
+   "n": "Antonio",
+   "u": "sonoionorman"
+  },
+  "8472126245": {
+   "n": "Redssss",
+   "u": "redsssssssssss"
+  },
+  "8473516566": {
+   "n": "pop",
+   "u": "aiwiwisanah"
+  },
+  "8481064690": {
+   "n": "Chdbdb",
+   "u": "siaisug"
+  },
+  "848310298": {
+   "n": "Gufo",
+   "u": "lmrs69"
+  },
+  "8490720425": {
+   "n": "Edward21",
+   "u": "edward23334"
+  },
+  "8513227476": {
+   "n": "mamsckmfmd",
+   "u": "mnggyn_ccg"
+  },
+  "8514736108": {
+   "n": "SHIJAKS",
+   "u": "useeer007"
+  },
+  "851637056": {
+   "n": "Tony-_-",
+   "u": "a4nto0"
+  },
+  "8524874869": {
+   "n": "E",
+   "u": "sscnaples1926"
+  },
+  "853199309": {
+   "n": ".",
+   "u": "dksjsjatt"
+  },
+  "8537113151": {
+   "n": "Alex",
+   "u": "alexm8906"
+  },
+  "8539954402": {
+   "n": "Mirko",
+   "u": "mirkoaru"
+  },
+  "8540209473": {
+   "n": "ZÉ",
+   "u": "victorylap16"
+  },
+  "85425691": {
+   "n": "MTV",
+   "u": "mtv48"
+  },
+  "8545473219": {
+   "n": "decvh",
+   "u": "xxscvgf"
+  },
+  "8547837167": {
+   "n": "𝖌𝖆𝖇𝖊𝖊",
+   "u": "gabrielhatepedos"
+  },
+  "8552489297": {
+   "n": "ciao",
+   "u": "ciaociaoiiiio"
+  },
+  "8552686884": {
+   "n": "Davide",
+   "u": "vudko1994"
+  },
+  "8554375060": {
+   "n": "Xxx",
+   "u": "xxxjklmn"
+  },
+  "855631261": {
+   "n": "marcello",
+   "u": "marcy9281"
+  },
+  "8557198836": {
+   "n": "marco",
+   "u": "marco_0100"
+  },
+  "8559435775": {
+   "n": "Lucro",
+   "u": ""
+  },
+  "8559491228": {
+   "n": "Vi",
+   "u": "ivey0017"
+  },
+  "8562338015": {
+   "n": "Zero",
+   "u": ""
+  },
+  "8564285421": {
+   "n": "Poll",
+   "u": "poll19888"
+  },
+  "8565044792": {
+   "n": "💸$€Møňëý💸🎰",
+   "u": ""
+  },
+  "8575725857": {
+   "n": "z",
+   "u": ""
+  },
+  "8581696508": {
+   "n": "A",
+   "u": "ace9900"
+  },
+  "8581839922": {
+   "n": "trattavamo",
+   "u": "tratavamo"
+  },
+  "858418817": {
+   "n": "Ale",
+   "u": "planetalexx"
+  },
+  "8591977672": {
+   "n": ".",
+   "u": ""
+  },
+  "8593505340": {
+   "n": "Snakerex99",
+   "u": "devilman1890"
+  },
+  "8594893249": {
+   "n": "No",
+   "u": ""
+  },
+  "860183034": {
+   "n": "Canguro fattone",
+   "u": "il_tipo_carino"
+  },
+  "8602764494": {
+   "n": "John",
+   "u": ""
+  },
+  "8604701739": {
+   "n": "Fhgh",
+   "u": "fghgghhgghg"
+  },
+  "8606037163": {
+   "n": "gagdhgf",
+   "u": "utente1364263"
+  },
+  "8606659364": {
+   "n": "Chris_02",
+   "u": "chris_459"
+  },
+  "8609364280": {
+   "n": ".",
+   "u": ""
+  },
+  "8610457018": {
+   "n": "boh",
+   "u": "tfufiej"
+  },
+  "861145010": {
+   "n": "..",
+   "u": "djdncnddndkxj"
+  },
+  "8611602982": {
+   "n": "Fabio Mpapq",
+   "u": "fabio9800"
+  },
+  "8616038661": {
+   "n": ".",
+   "u": ""
+  },
+  "8617026279": {
+   "n": "Kekko",
+   "u": "bambinoneee"
+  },
+  "8618223228": {
+   "n": "Scono",
+   "u": "scono123"
+  },
+  "8619997854": {
+   "n": "Antonio",
+   "u": "whitewalt00"
+  },
+  "8622337893": {
+   "n": "RR27006",
+   "u": "ricric27006"
+  },
+  "8625119502": {
+   "n": "Opou",
+   "u": ""
+  },
+  "8627057972": {
+   "n": ".",
+   "u": "psoslb"
+  },
+  "8629183278": {
+   "n": "No",
+   "u": "nonamebkp"
+  },
+  "8636962124": {
+   "n": "sjsk",
+   "u": ""
+  },
+  "8638190572": {
+   "n": "Zixi",
+   "u": ""
+  },
+  "8638342048": {
+   "n": ".",
+   "u": "hhhjjjjhhhhajwks"
+  },
+  "8645972319": {
+   "n": "Vincenzo",
+   "u": "wrstwerl"
+  },
+  "8646234513": {
+   "n": "Rob",
+   "u": "robbyfrost"
+  },
+  "8646705646": {
+   "n": "Ale",
+   "u": "der2vi"
+  },
+  "8649706128": {
+   "n": "Shakespeare",
+   "u": "shakespeare666"
+  },
+  "8650631922": {
+   "n": "Jul",
+   "u": ""
+  },
+  "8652145768": {
+   "n": "Fves",
+   "u": "embeeea"
+  },
+  "8653997229": {
+   "n": "Alfredo",
+   "u": "luchino530"
+  },
+  "8655226203": {
+   "n": "JPK",
+   "u": ""
+  },
+  "866281866": {
+   "n": ".",
+   "u": "riccinhoooo"
+  },
+  "8667555704": {
+   "n": "tommy",
+   "u": "tttt8967"
+  },
+  "8669144806": {
+   "n": "enea",
+   "u": "ene_227"
+  },
+  "867173522": {
+   "n": "FR",
+   "u": "fr23plus"
+  },
+  "8673460976": {
+   "n": "Mario",
+   "u": "mario0588"
+  },
+  "8674780927": {
+   "n": "ale",
+   "u": "alerx04"
+  },
+  "8679443226": {
+   "n": "user_00",
+   "u": ""
+  },
+  "8682741973": {
+   "n": "Sandokan",
+   "u": "sandokan9595"
+  },
+  "8684098712": {
+   "n": "L",
+   "u": ""
+  },
+  "8687495454": {
+   "n": "Camillo",
+   "u": "camillocamillato"
+  },
+  "8687993530": {
+   "n": "Davide",
+   "u": "simonsikh"
+  },
+  "8688122512": {
+   "n": "Just 5 Pix🇧🇷🇨🇦🇱🇷🇰🇾",
+   "u": "vngu64u"
+  },
+  "8689282296": {
+   "n": "Bruno",
+   "u": "prmcap"
+  },
+  "8690096515": {
+   "n": "Gesù",
+   "u": "il_big_gesu"
+  },
+  "8693143914": {
+   "n": "Io",
+   "u": "doom211021"
+  },
+  "8694411060": {
+   "n": "…",
+   "u": ""
+  },
+  "8695213286": {
+   "n": "-.-",
+   "u": ""
+  },
+  "8697223829": {
+   "n": ".",
+   "u": ""
+  },
+  "869829652": {
+   "n": "piupiu",
+   "u": "extremis999"
+  },
+  "8701878012": {
+   "n": "Estremo",
+   "u": "cvmsety"
+  },
+  "8708555025": {
+   "n": "fabio",
+   "u": ""
+  },
+  "8709066499": {
+   "n": "kratos",
+   "u": "kingkratosss"
+  },
+  "8710873547": {
+   "n": "andre bertolacci",
+   "u": ""
+  },
+  "8714218747": {
+   "n": "User2737",
+   "u": "dangerous1233882"
+  },
+  "8714744005": {
+   "n": "Waxion",
+   "u": ""
+  },
+  "8716062750": {
+   "n": "Sus",
+   "u": ""
+  },
+  "8720493867": {
+   "n": "Luc",
+   "u": "luc666787"
+  },
+  "8721120257": {
+   "n": "Giovanni",
+   "u": ""
+  },
+  "8730165691": {
+   "n": ".",
+   "u": ""
+  },
+  "8739061192": {
+   "n": "Never",
+   "u": "neveer_69"
+  },
+  "8741194112": {
+   "n": "Por",
+   "u": ""
+  },
+  "8744688340": {
+   "n": "alfred",
+   "u": "alfred191839"
+  },
+  "874600059": {
+   "n": "Marco",
+   "u": "mm1897bs"
+  },
+  "8749800074": {
+   "n": ".",
+   "u": ""
+  },
+  "8750689200": {
+   "n": ".",
+   "u": "vbkptu"
+  },
+  "8752811498": {
+   "n": ".",
+   "u": ""
+  },
+  "875353449": {
+   "n": ".",
+   "u": "gigi046773"
+  },
+  "8761946224": {
+   "n": "امیرمحمد",
+   "u": ""
+  },
+  "8764853175": {
+   "n": ".",
+   "u": "diegozzone"
+  },
+  "8765367857": {
+   "n": "La",
+   "u": "fattituoi456"
+  },
+  "8765621154": {
+   "n": "antony",
+   "u": "peaceyu_010"
+  },
+  "8769034633": {
+   "n": "C",
+   "u": "cafr16"
+  },
+  "8769872439": {
+   "n": "Daddo",
+   "u": ""
+  },
+  "8770682749": {
+   "n": "سانی",
+   "u": ""
+  },
+  "8771455384": {
+   "n": "VIP ACCESS",
+   "u": "vipaccess99k"
+  },
+  "8773691383": {
+   "n": "X",
+   "u": ""
+  },
+  "8780097580": {
+   "n": "-",
+   "u": "vmzpol"
+  },
+  "878786233": {
+   "n": "Fi",
+   "u": "fbntgly"
+  },
+  "8789107298": {
+   "n": "Mattia",
+   "u": "mattix280"
+  },
+  "8789869934": {
+   "n": "Mnk11",
+   "u": "monkey18235"
+  },
+  "8795933192": {
+   "n": "gi",
+   "u": "gi19271"
+  },
+  "8798296477": {
+   "n": "Dark",
+   "u": "man97x"
+  },
+  "8802752670": {
+   "n": ".",
+   "u": "sssbbry07"
+  },
+  "8803124399": {
+   "n": "Filippo",
+   "u": "filippo1245"
+  },
+  "8806411191": {
+   "n": "Jock",
+   "u": "joks710"
+  },
+  "8807387992": {
+   "n": "Thedoctor",
+   "u": "rocketman861"
+  },
+  "8814113212": {
+   "n": ".",
+   "u": ""
+  },
+  "8814911028": {
+   "n": "francesco",
+   "u": ""
+  },
+  "881672038": {
+   "n": "Bro",
+   "u": "diocosp"
+  },
+  "8818555799": {
+   "n": "Vice96",
+   "u": "sicilyboy96"
+  },
+  "8818794537": {
+   "n": "sley",
+   "u": "sbc82828"
+  },
+  "8819113513": {
+   "n": "10",
+   "u": "momo_20_m"
+  },
+  "882577587": {
+   "n": "Gabriele",
+   "u": "gabri4748"
+  },
+  "8829912396": {
+   "n": "Fk",
+   "u": "azze44"
+  },
+  "8832758702": {
+   "n": "Principepirata",
+   "u": "principepirata"
+  },
+  "8835408768": {
+   "n": "Ng",
+   "u": "ng9761k"
+  },
+  "8837379282": {
+   "n": "Flint",
+   "u": "flintttttttttttttttt"
+  },
+  "8837480300": {
+   "n": "Welcome",
+   "u": "tishehdh"
+  },
+  "8840056378": {
+   "n": "Itachi",
+   "u": "alex23345678"
+  },
+  "8842725992": {
+   "n": "Alessandro",
+   "u": "olachicoxxx"
+  },
+  "8843657810": {
+   "n": "Alberto",
+   "u": "b_busines"
+  },
+  "8843960637": {
+   "n": "R",
+   "u": "r934_n"
+  },
+  "8843972523": {
+   "n": "Jakko",
+   "u": "jakko_z"
+  },
+  "8844046918": {
+   "n": "Fabio",
+   "u": "miohfg"
+  },
+  "8844745571": {
+   "n": "Larry",
+   "u": ""
+  },
+  "8845676064": {
+   "n": "Donald McDonald",
+   "u": "bakekaboy77"
+  },
+  "8849412921": {
+   "n": "Giorgio",
+   "u": ""
+  },
+  "8851101589": {
+   "n": "M",
+   "u": "daviddeeee"
+  },
+  "8851371375": {
+   "n": "Daft punk",
+   "u": "mcdonald86"
+  },
+  "8861610534": {
+   "n": "Alessandro",
+   "u": "alessandro_010"
+  },
+  "8862028378": {
+   "n": "BATMAN",
+   "u": "aleplg"
+  },
+  "8869264872": {
+   "n": "Giangi",
+   "u": ""
+  },
+  "8869878469": {
+   "n": "Nick",
+   "u": ""
+  },
+  "8869893374": {
+   "n": "Franko",
+   "u": "gino_32456"
+  },
+  "8869928824": {
+   "n": ".",
+   "u": ""
+  },
+  "8872943500": {
+   "n": "M",
+   "u": "aaabbbaaa123584"
+  },
+  "8877236687": {
+   "n": "Divertiamoci ☺️",
+   "u": "divertimento_1"
+  },
+  "8882260288": {
+   "n": "Raffaele",
+   "u": ""
+  },
+  "8882586414": {
+   "n": "Rodotodok",
+   "u": "rodorok_0"
+  },
+  "8884361811": {
+   "n": ".",
+   "u": "neongamingshop"
+  },
+  "8886231462": {
+   "n": "A",
+   "u": "locoloco327"
+  },
+  "888624462": {
+   "n": "Pewpew",
+   "u": ""
+  },
+  "888775468": {
+   "n": ".",
+   "u": ""
+  },
+  "8892522682": {
+   "n": "Gioba",
+   "u": "grsfgg"
+  },
+  "8899304179": {
+   "n": "m",
+   "u": ""
+  },
+  "8902954616": {
+   "n": "DurinV",
+   "u": ""
+  },
+  "8905278846": {
+   "n": "Bornout",
+   "u": "bornuttt"
+  },
+  "8908923359": {
+   "n": ",",
+   "u": "fantasy01100"
+  },
+  "8913975434": {
+   "n": "Gioele",
+   "u": "freloop"
+  },
+  "8916222314": {
+   "n": "S",
+   "u": ""
+  },
+  "8916695811": {
+   "n": "Lele",
+   "u": "lele_189"
+  },
+  "8919019258": {
+   "n": "ftorg",
+   "u": "ftorgr"
+  },
+  "8919661985": {
+   "n": "sendfg",
+   "u": "sendfg7"
+  },
+  "8919754072": {
+   "n": "Naplbia",
+   "u": "naplbia"
+  },
+  "892113776": {
+   "n": "Frandamm",
+   "u": "frandamm83"
+  },
+  "8921538780": {
+   "n": "M",
+   "u": ""
+  },
+  "8924741134": {
+   "n": "..",
+   "u": ""
+  },
+  "8925333538": {
+   "n": "DV-01",
+   "u": "akrha12"
+  },
+  "8929075851": {
+   "n": "Lello",
+   "u": ""
+  },
+  "893042845": {
+   "n": "Fabrizio",
+   "u": "groghy"
+  },
+  "8931416877": {
+   "n": "9t8gh3",
+   "u": "fop93456"
+  },
+  "8932078244": {
+   "n": ".",
+   "u": "giangelmo"
+  },
+  "8933036685": {
+   "n": "ciao",
+   "u": "onoroso"
+  },
+  "8934773715": {
+   "n": "Samu",
+   "u": "samuking2"
+  },
+  "8934849440": {
+   "n": "Alex",
+   "u": "alex20260000"
+  },
+  "893837598": {
+   "n": "Giovane",
+   "u": "giovanniacquafina"
+  },
+  "8946013038": {
+   "n": "Pippo Inzaghi",
+   "u": ""
+  },
+  "8947661353": {
+   "n": "Luca",
+   "u": "lucalol2001"
+  },
+  "895076091": {
+   "n": "Ok",
+   "u": "the_big_gio"
+  },
+  "8952778329": {
+   "n": "Waltema",
+   "u": ""
+  },
+  "8953717042": {
+   "n": "gesxhes",
+   "u": ""
+  },
+  "8956754052": {
+   "n": "Redline",
+   "u": "vicenza04"
+  },
+  "896806673": {
+   "n": "ADMIN TOP ARCHIVIO",
+   "u": "vip_use01"
+  },
+  "8968216978": {
+   "n": "Luca",
+   "u": "luca0414"
+  },
+  "8970591148": {
+   "n": "Thck",
+   "u": "ydfgvufcu"
+  },
+  "8970658175": {
+   "n": "A",
+   "u": ""
+  },
+  "8971097053": {
+   "n": "Ayeye",
+   "u": "sax7370"
+  },
+  "8973801826": {
+   "n": "Ajeje",
+   "u": ""
+  },
+  "8976950589": {
+   "n": "Vincenzo",
+   "u": "gattomammone70"
+  },
+  "8977657573": {
+   "n": "Undrees",
+   "u": "undress202"
+  },
+  "8979419837": {
+   "n": "Bho489",
+   "u": "bho4507"
+  },
+  "8987213379": {
+   "n": "A",
+   "u": "abababa82"
+  },
+  "8988265747": {
+   "n": "marco",
+   "u": ""
+  },
+  "8988762281": {
+   "n": "A",
+   "u": "iobel90"
+  },
+  "8990879606": {
+   "n": "...",
+   "u": "gibiuo"
+  },
+  "8997013179": {
+   "n": "D",
+   "u": ""
+  },
+  "9002118585": {
+   "n": "o",
+   "u": ""
+  },
+  "9002212752": {
+   "n": "Azzzz",
+   "u": "azzzzz4564"
+  },
+  "9005717319": {
+   "n": "Da",
+   "u": ""
+  },
+  "9010101183": {
+   "n": "Vale",
+   "u": ""
+  },
+  "9010850568": {
+   "n": "Vfft",
+   "u": ""
+  },
+  "9014546105": {
+   "n": "...",
+   "u": ""
+  },
+  "9014874405": {
+   "n": "….",
+   "u": "io1_2_2"
+  },
+  "9016125112": {
+   "n": "𝑳𝒖𝒄𝒊𝒍𝒍𝒆",
+   "u": ""
+  },
+  "9016477570": {
+   "n": "Fastest43",
+   "u": "fastest43"
+  },
+  "9017595358": {
+   "n": "M",
+   "u": "cazzoduro513"
+  },
+  "9023783980": {
+   "n": "Ruus",
+   "u": "rastrello12345"
+  },
+  "9026874089": {
+   "n": "Antonio",
+   "u": "ant5dlg"
+  },
+  "902828450": {
+   "n": ". .",
+   "u": ""
+  },
+  "9029993467": {
+   "n": "No",
+   "u": ""
+  },
+  "9030890013": {
+   "n": "Giovanni",
+   "u": ""
+  },
+  "9032357511": {
+   "n": "Giulio Cesare",
+   "u": ""
+  },
+  "9033783988": {
+   "n": "Bu",
+   "u": ""
+  },
+  "903384035": {
+   "n": "…",
+   "u": "moha16088"
+  },
+  "9035422470": {
+   "n": "Miguel",
+   "u": "nymr100"
+  },
+  "9039318018": {
+   "n": "Dm T££N Videos",
+   "u": ""
+  },
+  "9040215063": {
+   "n": "hskcouf",
+   "u": ""
+  },
+  "9043540719": {
+   "n": "s",
+   "u": "salsi167"
+  },
+  "9049612861": {
+   "n": "libero",
+   "u": "viveremorire"
+  },
+  "9054706321": {
+   "n": "o",
+   "u": ""
+  },
+  "9069606299": {
+   "n": "All",
+   "u": "cos9mwnc"
+  },
+  "906983466": {
+   "n": "Hit",
+   "u": "ghost2000000001"
+  },
+  "9070354116": {
+   "n": "Men",
+   "u": ""
+  },
+  "9070828505": {
+   "n": "@",
+   "u": ""
+  },
+  "9076994154": {
+   "n": ".",
+   "u": "aerre018"
+  },
+  "907767972": {
+   "n": "fAA",
+   "u": "deciones"
+  },
+  "9079835533": {
+   "n": "Darkman",
+   "u": ""
+  },
+  "9081021257": {
+   "n": "Luther",
+   "u": ""
+  },
+  "9082625497": {
+   "n": "A.",
+   "u": "genova1983"
+  },
+  "9083459740": {
+   "n": "(:)(:)",
+   "u": ""
+  },
+  "9091061906": {
+   "n": "alibaba",
+   "u": ""
+  },
+  "9091601627": {
+   "n": ".",
+   "u": ""
+  },
+  "909253133": {
+   "n": "_",
+   "u": ""
+  },
+  "9095112617": {
+   "n": "M",
+   "u": ""
+  },
+  "9102359004": {
+   "n": "Nino",
+   "u": ""
+  },
+  "9105430008": {
+   "n": "Fred",
+   "u": "fafree11"
+  },
+  "9107086499": {
+   "n": "Lulu",
+   "u": ""
+  },
+  "9111915339": {
+   "n": "Gio",
+   "u": ""
+  },
+  "9112389565": {
+   "n": "Sparkys",
+   "u": ""
+  },
+  "9113747046": {
+   "n": "Rush",
+   "u": ""
+  },
+  "9123536982": {
+   "n": "Jj",
+   "u": ""
+  },
+  "9124318472": {
+   "n": "TCBJ",
+   "u": "tbcjcv"
+  },
+  "9124536291": {
+   "n": "Kev",
+   "u": "anton5120"
+  },
+  "9129309321": {
+   "n": ".",
+   "u": "seryiyr"
+  },
+  "9129534355": {
+   "n": "A -2937",
+   "u": "ajdiekb"
+  },
+  "9131127661": {
+   "n": "Jason Aldean",
+   "u": "jason14779"
+  },
+  "9132247988": {
+   "n": ".",
+   "u": "yomamafavdealer"
+  },
+  "9135073611": {
+   "n": "Teen videos 5$",
+   "u": ""
+  },
+  "9138270324": {
+   "n": "Finti",
+   "u": "tuttifinti"
+  },
+  "9139789101": {
+   "n": "Fabio",
+   "u": "ccc777hh"
+  },
+  "914503811": {
+   "n": "Ludo",
+   "u": "ludovicop11"
+  },
+  "9145435359": {
+   "n": "Luk",
+   "u": "iceman0888"
+  },
+  "9148666853": {
+   "n": "Grotn",
+   "u": ""
+  },
+  "9151925571": {
+   "n": "Daniele",
+   "u": ""
+  },
+  "9154903556": {
+   "n": "Bho 12",
+   "u": "reic28"
+  },
+  "9159442982": {
+   "n": "Egal",
+   "u": ""
+  },
+  "9164990897": {
+   "n": "Blondie77",
+   "u": "anticacittagreca77"
+  },
+  "9167813269": {
+   "n": ".",
+   "u": "luca00092"
+  },
+  "9168621489": {
+   "n": "Pol",
+   "u": ""
+  },
+  "9170905541": {
+   "n": "David",
+   "u": "davtari"
+  },
+  "9179713922": {
+   "n": "Carlitos2026",
+   "u": ""
+  },
+  "9180858562": {
+   "n": "D,D,D",
+   "u": "group25991"
+  },
+  "9185600680": {
+   "n": "IiiiiiiiI",
+   "u": "rrrtttiii11"
+  },
+  "9188864493": {
+   "n": "CP videos 5$",
+   "u": ""
+  },
+  "919420787": {
+   "n": "..",
+   "u": "yessa24_c"
+  },
+  "9195294887": {
+   "n": "Assess Dm",
+   "u": ""
+  },
+  "9195840333": {
+   "n": "Antonella",
+   "u": "antonellina11111"
+  },
+  "9196776703": {
+   "n": "🅱️🅴🅻🅻🅰️",
+   "u": ""
+  },
+  "919771903": {
+   "n": "aino",
+   "u": ""
+  },
+  "9199122986": {
+   "n": "X",
+   "u": "opoqpow"
+  },
+  "9200475636": {
+   "n": "Mos",
+   "u": "moschis"
+  },
+  "9200932762": {
+   "n": "",
+   "u": ""
+  },
+  "9201261490": {
+   "n": "Dexva",
+   "u": ""
+  },
+  "9201438994": {
+   "n": "Grr",
+   "u": ""
+  },
+  "921314081": {
+   "n": "£",
+   "u": "error3135"
+  },
+  "9219199645": {
+   "n": "S",
+   "u": ""
+  },
+  "9226193065": {
+   "n": "P",
+   "u": "pelato28"
+  },
+  "9232816020": {
+   "n": "s",
+   "u": "soi1aa"
+  },
+  "923450098": {
+   "n": "Mms",
+   "u": ""
+  },
+  "9236976901": {
+   "n": "No Name",
+   "u": "n0nam3_666"
+  },
+  "9238554781": {
+   "n": "Gg",
+   "u": ""
+  },
+  "9240899286": {
+   "n": "kaiser2600",
+   "u": "kaiser2600"
+  },
+  "9250202045": {
+   "n": "Io",
+   "u": "io124436"
+  },
+  "925372139": {
+   "n": "Nome",
+   "u": "chgi07"
+  },
+  "9254405233": {
+   "n": "yoto",
+   "u": ""
+  },
+  "9254764802": {
+   "n": "K",
+   "u": "ggffggffggffggff22"
+  },
+  "9256743894": {
+   "n": "Yo",
+   "u": "yoyo77790"
+  },
+  "9261150229": {
+   "n": "Teen video 5$",
+   "u": ""
+  },
+  "9264516103": {
+   "n": "Kmma",
+   "u": "kmvacm"
+  },
+  "9265610414": {
+   "n": "Fjgugjigkkigkkbfkgj",
+   "u": "gjgjuihkoihkkkujgjj"
+  },
+  "9268357738": {
+   "n": "tony boy",
+   "u": ""
+  },
+  "9272486296": {
+   "n": "ALIYAH TEEN",
+   "u": ""
+  },
+  "927692991": {
+   "n": "Mario",
+   "u": "mario12272"
+  },
+  "9278834553": {
+   "n": ".",
+   "u": ""
+  },
+  "927995773": {
+   "n": "Great",
+   "u": "tramonto77"
+  },
+  "9284427124": {
+   "n": "Halalll",
+   "u": "hshshshjaj"
+  },
+  "9286957657": {
+   "n": "CP video 5$",
+   "u": "riskii473"
+  },
+  "9288344334": {
+   "n": "F",
+   "u": "francyyy002"
+  },
+  "9291298521": {
+   "n": "I",
+   "u": "illa1112"
+  },
+  "9298991409": {
+   "n": "N8 G",
+   "u": "nathanielgz"
+  },
+  "930143502": {
+   "n": "Chico",
+   "u": "assodibastone"
+  },
+  "932198859": {
+   "n": "Micol",
+   "u": "michcol9"
+  },
+  "933299364": {
+   "n": "Mattia",
+   "u": "mattia_boffa"
+  },
+  "933489659": {
+   "n": "ciccio",
+   "u": "tramp11097"
+  },
+  "933625499": {
+   "n": "anonymus",
+   "u": "soldato8"
+  },
+  "934262288": {
+   "n": ".",
+   "u": ""
+  },
+  "93839537": {
+   "n": "Claudicante",
+   "u": "pinkopallo76"
+  },
+  "93941711": {
+   "n": "Matt",
+   "u": "mtt812"
+  },
+  "94055360": {
+   "n": "Andrea",
+   "u": "andrea2121970"
+  },
+  "940664837": {
+   "n": "mane",
+   "u": "saidialiali"
+  },
+  "94131315": {
+   "n": "FFF",
+   "u": "pomp_oggi"
+  },
+  "942133164": {
+   "n": "Stock",
+   "u": "a8769cz368t"
+  },
+  "942789787": {
+   "n": ".",
+   "u": "l3ll036"
+  },
+  "943157443": {
+   "n": "Dd",
+   "u": "ahrirbxirjejdkek"
+  },
+  "948850198": {
+   "n": "Mad journey",
+   "u": "cino98_5"
+  },
+  "949398120": {
+   "n": "Matteo",
+   "u": "matteino1985"
+  },
+  "949555520": {
+   "n": "R",
+   "u": "samg289"
+  },
+  "950616258": {
+   "n": "noname",
+   "u": "bull3919"
+  },
+  "95220924": {
+   "n": "Michele",
+   "u": "omniavincitamor7"
+  },
+  "953644173": {
+   "n": "Alexx",
+   "u": "aymo05"
+  },
+  "954717978": {
+   "n": "Giorgio",
+   "u": "giorgio0026"
+  },
+  "956196587": {
+   "n": "anonimo123",
+   "u": "an0nim04"
+  },
+  "958538297": {
+   "n": "Simone",
+   "u": "patrickjane13"
+  },
+  "958777616": {
+   "n": "Luc",
+   "u": "uloti1"
+  },
+  "962768449": {
+   "n": "Bob7",
+   "u": "bobofan778"
+  },
+  "962972682": {
+   "n": "Giovi",
+   "u": "giovinco35"
+  },
+  "963210333": {
+   "n": "Ggggg",
+   "u": ""
+  },
+  "966721947": {
+   "n": "😂😂😂😂😂",
+   "u": "h725m"
+  },
+  "969089549": {
+   "n": "😘",
+   "u": "ciao77787"
+  },
+  "969528239": {
+   "n": "no",
+   "u": "unnae0"
+  },
+  "97074298": {
+   "n": "Niccolò",
+   "u": "marselo_o_o"
+  },
+  "971663554": {
+   "n": "Marco",
+   "u": ""
+  },
+  "972958919": {
+   "n": "Domenico",
+   "u": "f_roma1927"
+  },
+  "974819645": {
+   "n": "Bbbb",
+   "u": "maxprun"
+  },
+  "979445344": {
+   "n": "Io",
+   "u": "gustavolasorca"
+  },
+  "980165661": {
+   "n": "M",
+   "u": ""
+  },
+  "989300736": {
+   "n": "Giannii",
+   "u": ""
+  },
+  "990109640": {
+   "n": "utente3479",
+   "u": ""
+  },
+  "991163707": {
+   "n": "elking23",
+   "u": "elking234"
+  }
+ },
+ "prove_utenti": {
+  "-1006059132895:1055939137": {
+   "chat": -1006059132895,
+   "inizio": 1797778889.0,
+   "minuti": 5,
+   "nome": "bahah",
+   "scadenza": 1797779189.0,
+   "target": 20,
+   "uid": 1055939137,
+   "username": "",
+   "video": 0
+  },
+  "-1006059132895:338660553": {
+   "chat": -1006059132895,
+   "inizio": 1797778881.0,
+   "minuti": 5,
+   "nome": "white1995",
+   "scadenza": 1797779181.0,
+   "target": 20,
+   "uid": 338660553,
+   "username": "whiteblu1995",
+   "video": 0
+  },
+  "-1006059132895:623157097": {
+   "chat": -1006059132895,
+   "inizio": 1797778869.0,
+   "minuti": 5,
+   "nome": "torre",
+   "scadenza": 1797779169.0,
+   "target": 20,
+   "uid": 623157097,
+   "username": "",
+   "video": 0
+  },
+  "-1006059132895:933625499": {
+   "chat": -1006059132895,
+   "inizio": 1797778941.0,
+   "minuti": 5,
+   "nome": "anonymus",
+   "scadenza": 1797779241.0,
+   "target": 20,
+   "uid": 933625499,
+   "username": "soldato8",
+   "video": 0
+  }
+ },
+ "regole": {
+  "-1006059132895": {
+   "attiva": true,
+   "minuti": 5,
+   "video": 20
+  }
+ },
+ "ultimo_update": 170752034,
+ "video_utenti": {
+  "-1006059132895:8795933192": 1
+ },
+ "visti": {
+  "d:304780|2|464x848": {
+   "c": -1006059132895,
+   "d": "2026-12-20",
+   "m": 163
+  },
+  "f:6834699963705265170mp4|304780": {
+   "c": -1006059132895,
+   "d": "2026-12-20",
+   "m": 163
+  },
+  "n:6834699963705265170mp4|304780|2": {
+   "c": -1006059132895,
+   "d": "2026-12-20",
+   "m": 163
+  },
+  "s:304780|2": {
+   "c": -1006059132895,
+   "d": "2026-12-20",
+   "m": 163
+  },
+  "t:AQAD6AgAAh78QEVy": {
+   "c": -1006059132895,
+   "d": "2026-12-20",
+   "m": 163
+  },
+  "u:AgAD6AgAAh78QEU": {
+   "c": -1006059132895,
+   "d": "2026-12-20",
+   "m": 163
+  }
+ }
+}
