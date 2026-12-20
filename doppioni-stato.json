@@ -594,7 +594,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006095023649,
+   "mid": 3132,
+   "t": 1797729130.5770345
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -14350,6 +14356,10 @@
    "n": "..",
    "u": "nnnmmzzh"
   },
+  "507879545": {
+   "n": "biochimico",
+   "u": "usernamefalso"
+  },
   "508282754": {
    "n": "okk",
    "u": "bohhhhhhhhhhhhhhhhhhhhhhhhhh"
@@ -18024,20 +18034,20 @@
   }
  },
  "prove_utenti": {
-  "-1006095023649:5568901950": {
+  "-1006095023649:507879545": {
    "chat": -1006095023649,
-   "inizio": 1797727452.0,
+   "inizio": 1797729072.0,
    "minuti": 30,
-   "nome": "Ale",
-   "scadenza": 1797729252.0,
+   "nome": "biochimico",
+   "scadenza": 1797730872.0,
    "target": 50,
-   "uid": 5568901950,
-   "username": "ale_ssiotv",
+   "uid": 507879545,
+   "username": "usernamefalso",
    "video": 0
   }
  },
  "regole": {},
- "ultimo_update": 170751855,
+ "ultimo_update": 170751856,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
