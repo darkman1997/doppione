@@ -36,6 +36,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "415799827": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5196502245": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -47,6 +52,11 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "623157097": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "8016482607": {
    "chat": -1006059132895,
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
@@ -77,33 +87,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 192,
-   "t": 1797779327.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 193,
-   "t": 1797779353.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 195,
-   "t": 1797779356.4976072
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 194,
-   "t": 1797779354.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 196,
-   "t": 1797779357.5508165
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -777,6 +761,10 @@
   "1748732902": {
    "n": ".",
    "u": "cazzimiei22"
+  },
+  "1752958252": {
+   "n": "Dsdsds995",
+   "u": "dsdsds995"
   },
   "1756116983": {
    "n": "P",
@@ -4162,6 +4150,10 @@
    "n": "L",
    "u": ""
   },
+  "8686763771": {
+   "n": "Malammore",
+   "u": "malammore20"
+  },
   "8687495454": {
    "n": "Camillo",
    "u": "camillocamillato"
@@ -5244,26 +5236,15 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:415799827": {
+  "-1006059132895:8686763771": {
    "chat": -1006059132895,
-   "inizio": 1797779354.0,
+   "inizio": 1797779633.0,
    "minuti": 5,
-   "nome": "harryrs10",
-   "scadenza": 1797779654.0,
+   "nome": "Malammore",
+   "scadenza": 1797779933.0,
    "target": 20,
-   "uid": 415799827,
-   "username": "tech2521",
-   "video": 0
-  },
-  "-1006059132895:8016482607": {
-   "chat": -1006059132895,
-   "inizio": 1797779353.0,
-   "minuti": 5,
-   "nome": "Marco",
-   "scadenza": 1797779653.0,
-   "target": 20,
-   "uid": 8016482607,
-   "username": "",
+   "uid": 8686763771,
+   "username": "malammore20",
    "video": 0
   }
  },
@@ -5274,7 +5255,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752042,
+ "ultimo_update": 170752047,
  "video_utenti": {
   "-1006059132895:8795933192": 1
  },
