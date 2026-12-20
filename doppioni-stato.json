@@ -6,6 +6,11 @@
   ]
  },
  "bannati": {
+  "1006397854": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1050722823": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -282,7 +287,23 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 494,
+   "t": 1797801040.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 495,
+   "t": 1797801041.157233
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 496,
+   "t": 1797801149.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -6931,19 +6952,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:1006397854": {
-   "chat": -1006059132895,
-   "inizio": 1797800521.0,
-   "minuti": 5,
-   "nome": "Ogirja",
-   "scadenza": 1797800821.0,
-   "target": 20,
-   "uid": 1006397854,
-   "username": "uvbjjg",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -6951,7 +6960,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752244,
+ "ultimo_update": 170752247,
  "video_utenti": {
   "-1006059132895:294036038": 17,
   "-1006059132895:8297464892": 20,
