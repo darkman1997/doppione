@@ -18027,19 +18027,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006095023649:507879545": {
-   "chat": -1006095023649,
-   "inizio": 1797729072.0,
-   "minuti": 30,
-   "nome": "biochimico",
-   "scadenza": 1797730872.0,
-   "target": 50,
-   "uid": 507879545,
-   "username": "usernamefalso",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {},
  "ultimo_update": 170751858,
  "video_utenti": {
