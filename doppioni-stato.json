@@ -594,7 +594,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006095023649,
+   "mid": 3163,
+   "t": 1797771881.0
+  },
+  {
+   "chat": -1006095023649,
+   "mid": 3164,
+   "t": 1797771881.659237
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -14872,6 +14883,10 @@
    "n": "alex",
    "u": "a19271927a"
   },
+  "602128941": {
+   "n": "Vincenzo",
+   "u": "v_d_s03"
+  },
   "6034950886": {
    "n": "Ciro💤",
    "u": "slenderman33333"
@@ -18065,9 +18080,21 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006095023649:602128941": {
+   "chat": -1006095023649,
+   "inizio": 1797771881.0,
+   "minuti": 30,
+   "nome": "Vincenzo",
+   "scadenza": 1797773681.0,
+   "target": 50,
+   "uid": 602128941,
+   "username": "v_d_s03",
+   "video": 0
+  }
+ },
  "regole": {},
- "ultimo_update": 170751880,
+ "ultimo_update": 170751882,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
