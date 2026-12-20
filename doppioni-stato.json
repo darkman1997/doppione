@@ -221,6 +221,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "9028626411": {
+   "chat": -1006059132895,
+   "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "9043540719": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -267,18 +272,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 472,
-   "t": 1797794504.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 473,
-   "t": 1797794505.469724
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -6915,19 +6909,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:9028626411": {
-   "chat": -1006059132895,
-   "inizio": 1797794504.0,
-   "minuti": 5,
-   "nome": "mattua",
-   "scadenza": 1797794804.0,
-   "target": 20,
-   "uid": 9028626411,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -6935,7 +6917,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752232,
+ "ultimo_update": 170752235,
  "video_utenti": {
   "-1006059132895:294036038": 17,
   "-1006059132895:8297464892": 20,
