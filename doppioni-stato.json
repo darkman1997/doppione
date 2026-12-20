@@ -182,7 +182,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 374,
+   "t": 1797785203.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 375,
+   "t": 1797785204.2702055
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -1915,6 +1926,10 @@
   "1602254460": {
    "n": "Gab",
    "u": "gabry_1_7"
+  },
+  "1605418510": {
+   "n": "Falco",
+   "u": "falcorapace"
   },
   "1610594655": {
    "n": "mnasdfqwe",
@@ -6525,7 +6540,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1605418510": {
+   "chat": -1006059132895,
+   "inizio": 1797785203.0,
+   "minuti": 5,
+   "nome": "Falco",
+   "scadenza": 1797785503.0,
+   "target": 20,
+   "uid": 1605418510,
+   "username": "falcorapace",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -6533,7 +6560,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752170,
+ "ultimo_update": 170752171,
  "video_utenti": {
   "-1006059132895:8297464892": 20,
   "-1006059132895:8645080226": 36,
