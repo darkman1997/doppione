@@ -14748,6 +14748,10 @@
    "n": "Gabriele",
    "u": ""
   },
+  "5751836967": {
+   "n": "Giova",
+   "u": "giovanniaguanno"
+  },
   "5753170831": {
    "n": "gagagag",
    "u": "zdzmolll"
@@ -18061,9 +18065,21 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006095023649:5751836967": {
+   "chat": -1006095023649,
+   "inizio": 1797760780.0,
+   "minuti": 30,
+   "nome": "Giova",
+   "scadenza": 1797762580.0,
+   "target": 50,
+   "uid": 5751836967,
+   "username": "giovanniaguanno",
+   "video": 0
+  }
+ },
  "regole": {},
- "ultimo_update": 170751874,
+ "ultimo_update": 170751875,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
