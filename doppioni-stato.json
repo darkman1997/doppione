@@ -14618,6 +14618,10 @@
    "n": "lelelelele",
    "u": "bdbxjzislalapapaoaooaaooa"
   },
+  "5568901950": {
+   "n": "Ale",
+   "u": "ale_ssiotv"
+  },
   "557889337": {
    "n": "Og",
    "u": "ogjvrt"
@@ -18019,9 +18023,21 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006095023649:5568901950": {
+   "chat": -1006095023649,
+   "inizio": 1797727452.0,
+   "minuti": 30,
+   "nome": "Ale",
+   "scadenza": 1797729252.0,
+   "target": 50,
+   "uid": 5568901950,
+   "username": "ale_ssiotv",
+   "video": 0
+  }
+ },
  "regole": {},
- "ultimo_update": 170751853,
+ "ultimo_update": 170751855,
  "video_utenti": {
   "-1006095023649:1116198181": 72,
   "-1006095023649:155663739": 42,
