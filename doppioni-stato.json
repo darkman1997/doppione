@@ -56,6 +56,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1062609457": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1067047970": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -1627,7 +1632,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 2145,
+   "t": 1797869395.562437
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 2144,
+   "t": 1797869395.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -8588,6 +8604,10 @@
    "n": "Lel",
    "u": "r12378on"
   },
+  "1062609457": {
+   "n": "Gia",
+   "u": "decc4n"
+  },
   "106483790": {
    "n": "Piersilvio",
    "u": "piessebi01"
@@ -14645,7 +14665,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753297,
+ "ultimo_update": 170753299,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:140231285": 20,
