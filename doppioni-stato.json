@@ -2597,7 +2597,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 3544,
+   "t": 1797890784.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 3545,
+   "t": 1797890784.6408517
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -17445,6 +17456,10 @@
    "n": "Ale",
    "u": "valessrtb"
   },
+  "499205563": {
+   "n": "jimi",
+   "u": ""
+  },
   "5000364260": {
    "n": "Devon",
    "u": "d3v0n77"
@@ -22518,7 +22533,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:499205563": {
+   "chat": -1006059132895,
+   "inizio": 1797890784.0,
+   "minuti": 5,
+   "nome": "jimi",
+   "scadenza": 1797891084.0,
+   "target": 20,
+   "uid": 499205563,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -22526,7 +22553,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754252,
+ "ultimo_update": 170754253,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:136785841": 1,
