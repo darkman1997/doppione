@@ -1392,18 +1392,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 1804,
-   "t": 1797857629.4024742
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 1803,
-   "t": 1797857628.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -7773,6 +7762,10 @@
    "n": "G.P.",
    "u": "gp100476"
   },
+  "2055094577": {
+   "n": "rabiot",
+   "u": "cicciogamer772"
+  },
   "2055402775": {
    "n": "Armando cobucci",
    "u": ""
@@ -12766,7 +12759,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:2055094577": {
+   "chat": -1006059132895,
+   "inizio": 1797858006.0,
+   "minuti": 5,
+   "nome": "rabiot",
+   "scadenza": 1797858306.0,
+   "target": 20,
+   "uid": 2055094577,
+   "username": "cicciogamer772",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -12774,7 +12779,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753072,
+ "ultimo_update": 170753073,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
