@@ -15161,7 +15161,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:754470024": {
+   "chat": -1006059132895,
+   "inizio": 1797879932.0,
+   "minuti": 5,
+   "nome": "Luca Baldassarre",
+   "scadenza": 1797880232.0,
+   "target": 20,
+   "uid": 754470024,
+   "username": "elmitodio",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -15169,7 +15181,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753368,
+ "ultimo_update": 170753369,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:140231285": 20,
