@@ -1637,18 +1637,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 2176,
-   "t": 1797869833.4633496
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 2175,
-   "t": 1797869832.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -15030,22 +15019,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:729998287": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "inizio": 1797869523.0,
-   "minuti": 5,
-   "nome": "…",
-   "scadenza": 1797869823.0,
-   "target": 20,
-   "uid": 729998287,
-   "ultimo_video_ts": 1797869712.0,
-   "username": "mattialo",
-   "video": 25
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
