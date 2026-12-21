@@ -1691,6 +1691,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "958354628": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "963500966": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -1717,7 +1722,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 2252,
+   "t": 1797878146.3564932
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 2251,
+   "t": 1797878145.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -15070,6 +15086,10 @@
    "n": "CNN",
    "u": ""
   },
+  "958354628": {
+   "n": "Michael",
+   "u": "centa3"
+  },
   "958538297": {
    "n": "Simone",
    "u": "patrickjane13"
@@ -15155,7 +15175,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753364,
+ "ultimo_update": 170753366,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:140231285": 20,
