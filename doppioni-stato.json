@@ -456,6 +456,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "6194994782": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "6207729023": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -761,9 +766,19 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8295733003": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "830138469": {
    "chat": -1006059132895,
    "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "8310019726": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
   "8332173429": {
@@ -824,6 +839,11 @@
   "8562268356": {
    "chat": -1006059132895,
    "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "8562338015": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
   "8563761103": {
@@ -1011,6 +1031,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "9151925571": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "9162584665": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -1066,6 +1091,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "933724085": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "956984052": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -1097,7 +1127,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 1494,
+   "t": 1797822128.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 1495,
+   "t": 1797822128.8525128
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -7737,6 +7778,10 @@
    "n": ".",
    "u": "sampei2004"
   },
+  "6378303138": {
+   "n": "Pska",
+   "u": "aksp0"
+  },
   "638176863": {
    "n": "Djjxizsndkcn",
    "u": "hdjdbdjxdhhd"
@@ -9405,6 +9450,10 @@
    "n": "Cristian",
    "u": "cristian5555555511"
   },
+  "8310019726": {
+   "n": "S",
+   "u": "cuejxis"
+  },
   "8313520919": {
    "n": "D",
    "u": ""
@@ -11053,6 +11102,10 @@
    "n": "anonymus",
    "u": "soldato8"
   },
+  "933724085": {
+   "n": ".",
+   "u": "chjvvnm"
+  },
   "934262288": {
    "n": ".",
    "u": ""
@@ -11202,7 +11255,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:6378303138": {
+   "chat": -1006059132895,
+   "inizio": 1797822128.0,
+   "minuti": 5,
+   "nome": "Pska",
+   "scadenza": 1797822428.0,
+   "target": 20,
+   "uid": 6378303138,
+   "username": "aksp0",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -11210,7 +11275,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752861,
+ "ultimo_update": 170752874,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
