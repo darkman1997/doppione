@@ -976,6 +976,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "754470024": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "757293449": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -1727,7 +1732,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 2261,
+   "t": 1797880593.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 2262,
+   "t": 1797880593.8079183
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -15162,15 +15178,15 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:754470024": {
+  "-1006059132895:1094306534": {
    "chat": -1006059132895,
-   "inizio": 1797879932.0,
+   "inizio": 1797880593.0,
    "minuti": 5,
-   "nome": "Luca Baldassarre",
-   "scadenza": 1797880232.0,
+   "nome": "Stefano",
+   "scadenza": 1797880893.0,
    "target": 20,
-   "uid": 754470024,
-   "username": "elmitodio",
+   "uid": 1094306534,
+   "username": "",
    "video": 0
   }
  },
@@ -15181,7 +15197,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753369,
+ "ultimo_update": 170753371,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:140231285": 20,
