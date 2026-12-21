@@ -2547,7 +2547,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 3441,
+   "t": 1797886719.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 3442,
+   "t": 1797886720.0370924
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -19771,6 +19782,10 @@
    "n": "Maxim",
    "u": "oliver9332"
   },
+  "8301396780": {
+   "n": "ma hahaha",
+   "u": "graznannse_ve"
+  },
   "8302393829": {
    "n": ".",
    "u": ""
@@ -21936,7 +21951,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:8301396780": {
+   "chat": -1006059132895,
+   "inizio": 1797886719.0,
+   "minuti": 5,
+   "nome": "ma hahaha",
+   "scadenza": 1797887019.0,
+   "target": 20,
+   "uid": 8301396780,
+   "username": "graznannse_ve",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -21944,7 +21971,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754177,
+ "ultimo_update": 170754178,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:136785841": 1,
