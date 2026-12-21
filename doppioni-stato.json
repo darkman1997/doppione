@@ -391,6 +391,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "552581100": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5547574008": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -11371,19 +11376,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:552581100": {
-   "chat": -1006059132895,
-   "inizio": 1797834567.0,
-   "minuti": 5,
-   "nome": "Floi",
-   "scadenza": 1797834867.0,
-   "target": 20,
-   "uid": 552581100,
-   "username": "dpaz09",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -11391,7 +11384,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752908,
+ "ultimo_update": 170752909,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
