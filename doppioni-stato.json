@@ -71,6 +71,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1060846498": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1062609457": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -2622,7 +2627,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 3571,
+   "t": 1797894606.2040696
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 3570,
+   "t": 1797894605.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -15754,6 +15770,10 @@
    "n": "Lel",
    "u": "r12378on"
   },
+  "1060846498": {
+   "n": "gott",
+   "u": "gotttr"
+  },
   "1062609457": {
    "n": "Gia",
    "u": "decc4n"
@@ -18166,6 +18186,10 @@
    "n": "Bull.. One",
    "u": "gladio78"
   },
+  "589114849": {
+   "n": "andre2792",
+   "u": "andrevvu"
+  },
   "5897472460": {
    "n": "R",
    "u": ""
@@ -20001,6 +20025,10 @@
   "8058251701": {
    "n": "Frank",
    "u": "frank88506"
+  },
+  "8061693435": {
+   "n": "Alessio",
+   "u": "alessioo103"
   },
   "806676004": {
    "n": "Andy",
@@ -22555,7 +22583,30 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:589114849": {
+   "chat": -1006059132895,
+   "inizio": 1797894374.0,
+   "minuti": 5,
+   "nome": "andre2792",
+   "scadenza": 1797894674.0,
+   "target": 20,
+   "uid": 589114849,
+   "username": "andrevvu",
+   "video": 0
+  },
+  "-1006059132895:8061693435": {
+   "chat": -1006059132895,
+   "inizio": 1797894466.0,
+   "minuti": 5,
+   "nome": "Alessio",
+   "scadenza": 1797894766.0,
+   "target": 20,
+   "uid": 8061693435,
+   "username": "alessioo103",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -22563,7 +22614,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754262,
+ "ultimo_update": 170754266,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:136785841": 1,
