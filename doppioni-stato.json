@@ -1142,7 +1142,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 1506,
+   "t": 1797824943.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 1507,
+   "t": 1797824944.183286
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -8902,6 +8913,10 @@
    "n": "T",
    "u": "mecc234"
   },
+  "786075465": {
+   "n": "Ml",
+   "u": "serafino9988"
+  },
   "7860904340": {
    "n": "Sissi",
    "u": ""
@@ -11267,7 +11282,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:786075465": {
+   "chat": -1006059132895,
+   "inizio": 1797824943.0,
+   "minuti": 5,
+   "nome": "Ml",
+   "scadenza": 1797825243.0,
+   "target": 20,
+   "uid": 786075465,
+   "username": "serafino9988",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -11275,7 +11302,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752879,
+ "ultimo_update": 170752880,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
