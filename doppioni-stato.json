@@ -321,6 +321,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "206057813": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "208820140": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -1672,7 +1677,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 2210,
+   "t": 1797873190.012539
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 2209,
+   "t": 1797873189.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -9961,6 +9977,10 @@
    "n": "bibbia preziosa",
    "u": "gruccino"
   },
+  "206057813": {
+   "n": "Kla",
+   "u": "klajdiiiiii"
+  },
   "206302409": {
    "n": "Pippofranco",
    "u": ""
@@ -15086,7 +15106,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753342,
+ "ultimo_update": 170753344,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:140231285": 20,
