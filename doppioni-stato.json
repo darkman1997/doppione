@@ -741,6 +741,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "7785812600": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "7831617874": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -1237,7 +1242,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 1591,
+   "t": 1797840345.6584897
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 1590,
+   "t": 1797840345.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -9005,6 +9021,10 @@
    "n": "rino",
    "u": ""
   },
+  "7785812600": {
+   "n": "Gimmy",
+   "u": "gimmyj"
+  },
   "7794928917": {
    "n": "ma_scX_",
    "u": "gr6fs"
@@ -11434,7 +11454,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752921,
+ "ultimo_update": 170752923,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
