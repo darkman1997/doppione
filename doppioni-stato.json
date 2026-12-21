@@ -1092,7 +1092,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 1472,
+   "t": 1797818417.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 1473,
+   "t": 1797818418.237258
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -8516,6 +8527,10 @@
    "n": "?!?!",
    "u": ""
   },
+  "74849374": {
+   "n": "Riccardo",
+   "u": "rikymt"
+  },
   "7507787130": {
    "n": "no",
    "u": "malede77o"
@@ -11193,7 +11208,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:74849374": {
+   "chat": -1006059132895,
+   "inizio": 1797818417.0,
+   "minuti": 5,
+   "nome": "Riccardo",
+   "scadenza": 1797818717.0,
+   "target": 20,
+   "uid": 74849374,
+   "username": "rikymt",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -11201,7 +11228,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752859,
+ "ultimo_update": 170752860,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
