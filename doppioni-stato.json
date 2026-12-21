@@ -266,6 +266,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1906765795": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1907610984": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -659,6 +664,11 @@
   "595049454": {
    "chat": -1006059132895,
    "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "599929552": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
   "6036894654": {
@@ -15109,30 +15119,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:1906765795": {
-   "chat": -1006059132895,
-   "inizio": 1797874413.0,
-   "minuti": 5,
-   "nome": "Eman",
-   "scadenza": 1797874713.0,
-   "target": 20,
-   "uid": 1906765795,
-   "username": "eman_022",
-   "video": 0
-  },
-  "-1006059132895:599929552": {
-   "chat": -1006059132895,
-   "inizio": 1797874310.0,
-   "minuti": 5,
-   "nome": "Ba",
-   "scadenza": 1797874610.0,
-   "target": 20,
-   "uid": 599929552,
-   "username": "barto88o",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -15140,7 +15127,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753350,
+ "ultimo_update": 170753352,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:140231285": 20,
