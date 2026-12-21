@@ -1167,7 +1167,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 1529,
+   "t": 1797830508.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 1530,
+   "t": 1797830509.5676205
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -10183,6 +10194,10 @@
    "n": ".",
    "u": ""
   },
+  "8730501741": {
+   "n": "Alessio",
+   "u": "aalessio98"
+  },
   "8736707225": {
    "n": "Y",
    "u": "marcooooooooo17"
@@ -11316,7 +11331,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:8730501741": {
+   "chat": -1006059132895,
+   "inizio": 1797830508.0,
+   "minuti": 5,
+   "nome": "Alessio",
+   "scadenza": 1797830808.0,
+   "target": 20,
+   "uid": 8730501741,
+   "username": "aalessio98",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -11324,7 +11351,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752891,
+ "ultimo_update": 170752892,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
