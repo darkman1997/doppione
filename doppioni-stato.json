@@ -81,6 +81,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1117223597": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1119505964": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -314,6 +319,11 @@
   "297547540": {
    "chat": -1006059132895,
    "il": "2026-12-20",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "299769408": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
   "307525324": {
@@ -702,6 +712,11 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "7086755258": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "7105532321": {
    "chat": -1006059132895,
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
@@ -1407,28 +1422,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 1823,
-   "t": 1797859013.780997
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 1822,
-   "t": 1797859013.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 1824,
-   "t": 1797859014.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 1825,
-   "t": 1797859016.0699182
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -12807,41 +12801,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:1117223597": {
-   "chat": -1006059132895,
-   "inizio": 1797858993.0,
-   "minuti": 5,
-   "nome": "P",
-   "scadenza": 1797859293.0,
-   "target": 20,
-   "uid": 1117223597,
-   "username": "",
-   "video": 0
-  },
-  "-1006059132895:299769408": {
-   "chat": -1006059132895,
-   "inizio": 1797859014.0,
-   "minuti": 5,
-   "nome": "MAr80",
-   "scadenza": 1797859314.0,
-   "target": 20,
-   "uid": 299769408,
-   "username": "maverikkk",
-   "video": 0
-  },
-  "-1006059132895:7105532321": {
-   "chat": -1006059132895,
-   "inizio": 1797858968.0,
-   "minuti": 5,
-   "nome": "Magic",
-   "scadenza": 1797859268.0,
-   "target": 20,
-   "uid": 7105532321,
-   "username": "rollino1899",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -12849,7 +12809,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753083,
+ "ultimo_update": 170753086,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
