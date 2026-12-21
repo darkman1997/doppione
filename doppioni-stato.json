@@ -61,6 +61,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "109657493": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1110271613": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -1087,7 +1092,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 1471,
+   "t": 1797817674.6675193
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -5514,6 +5525,10 @@
   "1096063480": {
    "n": "Dome",
    "u": ""
+  },
+  "109657493": {
+   "n": "Gi",
+   "u": "giscomo000"
   },
   "1105837555": {
    "n": "Greg",
@@ -11192,7 +11207,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752857,
+ "ultimo_update": 170752858,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
