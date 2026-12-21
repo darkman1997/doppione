@@ -2206,6 +2206,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8864532352": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8865007548": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -2612,7 +2617,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 3560,
+   "t": 1797893576.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 3561,
+   "t": 1797893578.0283446
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -16484,6 +16500,10 @@
    "n": "Mats",
    "u": "olandesevolante2"
   },
+  "1705433990": {
+   "n": "…..",
+   "u": "antohhhhh"
+  },
   "1705488541": {
    "n": "Gianni",
    "u": "gianniras1990"
@@ -22542,15 +22562,15 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:8864532352": {
+  "-1006059132895:1705433990": {
    "chat": -1006059132895,
-   "inizio": 1797893004.0,
+   "inizio": 1797893576.0,
    "minuti": 5,
-   "nome": "6 Feet",
-   "scadenza": 1797893304.0,
+   "nome": "…..",
+   "scadenza": 1797893876.0,
    "target": 20,
-   "uid": 8864532352,
-   "username": "sixfeet4you",
+   "uid": 1705433990,
+   "username": "antohhhhh",
    "video": 0
   }
  },
@@ -22561,7 +22581,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754259,
+ "ultimo_update": 170754261,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:136785841": 1,
