@@ -596,6 +596,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "304384354": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "307525324": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -1092,6 +1097,11 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "6378303138": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "6387938585": {
    "chat": -1006059132895,
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
@@ -2565,23 +2575,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1006059132895,
-   "mid": 3462,
-   "t": 1797888424.0
+   "mid": 3497,
+   "t": 1797889010.0
   },
   {
    "chat": -1006059132895,
-   "mid": 3463,
-   "t": 1797888424.6803162
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 3490,
-   "t": 1797888487.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 3491,
-   "t": 1797888487.5639243
+   "mid": 3498,
+   "t": 1797889010.589165
   }
  ],
  "da_lasciare": [],
@@ -22312,41 +22312,16 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:304384354": {
+  "-1006059132895:8835408768": {
    "chat": -1006059132895,
-   "inizio": 1797888487.0,
+   "inizio": 1797889010.0,
    "minuti": 5,
-   "nome": "anto",
-   "scadenza": 1797888787.0,
+   "nome": "Ng",
+   "scadenza": 1797889310.0,
    "target": 20,
-   "uid": 304384354,
-   "username": "aanntttuuuuooo",
+   "uid": 8835408768,
+   "username": "ng9761k",
    "video": 0
-  },
-  "-1006059132895:6387938585": {
-   "chat": -1006059132895,
-   "inizio": 1797888424.0,
-   "minuti": 5,
-   "nome": "Anonimo",
-   "scadenza": 1797888724.0,
-   "target": 20,
-   "uid": 6387938585,
-   "username": "agifalaviv5",
-   "video": 0
-  },
-  "-1006059132895:8176974030": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "inizio": 1797888355.0,
-   "minuti": 5,
-   "nome": "Mm:3426012",
-   "scadenza": 1797888655.0,
-   "target": 20,
-   "uid": 8176974030,
-   "ultimo_video_ts": 1797888451.0,
-   "username": "saretta_sor",
-   "video": 22
   }
  },
  "regole": {
@@ -22356,7 +22331,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754217,
+ "ultimo_update": 170754223,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:136785841": 1,
