@@ -1652,7 +1652,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 2190,
+   "t": 1797871752.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 2191,
+   "t": 1797871752.9195817
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -12738,8 +12749,8 @@
    "u": ""
   },
   "801983267": {
-   "n": "C",
-   "u": ""
+   "n": "Sa",
+   "u": "gargamella104"
   },
   "802147986": {
    "n": "luca",
@@ -15046,7 +15057,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:801983267": {
+   "chat": -1006059132895,
+   "inizio": 1797871752.0,
+   "minuti": 5,
+   "nome": "Sa",
+   "scadenza": 1797872052.0,
+   "target": 20,
+   "uid": 801983267,
+   "username": "gargamella104",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -15054,7 +15077,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170753333,
+ "ultimo_update": 170753334,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:140231285": 20,
