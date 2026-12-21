@@ -151,6 +151,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "141403306": {
+   "chat": -1006059132895,
+   "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1432352890": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -1222,7 +1227,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 1579,
+   "t": 1797837633.6658218
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -6025,6 +6036,10 @@
   "140231285": {
    "n": "Tinotinho",
    "u": "anoonimusss"
+  },
+  "141403306": {
+   "n": "Jhonny99",
+   "u": "jhonny9988"
   },
   "1415530946": {
    "n": "andrea",
@@ -11407,7 +11422,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170752915,
+ "ultimo_update": 170752916,
  "video_utenti": {
   "-1006059132895:136785841": 1,
   "-1006059132895:1605418510": 20,
