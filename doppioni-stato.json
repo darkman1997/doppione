@@ -2766,6 +2766,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "941792495": {
+   "chat": -1006059132895,
+   "il": "2026-12-22",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "956984052": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -2807,7 +2812,28 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 3808,
+   "t": 1797926292.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 3809,
+   "t": 1797926292.6038978
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 3811,
+   "t": 1797926383.141374
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 3810,
+   "t": 1797926382.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -19093,6 +19119,10 @@
    "n": "Leo",
    "u": "giagio2026"
   },
+  "51271957": {
+   "n": "Andrhea",
+   "u": "andrhea"
+  },
   "513054283": {
    "n": "Mariuccio",
    "u": "ilbelmario"
@@ -23973,6 +24003,10 @@
    "n": "FFF",
    "u": "pomp_oggi"
   },
+  "941792495": {
+   "n": "FRENK",
+   "u": "dikkkk9"
+  },
   "942133164": {
    "n": "Stock",
    "u": "a8769cz368t"
@@ -24106,7 +24140,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:51271957": {
+   "chat": -1006059132895,
+   "inizio": 1797926292.0,
+   "minuti": 5,
+   "nome": "Andrhea",
+   "scadenza": 1797926592.0,
+   "target": 20,
+   "uid": 51271957,
+   "username": "andrhea",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -24114,7 +24160,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754426,
+ "ultimo_update": 170754429,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:1258612961": 26,
