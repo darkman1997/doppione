@@ -3282,7 +3282,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4392,
+   "t": 1797969946.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4393,
+   "t": 1797969947.0270395
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -23315,6 +23326,10 @@
    "n": "Matteo.0123",
    "u": "matteo0123"
   },
+  "741846773": {
+   "n": "Lazzarus",
+   "u": "draghetto666"
+  },
   "7422862870": {
    "n": "Mik",
    "u": "mik2143"
@@ -26696,7 +26711,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:741846773": {
+   "chat": -1006059132895,
+   "inizio": 1797969946.0,
+   "minuti": 5,
+   "nome": "Lazzarus",
+   "scadenza": 1797970246.0,
+   "target": 20,
+   "uid": 741846773,
+   "username": "draghetto666",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -26704,7 +26731,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754820,
+ "ultimo_update": 170754821,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
