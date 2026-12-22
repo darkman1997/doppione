@@ -3272,7 +3272,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4381,
+   "t": 1797967452.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4382,
+   "t": 1797967453.3344834
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -20989,6 +21000,10 @@
    "n": "E",
    "u": ""
   },
+  "307991877": {
+   "n": "Stefano",
+   "u": ""
+  },
   "308751745": {
    "n": "Alessandro",
    "u": "alessandro2345678"
@@ -26678,7 +26693,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:307991877": {
+   "chat": -1006059132895,
+   "inizio": 1797967452.0,
+   "minuti": 5,
+   "nome": "Stefano",
+   "scadenza": 1797967752.0,
+   "target": 20,
+   "uid": 307991877,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -26686,7 +26713,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754814,
+ "ultimo_update": 170754815,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
