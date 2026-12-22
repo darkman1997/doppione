@@ -3267,7 +3267,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4377,
+   "t": 1797965614.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4378,
+   "t": 1797965614.9089022
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -24180,6 +24191,10 @@
    "n": "A7MED",
    "u": "elmix2779"
   },
+  "8180306985": {
+   "n": "Simone",
+   "u": "dfvbhbbhb"
+  },
   "8181118826": {
    "n": "Alberto",
    "u": "albi9797"
@@ -26669,7 +26684,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:8180306985": {
+   "chat": -1006059132895,
+   "inizio": 1797965614.0,
+   "minuti": 5,
+   "nome": "Simone",
+   "scadenza": 1797965914.0,
+   "target": 20,
+   "uid": 8180306985,
+   "username": "dfvbhbbhb",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -26677,7 +26704,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754812,
+ "ultimo_update": 170754813,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
