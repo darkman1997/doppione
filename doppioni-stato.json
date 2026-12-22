@@ -871,6 +871,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "51271957": {
+   "chat": -1006059132895,
+   "il": "2026-12-22",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "513054283": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -2812,28 +2817,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 3808,
-   "t": 1797926292.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 3809,
-   "t": 1797926292.6038978
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 3811,
-   "t": 1797926383.141374
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 3810,
-   "t": 1797926382.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -24140,19 +24124,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:51271957": {
-   "chat": -1006059132895,
-   "inizio": 1797926292.0,
-   "minuti": 5,
-   "nome": "Andrhea",
-   "scadenza": 1797926592.0,
-   "target": 20,
-   "uid": 51271957,
-   "username": "andrhea",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -24160,7 +24132,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754429,
+ "ultimo_update": 170754430,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:1258612961": 26,
