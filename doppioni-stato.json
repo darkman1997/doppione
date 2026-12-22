@@ -17335,6 +17335,10 @@
    "n": "Giuseppe",
    "u": "cataldig"
   },
+  "1398942359": {
+   "n": "Ricky",
+   "u": "rik3820"
+  },
   "1401228207": {
    "n": "Kekko",
    "u": "cicciopio18"
@@ -23708,7 +23712,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1398942359": {
+   "chat": -1006059132895,
+   "inizio": 1797915472.0,
+   "minuti": 5,
+   "nome": "Ricky",
+   "scadenza": 1797915772.0,
+   "target": 20,
+   "uid": 1398942359,
+   "username": "rik3820",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -23716,7 +23732,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754387,
+ "ultimo_update": 170754388,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:1258612961": 26,
