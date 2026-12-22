@@ -1391,6 +1391,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "638176863": {
+   "chat": -1006059132895,
+   "il": "2026-12-22",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "6387938585": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -3200,8 +3205,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1006059132895,
-   "mid": 4315,
-   "t": 1797955840.0
+   "mid": 4319,
+   "t": 1797956250.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4320,
+   "t": 1797956251.4079196
   }
  ],
  "da_lasciare": [],
@@ -23016,6 +23026,10 @@
    "n": "Riccardo",
    "u": "ragtimestupendo"
   },
+  "7214797231": {
+   "n": "Mec2Zone",
+   "u": "gustavo_lafessa0669"
+  },
   "7215978729": {
    "n": "Ste",
    "u": ""
@@ -26562,30 +26576,16 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:638176863": {
+  "-1006059132895:7214797231": {
    "chat": -1006059132895,
-   "inizio": 1797955840.0,
+   "inizio": 1797956250.0,
    "minuti": 5,
-   "nome": "Djjxizsndkcn",
-   "scadenza": 1797956140.0,
+   "nome": "Mec2Zone",
+   "scadenza": 1797956550.0,
    "target": 20,
-   "uid": 638176863,
-   "username": "hdjdbdjxdhhd",
+   "uid": 7214797231,
+   "username": "gustavo_lafessa0669",
    "video": 0
-  },
-  "-1006059132895:8121366830": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "inizio": 1797955530.0,
-   "minuti": 5,
-   "nome": "Anto",
-   "scadenza": 1797955830.0,
-   "target": 20,
-   "uid": 8121366830,
-   "ultimo_video_ts": 1797955611.0,
-   "username": "blackmambasicily",
-   "video": 20
   }
  },
  "regole": {
@@ -26595,7 +26595,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754776,
+ "ultimo_update": 170754778,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
