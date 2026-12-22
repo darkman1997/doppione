@@ -3337,7 +3337,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4497,
+   "t": 1797978801.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4498,
+   "t": 1797978802.5086677
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -27362,7 +27373,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:7145810320": {
+   "chat": -1006059132895,
+   "inizio": 1797978801.0,
+   "minuti": 5,
+   "nome": "dani_g",
+   "scadenza": 1797979101.0,
+   "target": 20,
+   "uid": 7145810320,
+   "username": "daniigggg",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -27370,7 +27393,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754906,
+ "ultimo_update": 170754907,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
