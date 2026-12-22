@@ -1421,6 +1421,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "6670870718": {
+   "chat": -1006059132895,
+   "il": "2026-12-22",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "6676419990": {
    "chat": -1006059132895,
    "il": "2026-12-22",
@@ -3162,7 +3167,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4267,
+   "t": 1797951097.2905774
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4266,
+   "t": 1797951096.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -26226,7 +26242,30 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:146024680": {
+   "chat": -1006059132895,
+   "inizio": 1797951008.0,
+   "minuti": 5,
+   "nome": "Francesco",
+   "scadenza": 1797951308.0,
+   "target": 20,
+   "uid": 146024680,
+   "username": "dastan194",
+   "video": 0
+  },
+  "-1006059132895:787139704": {
+   "chat": -1006059132895,
+   "inizio": 1797950925.0,
+   "minuti": 5,
+   "nome": "Kazui",
+   "scadenza": 1797951225.0,
+   "target": 20,
+   "uid": 787139704,
+   "username": "kazui1",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -26234,7 +26273,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754733,
+ "ultimo_update": 170754737,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
