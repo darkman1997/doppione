@@ -23689,7 +23689,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:483740787": {
+   "chat": -1006059132895,
+   "inizio": 1797908429.0,
+   "minuti": 5,
+   "nome": "nocaption",
+   "scadenza": 1797908729.0,
+   "target": 20,
+   "uid": 483740787,
+   "username": "greater146",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -23697,7 +23709,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754380,
+ "ultimo_update": 170754381,
  "video_utenti": {
   "-1006059132895:1217885409": 19,
   "-1006059132895:1258612961": 26,
