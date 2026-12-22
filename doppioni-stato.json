@@ -1526,6 +1526,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "683397994": {
+   "chat": -1006059132895,
+   "il": "2026-12-22",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "684100855": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -26636,19 +26641,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:683397994": {
-   "chat": -1006059132895,
-   "inizio": 1797961334.0,
-   "minuti": 5,
-   "nome": "Davide",
-   "scadenza": 1797961634.0,
-   "target": 20,
-   "uid": 683397994,
-   "username": "davide1639",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -26656,7 +26649,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754803,
+ "ultimo_update": 170754804,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
