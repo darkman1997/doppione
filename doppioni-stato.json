@@ -24106,22 +24106,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8075429517": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "inizio": 1797925108.0,
-   "minuti": 5,
-   "nome": ".",
-   "scadenza": 1797925408.0,
-   "target": 20,
-   "uid": 8075429517,
-   "ultimo_video_ts": 1797925211.0,
-   "username": "vdhehee",
-   "video": 22
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
