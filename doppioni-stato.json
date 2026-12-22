@@ -766,6 +766,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "321518902": {
+   "chat": -1006059132895,
+   "il": "2026-12-22",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "322374118": {
    "chat": -1006059132895,
    "il": "2026-12-22",
@@ -3187,7 +3192,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4283,
+   "t": 1797953362.0032887
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4282,
+   "t": 1797953361.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -20654,6 +20670,10 @@
    "n": "S",
    "u": "filippo_champagne"
   },
+  "321518902": {
+   "n": "Alfredo",
+   "u": "genius_realist"
+  },
   "321912580": {
    "n": "Il Notaio",
    "u": "il_notaio"
@@ -26259,7 +26279,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754743,
+ "ultimo_update": 170754745,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
