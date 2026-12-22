@@ -2942,13 +2942,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 4050,
-   "t": 1797932967.3588727
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -20576,7 +20570,7 @@
    "u": "aaaaa124421"
   },
   "509536331": {
-   "n": ".,.",
+   "n": ".,…",
    "u": "tyrgu5"
   },
   "5099131003": {
@@ -25664,7 +25658,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:509536331": {
+   "chat": -1006059132895,
+   "inizio": 1797933223.0,
+   "minuti": 5,
+   "nome": ".,…",
+   "scadenza": 1797933523.0,
+   "target": 20,
+   "uid": 509536331,
+   "username": "tyrgu5",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -25672,7 +25678,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754611,
+ "ultimo_update": 170754613,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
