@@ -3307,7 +3307,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4412,
+   "t": 1797975552.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4413,
+   "t": 1797975553.3662658
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -21564,6 +21575,10 @@
    "n": "Fra",
    "u": "ombrener"
   },
+  "513668817": {
+   "n": "Edoardo⌚️",
+   "u": "edoardo_rpw"
+  },
   "5148425749": {
    "n": ",",
    "u": "hasbullahab"
@@ -26729,7 +26744,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:513668817": {
+   "chat": -1006059132895,
+   "inizio": 1797975552.0,
+   "minuti": 5,
+   "nome": "Edoardo⌚️",
+   "scadenza": 1797975852.0,
+   "target": 20,
+   "uid": 513668817,
+   "username": "edoardo_rpw",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -26737,7 +26764,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754830,
+ "ultimo_update": 170754831,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
