@@ -3202,18 +3202,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 4319,
-   "t": 1797956250.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 4320,
-   "t": 1797956251.4079196
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -26575,19 +26564,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:7214797231": {
-   "chat": -1006059132895,
-   "inizio": 1797956250.0,
-   "minuti": 5,
-   "nome": "Mec2Zone",
-   "scadenza": 1797956550.0,
-   "target": 20,
-   "uid": 7214797231,
-   "username": "gustavo_lafessa0669",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -26595,7 +26572,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754778,
+ "ultimo_update": 170754779,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
