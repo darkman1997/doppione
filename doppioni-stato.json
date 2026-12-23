@@ -3447,7 +3447,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4610,
+   "t": 1798018284.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4611,
+   "t": 1798018285.0463846
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -22385,6 +22396,10 @@
    "n": "Cas",
    "u": "castreee"
   },
+  "494162549": {
+   "n": "Ale",
+   "u": "alex212123"
+  },
   "495592620": {
    "n": "Nurkao",
    "u": "nurkao1"
@@ -27754,7 +27769,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:494162549": {
+   "chat": -1006059132895,
+   "inizio": 1798018284.0,
+   "minuti": 5,
+   "nome": "Ale",
+   "scadenza": 1798018584.0,
+   "target": 20,
+   "uid": 494162549,
+   "username": "alex212123",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -27762,7 +27789,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754973,
+ "ultimo_update": 170754975,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
