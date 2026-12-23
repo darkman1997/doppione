@@ -1031,6 +1031,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "5045616971": {
+   "chat": -1006059132895,
+   "il": "2026-12-23",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5057810873": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -3452,7 +3457,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4617,
+   "t": 1798022446.948099
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4616,
+   "t": 1798022446.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -27771,7 +27787,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754976,
+ "ultimo_update": 170754978,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
