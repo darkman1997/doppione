@@ -2986,6 +2986,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8961373577": {
+   "chat": -1006059132895,
+   "il": "2026-12-23",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8969858430": {
    "chat": -1006059132895,
    "il": "2026-12-22",
@@ -3372,7 +3377,28 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4531,
+   "t": 1797990065.7158067
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4530,
+   "t": 1797990065.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4532,
+   "t": 1797990174.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4533,
+   "t": 1797990174.6903224
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -20852,6 +20878,10 @@
    "n": ".",
    "u": "vuvuvupuntoit"
   },
+  "1489785307": {
+   "n": "alessio",
+   "u": "aliiii055"
+  },
   "1491085901": {
    "n": "Titit",
    "u": ""
@@ -26524,6 +26554,10 @@
    "n": "Redline",
    "u": "vicenza04"
   },
+  "8961373577": {
+   "n": "SPES",
+   "u": "lorenzo281717"
+  },
   "896806673": {
    "n": "ADMIN TOP ARCHIVIO",
    "u": "vip_use01"
@@ -27409,7 +27443,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1489785307": {
+   "chat": -1006059132895,
+   "inizio": 1797990174.0,
+   "minuti": 5,
+   "nome": "alessio",
+   "scadenza": 1797990474.0,
+   "target": 20,
+   "uid": 1489785307,
+   "username": "aliiii055",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -27417,7 +27463,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754922,
+ "ultimo_update": 170754925,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
