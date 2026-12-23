@@ -3457,18 +3457,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 4617,
-   "t": 1798022446.948099
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 4616,
-   "t": 1798022446.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
