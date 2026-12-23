@@ -1826,6 +1826,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "736012785": {
+   "chat": -1006059132895,
+   "il": "2026-12-23",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "736768007": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -27437,19 +27442,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:736012785": {
-   "chat": -1006059132895,
-   "inizio": 1797995106.0,
-   "minuti": 5,
-   "nome": "Din don",
-   "scadenza": 1797995406.0,
-   "target": 20,
-   "uid": 736012785,
-   "username": "raimondooo",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -27457,7 +27450,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170754931,
+ "ultimo_update": 170754932,
  "video_utenti": {
   "-1006059132895:1162729391": 21,
   "-1006059132895:1217885409": 19,
