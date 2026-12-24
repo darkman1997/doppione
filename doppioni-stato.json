@@ -461,6 +461,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1618118127": {
+   "chat": -1006059132895,
+   "il": "2026-12-24",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1630486696": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -3647,7 +3652,28 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 4984,
+   "t": 1798108009.78781
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4983,
+   "t": 1798108009.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4985,
+   "t": 1798108105.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 4986,
+   "t": 1798108105.9105306
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -24444,6 +24470,10 @@
    "n": "Pablo",
    "u": "babush14"
   },
+  "348831330": {
+   "n": "🚬🌱🍫",
+   "u": "sardegnacenter"
+  },
   "351303490": {
    "n": "Zekido",
    "u": "zekido4797"
@@ -30149,7 +30179,19 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:348831330": {
+   "chat": -1006059132895,
+   "inizio": 1798108105.0,
+   "minuti": 5,
+   "nome": "🚬🌱🍫",
+   "scadenza": 1798108405.0,
+   "target": 20,
+   "uid": 348831330,
+   "username": "sardegnacenter",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -30157,7 +30199,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170755258,
+ "ultimo_update": 170755261,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
