@@ -2526,6 +2526,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8378017009": {
+   "chat": -1006059132895,
+   "il": "2026-12-24",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8379895441": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -3532,18 +3537,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 4831,
-   "t": 1798074691.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 4832,
-   "t": 1798074801.6689
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -29375,19 +29369,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8378017009": {
-   "chat": -1006059132895,
-   "inizio": 1798074691.0,
-   "minuti": 5,
-   "nome": "Riccardo",
-   "scadenza": 1798074991.0,
-   "target": 20,
-   "uid": 8378017009,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -29395,7 +29377,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170755157,
+ "ultimo_update": 170755158,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
