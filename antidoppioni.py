@@ -108,7 +108,7 @@ def _testo_regole(chat_id, s: dict) -> str:
     return (
         "📜 <b>Regole del gruppo</b>\n"
         "{}\n"
-        "• È vietato mandare: media pedo, zoofilia e gore, siete pregati di segnalare video/foto rispondendo al messaggio con il comando <code>@admin</code>.\n"
+        "• Siete pregati di segnalare video/foto rispondendo al messaggio con il comando <code>@admin</code>.\n"
         "• È vietato inviare link o username di gruppi, canali o bot (ban automatico).\n"
         "• È vietato inviare video doppioni (vengono cancellati in automatico)"
     ).format(riga_quota)
