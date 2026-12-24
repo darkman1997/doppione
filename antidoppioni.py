@@ -68,15 +68,15 @@ REGOLE_VIDEO_DEFAULT = 50
 REGOLE_MINUTI_DEFAULT = 30
 
 TESTO_BENVENUTO = (
-    "Benvenuto nel gruppo {}, è vietato mandare: media pedo, zoofilia e gore."
+    "Benvenuto nel gruppo {}."
 )
 TESTO_BENVENUTO_QUOTA = (
-    "Benvenuto nel gruppo {}, è vietato mandare: media pedo, zoofilia e gore. "
+    "Benvenuto nel gruppo {}. "
     "Devi mandare almeno <b>{} video entro {} minuti</b> dall'ingresso, altrimenti verrai bannato. "
     "Controllerò i video che invierai, ti avviserò quando avrai raggiunto <b>{} video</b>."
 )
 TESTO_BENVENUTO_RIPRENDI = (
-    "Benvenuto nel gruppo {}, è vietato mandare: media pedo, zoofilia e gore. "
+    "Benvenuto nel gruppo {}. "
     "Riprendi da <b>{}/{}</b> video già inviati: devi mandarne altri <b>{} entro {} minuti</b>, altrimenti verrai bannato. "
     "Controllerò i video che invierai, ti avviserò quando avrai raggiunto <b>{} video</b>."
 )
