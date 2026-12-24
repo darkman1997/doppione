@@ -3416,6 +3416,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "9137036742": {
+   "chat": -1006059132895,
+   "il": "2026-12-24",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "9150781847": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -3434,6 +3439,11 @@
   "9153907824": {
    "chat": -1006059132895,
    "il": "2026-12-21",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "9157809811": {
+   "chat": -1006059132895,
+   "il": "2026-12-24",
    "motivo": "quota video non raggiunta (0/20)"
   },
   "9159778182": {
@@ -3662,28 +3672,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 4993,
-   "t": 1798111855.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 4994,
-   "t": 1798111855.4978113
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 4996,
-   "t": 1798111876.8668928
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 4995,
-   "t": 1798111876.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -30197,30 +30186,7 @@
    "u": "elking234"
   }
  },
- "prove_utenti": {
-  "-1006059132895:9137036742": {
-   "chat": -1006059132895,
-   "inizio": 1798111709.0,
-   "minuti": 5,
-   "nome": "Davide",
-   "scadenza": 1798112009.0,
-   "target": 20,
-   "uid": 9137036742,
-   "username": "kaisersoze85",
-   "video": 0
-  },
-  "-1006059132895:9157809811": {
-   "chat": -1006059132895,
-   "inizio": 1798111855.0,
-   "minuti": 5,
-   "nome": "Gino",
-   "scadenza": 1798112155.0,
-   "target": 20,
-   "uid": 9157809811,
-   "username": "pippofarina11",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -30228,7 +30194,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170755266,
+ "ultimo_update": 170755268,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
