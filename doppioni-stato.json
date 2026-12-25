@@ -6037,7 +6037,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 5300,
+   "t": 1798222008.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 5301,
+   "t": 1798222009.5026696
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -68135,6 +68146,10 @@
    "n": "Senza",
    "u": "dimonzoul88"
   },
+  "1074246018": {
+   "n": "stocazzo",
+   "u": ""
+  },
   "1075297118": {
    "n": "Jr",
    "u": "dutchd"
@@ -77692,7 +77707,19 @@
    "u": "fra12idiri389"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1074246018": {
+   "chat": -1006059132895,
+   "inizio": 1798222008.0,
+   "minuti": 5,
+   "nome": "stocazzo",
+   "scadenza": 1798222308.0,
+   "target": 20,
+   "uid": 1074246018,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -77700,7 +77727,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170760948,
+ "ultimo_update": 170760949,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
