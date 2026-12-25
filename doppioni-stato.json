@@ -6002,18 +6002,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 5222,
-   "t": 1798196773.7130141
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 5221,
-   "t": 1798196773.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -75823,6 +75812,10 @@
    "n": "Rob",
    "u": "robbbbbbbbbbbbbbbbbbbbbbbbbbb"
   },
+  "8793718592": {
+   "n": "Genny",
+   "u": ""
+  },
   "8795933192": {
    "n": "gi",
    "u": "gi19271"
@@ -77572,7 +77565,19 @@
    "u": "fra12idiri389"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:8793718592": {
+   "chat": -1006059132895,
+   "inizio": 1798197069.0,
+   "minuti": 5,
+   "nome": "Genny",
+   "scadenza": 1798197369.0,
+   "target": 20,
+   "uid": 8793718592,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -77580,7 +77585,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170760894,
+ "ultimo_update": 170760895,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
