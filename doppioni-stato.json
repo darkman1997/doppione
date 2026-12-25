@@ -78475,22 +78475,7 @@
    "u": "fra12idiri389"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8677680938": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "inizio": 1798232909.0,
-   "minuti": 5,
-   "nome": "Pietro",
-   "scadenza": 1798233209.0,
-   "target": 20,
-   "uid": 8677680938,
-   "ultimo_video_ts": 1798233114.0,
-   "username": "p13tro1",
-   "video": 44
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
