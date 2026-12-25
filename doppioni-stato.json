@@ -2106,6 +2106,11 @@
    "il": "2026-12-24",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "542498678": {
+   "chat": -1006059132895,
+   "il": "2026-12-25",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5439094652": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -6007,18 +6012,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 5227,
-   "t": 1798198653.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 5228,
-   "t": 1798198653.8756123
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -77581,19 +77575,7 @@
    "u": "fra12idiri389"
   }
  },
- "prove_utenti": {
-  "-1006059132895:542498678": {
-   "chat": -1006059132895,
-   "inizio": 1798198653.0,
-   "minuti": 5,
-   "nome": "boh",
-   "scadenza": 1798198953.0,
-   "target": 20,
-   "uid": 542498678,
-   "username": "fuck_your_mam",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -77601,7 +77583,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170760897,
+ "ultimo_update": 170760899,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
