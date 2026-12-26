@@ -6102,7 +6102,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 5470,
+   "t": 1798248746.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 5471,
+   "t": 1798248746.6904087
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -71293,6 +71304,10 @@
    "n": "Tiz",
    "u": "ab15052015"
   },
+  "464593132": {
+   "n": "M989",
+   "u": "ogoohoh"
+  },
   "464917438": {
    "n": "Aoooo",
    "u": "daye_2101"
@@ -78530,7 +78545,19 @@
    "u": "fra12idiri389"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:464593132": {
+   "chat": -1006059132895,
+   "inizio": 1798248746.0,
+   "minuti": 5,
+   "nome": "M989",
+   "scadenza": 1798249046.0,
+   "target": 20,
+   "uid": 464593132,
+   "username": "ogoohoh",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -78538,7 +78565,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170761088,
+ "ultimo_update": 170761089,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
