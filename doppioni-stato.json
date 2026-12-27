@@ -9249,7 +9249,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 6175,
+   "t": 1798401041.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 6176,
+   "t": 1798401042.6240015
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -132542,6 +132553,10 @@
    "n": "CL",
    "u": "ilpred16"
   },
+  "360967387": {
+   "n": "✈️✈️",
+   "u": "siamosolonoi56565656"
+  },
   "361475200": {
    "n": "S",
    "u": "sam_03455"
@@ -141939,7 +141954,19 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:360967387": {
+   "chat": -1006059132895,
+   "inizio": 1798401041.0,
+   "minuti": 5,
+   "nome": "✈️✈️",
+   "scadenza": 1798401341.0,
+   "target": 20,
+   "uid": 360967387,
+   "username": "siamosolonoi56565656",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -141947,7 +141974,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170770524,
+ "ultimo_update": 170770525,
  "video_utenti": {
   "-1005609641279:1005365365": 65,
   "-1005609641279:1022886413": 2,
