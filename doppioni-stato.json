@@ -9259,13 +9259,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005609641279,
-   "mid": 10979,
-   "t": 1798401905.678523
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -142884,19 +142878,6 @@
    "username": "yupiter2525",
    "video": 0
   },
-  "-1005609641279:5401505876": {
-   "avviso_5m_inviato": false,
-   "chat": -1005609641279,
-   "inizio": 1798401634.0,
-   "minuti": 30,
-   "nome": "Ema",
-   "scadenza": 1798403434.0,
-   "target": 50,
-   "uid": 5401505876,
-   "ultimo_video_ts": 1798401840.0,
-   "username": "ema1551",
-   "video": 41
-  },
   "-1005609641279:5421686726": {
    "chat": -1005609641279,
    "inizio": 1798401649.0,
@@ -143400,7 +143381,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170770640,
+ "ultimo_update": 170770641,
  "video_utenti": {
   "-1005609641279:1005365365": 65,
   "-1005609641279:1022886413": 2,
