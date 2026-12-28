@@ -10209,6 +10209,11 @@
    "il": "2026-12-22",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "9174885629": {
+   "chat": -1006059132895,
+   "il": "2026-12-28",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "9178028014": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -10884,13 +10889,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 6387,
-   "t": 1798451298.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -167716,7 +167715,7 @@
    "video": 0
   },
   "-1005609641279:7719536251": {
-   "avviso_5m_inviato": false,
+   "avviso_5m_inviato": true,
    "chat": -1005609641279,
    "inizio": 1798451002.0,
    "minuti": 30,
@@ -167750,6 +167749,17 @@
    "username": "hiiwow9",
    "video": 0
   },
+  "-1005609641279:9029478590": {
+   "chat": -1005609641279,
+   "inizio": 1798451514.0,
+   "minuti": 30,
+   "nome": "O",
+   "scadenza": 1798453314.0,
+   "target": 50,
+   "uid": 9029478590,
+   "username": "ocselle",
+   "video": 0
+  },
   "-1005609641279:974587849": {
    "chat": -1005609641279,
    "inizio": 1798450469.0,
@@ -167760,17 +167770,6 @@
    "uid": 974587849,
    "username": "ass0ys",
    "video": 0
-  },
-  "-1006059132895:9174885629": {
-   "chat": -1006059132895,
-   "inizio": 1798451133.0,
-   "minuti": 5,
-   "nome": "Diego",
-   "scadenza": 1798451433.0,
-   "target": 20,
-   "uid": 9174885629,
-   "username": "secretsaltaclaus",
-   "video": 0
   }
  },
  "regole": {
@@ -167780,7 +167779,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170774818,
+ "ultimo_update": 170774820,
  "video_utenti": {
   "-1005609641279:1005365365": 65,
   "-1005609641279:1012871019": 46,
