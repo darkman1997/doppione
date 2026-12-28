@@ -176394,22 +176394,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:7161874022": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "inizio": 1798494572.0,
-   "minuti": 5,
-   "nome": "Paolo",
-   "scadenza": 1798494872.0,
-   "target": 20,
-   "uid": 7161874022,
-   "ultimo_video_ts": 1798494791.0,
-   "username": "",
-   "video": 20
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
