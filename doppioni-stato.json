@@ -1936,6 +1936,11 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "1842997395": {
+   "chat": -1006059132895,
+   "il": "2026-12-28",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "185270006": {
    "chat": -1005609641279,
    "il": "2026-12-28",
@@ -7776,6 +7781,11 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "812693972": {
+   "chat": -1006059132895,
+   "il": "2026-12-28",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "812898558": {
    "chat": -1005696851457,
    "il": "2026-12-24",
@@ -11502,28 +11512,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 6723,
-   "t": 1798495806.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 6724,
-   "t": 1798495807.1345572
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 6725,
-   "t": 1798495912.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 6726,
-   "t": 1798495912.5827737
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -176415,30 +176404,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:1842997395": {
-   "chat": -1006059132895,
-   "inizio": 1798495912.0,
-   "minuti": 5,
-   "nome": "Dipinto…;",
-   "scadenza": 1798496212.0,
-   "target": 20,
-   "uid": 1842997395,
-   "username": "calabrian_royalist",
-   "video": 0
-  },
-  "-1006059132895:812693972": {
-   "chat": -1006059132895,
-   "inizio": 1798495806.0,
-   "minuti": 5,
-   "nome": "ghhdjdh",
-   "scadenza": 1798496106.0,
-   "target": 20,
-   "uid": 812693972,
-   "username": "gfggfjfx",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -176446,7 +176412,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170776442,
+ "ultimo_update": 170776444,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
