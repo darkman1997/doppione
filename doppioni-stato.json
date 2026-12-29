@@ -6461,6 +6461,11 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "7366315202": {
+   "chat": -1006059132895,
+   "il": "2026-12-29",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "736768007": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -11619,7 +11624,7 @@
    "stato": "administrator"
   }
  },
- "cancellati": 5944,
+ "cancellati": 5945,
  "chats": {
   "-1006059132895": {
    "tipo": "supergroup",
@@ -11630,8 +11635,33 @@
  "da_cancellare_3m": [
   {
    "chat": -1006059132895,
-   "mid": 7139,
-   "t": 1798552521.8535638
+   "mid": 7146,
+   "t": 1798552958.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7147,
+   "t": 1798552959.3873775
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7149,
+   "t": 1798552993.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7150,
+   "t": 1798552993.9164572
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7151,
+   "t": 1798553018.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7152,
+   "t": 1798553020.089697
   }
  ],
  "da_lasciare": [],
@@ -179265,32 +179295,30 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:7366315202": {
+  "-1006059132895:1174020738": {
    "chat": -1006059132895,
-   "inizio": 1798552396.0,
+   "inizio": 1798552993.0,
    "minuti": 5,
-   "nome": "Enon",
-   "scadenza": 1798552696.0,
-   "scadenza_originale": 1798552696.0,
+   "nome": "Gabriele",
+   "scadenza": 1798553293.0,
+   "scadenza_originale": 1798553293.0,
    "target": 20,
-   "uid": 7366315202,
-   "username": "enon12345",
+   "uid": 1174020738,
+   "username": "lelegnomo",
    "video": 0
   },
-  "-1006059132895:905180887": {
-   "avviso_5m_inviato": false,
+  "-1006059132895:8669144806": {
+   "avviso_pre_ban_scadenza": 1798553078.0,
    "chat": -1006059132895,
-   "completato": true,
-   "inizio": 1798552385.0,
+   "inizio": 1798552778.0,
    "minuti": 5,
-   "nome": "Lele",
-   "scadenza": 1798553285.0,
-   "scadenza_originale": 1798552685.0,
+   "nome": "enea",
+   "scadenza": 1798553078.0,
+   "scadenza_originale": 1798553078.0,
    "target": 20,
-   "uid": 905180887,
-   "ultimo_video_ts": 1798552441.0,
-   "username": "",
-   "video": 33
+   "uid": 8669144806,
+   "username": "ene_227",
+   "video": 0
   }
  },
  "regole": {
@@ -179300,7 +179328,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170776781,
+ "ultimo_update": 170776787,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 35,
