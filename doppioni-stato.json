@@ -10171,6 +10171,11 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (36/50)"
   },
+  "8964982514": {
+   "chat": -1006059132895,
+   "il": "2026-12-29",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "896616427": {
    "chat": -1005696851457,
    "il": "2026-12-24",
@@ -11512,7 +11517,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 6736,
+   "t": 1798515649.4404056
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 6735,
+   "t": 1798515648.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -174695,6 +174711,10 @@
    "n": ".",
    "u": "hatahja"
   },
+  "8964982514": {
+   "n": "Gigi",
+   "u": "gigipasticci"
+  },
   "896616427": {
    "n": "…",
    "u": "marcolkr"
@@ -176416,7 +176436,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170776446,
+ "ultimo_update": 170776448,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 21,
