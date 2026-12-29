@@ -61,6 +61,7 @@ ESTENSIONE_VIDEO_SEC = 300  # ogni video valido sposta la scadenza quota di 5 mi
 ESTENSIONE_MAX_SEC = 600  # tetto totale: la scadenza si allunga al massimo di 10 minuti
 AVVISO_PRE_BAN_SEC = 60  # avviso taggato 1 minuto prima della scadenza quota
 MARGINE_POST_AVVISO_SEC = 60  # se l'avviso parte a scadenza già passata, 1 minuto prima del ban
+AVVISO_DOPPIONE_SEC = 60  # anti-spam: massimo un avviso doppione per utente al minuto
 CANCELLA_MAX_LOTE = 25
 ADMIN_CACHE_SEC = 300
 RUOLO_CACHE_SEC = 60
@@ -1459,6 +1460,46 @@ def controlla_link_e_username(msg: dict, s: dict) -> bool:
 # Controllo video doppioni in gruppo
 # --------------------------------------------------------------------------
 
+def avvisa_doppione_prova(msg: dict, s: dict) -> None:
+    """Avvisa taggandolo l'utente in prova a cui e' stato cancellato un doppione.
+
+    I doppioni non contano per la quota: senza avviso l'utente puo' credere
+    di aver mandato abbastanza video e invece restare sotto quota. Massimo
+    un avviso al minuto per utente, cosi' una raffica di doppioni non
+    inonda il gruppo. Nessun avviso fuori prova o a quota completata.
+    """
+    chat = msg.get("chat") or {}
+    chat_id = chat.get("id")
+    u = msg.get("from") or {}
+    uid = u.get("id")
+    if not chat_id or not uid or int(uid) in (777000, 1087968824):
+        return
+    chiave = "{}:{}".format(chat_id, int(uid))
+    prova = (s.get("prove_utenti") or {}).get(chiave)
+    if not prova or prova.get("completato"):
+        return
+    target = int(prova.get("target") or REGOLE_VIDEO_DEFAULT)
+    fatti = int((s.get("video_utenti") or {}).get(chiave) or prova.get("video") or 0)
+    if fatti >= target:
+        return
+    t_msg = float(msg.get("date") or time.time())
+    ultimo = float(prova.get("ultimo_avviso_doppione_ts") or 0)
+    if ultimo and t_msg - ultimo < AVVISO_DOPPIONE_SEC:
+        return
+    mancanti = target - fatti
+    mid_avv = _invia(
+        "⚠️ {}, il video che hai appena mandato era un <b>doppione</b> ed è stato "
+        "cancellato: <b>non conta</b> per la quota. Finora hai <b>{}/{}</b> video "
+        "validi, te ne mancano ancora <b>{}</b>.".format(
+            menzione(u), fatti, target, mancanti
+        ),
+        chat_id,
+    )
+    if mid_avv:
+        prova["ultimo_avviso_doppione_ts"] = t_msg
+        _programma_cancellazione_3m(chat_id, mid_avv, s, t_msg=time.time())
+
+
 def gestisci_video(msg: dict, s: dict) -> bool:
     chat = msg.get("chat") or {}
     chat_id = chat.get("id")
@@ -1488,6 +1529,7 @@ def gestisci_video(msg: dict, s: dict) -> bool:
     if _elimina_o_accoda(chat_id, msg.get("message_id"), s):
         s["cancellati"] = int(s.get("cancellati") or 0) + 1
         print("doppione cancellato in {} (msg {}, motivo {})".format(chat_id, msg.get("message_id"), doppio))
+        avvisa_doppione_prova(msg, s)
     return False
 
 
