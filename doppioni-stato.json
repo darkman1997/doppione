@@ -180765,25 +180765,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:656182941": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 6,
-   "inizio": 1798573046.0,
-   "inviati_totali": 26,
-   "minuti": 5,
-   "nome": "Chest",
-   "scadenza": 1798573946.0,
-   "scadenza_originale": 1798573346.0,
-   "target": 20,
-   "uid": 656182941,
-   "ultimo_video_ts": 1798573574.0,
-   "username": "sa233778",
-   "video": 20
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
