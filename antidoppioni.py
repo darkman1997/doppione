@@ -57,6 +57,10 @@ META_BUCKET_MAX = 2500
 ARRETRATO_MAX = 14400  # secondi: messaggi più vecchi (4 ore) vengono ignorati
 AUTO_ELIMINA_SEC = 180  # 3 minuti: elimina messaggi di servizio e di benvenuto
 AVVISO_VIDEO_SEC = 300  # 5 minuti dall'ultimo video: avvisa se ha finito o meno
+ESTENSIONE_VIDEO_SEC = 300  # ogni video valido sposta la scadenza quota di 5 minuti
+ESTENSIONE_MAX_SEC = 600  # tetto totale: la scadenza si allunga al massimo di 10 minuti
+AVVISO_PRE_BAN_SEC = 60  # avviso taggato 1 minuto prima della scadenza quota
+MARGINE_POST_AVVISO_SEC = 60  # se l'avviso parte a scadenza già passata, 1 minuto prima del ban
 CANCELLA_MAX_LOTE = 25
 ADMIN_CACHE_SEC = 300
 RUOLO_CACHE_SEC = 60
@@ -73,11 +77,13 @@ TESTO_BENVENUTO = (
 TESTO_BENVENUTO_QUOTA = (
     "Benvenuto nel gruppo {}. "
     "Devi mandare almeno <b>{} video entro {} minuti</b> dall'ingresso, altrimenti verrai bannato. "
+    "Ogni video che mandi ti dà <b>5 minuti in più</b>, fino a un massimo di <b>10 minuti extra</b>. "
     "Controllerò i video che invierai, ti avviserò quando avrai raggiunto <b>{} video</b>."
 )
 TESTO_BENVENUTO_RIPRENDI = (
     "Benvenuto nel gruppo {}. "
     "Riprendi da <b>{}/{}</b> video già inviati: devi mandarne altri <b>{} entro {} minuti</b>, altrimenti verrai bannato. "
+    "Ogni video che mandi ti dà <b>5 minuti in più</b>, fino a un massimo di <b>10 minuti extra</b>. "
     "Controllerò i video che invierai, ti avviserò quando avrai raggiunto <b>{} video</b>."
 )
 
@@ -101,7 +107,8 @@ def _testo_regole(chat_id, s: dict) -> str:
     cfg = _regola_chat(chat_id, s)
     if cfg["attiva"]:
         riga_quota = (
-            "• Gli utenti verranno bannati se non inviano almeno <b>{} video entro {} minuti</b> dall'ingresso."
+            "• Gli utenti verranno bannati se non inviano almeno <b>{} video entro {} minuti</b> dall'ingresso "
+            "(ogni video inviato dà <b>5 minuti in più</b>, fino a un massimo di <b>10 minuti extra</b>; prima del ban arriva un avviso)."
         ).format(cfg["video"], cfg["minuti"])
     else:
         riga_quota = "• Nessun limite minimo di video all'ingresso (controllo disattivato)."
@@ -1525,12 +1532,29 @@ def gestisci_ingressi_e_uscite_prova(msg: dict, s: dict) -> None:
             "uid": int(uid),
             "inizio": t_msg,
             "scadenza": t_msg + cfg["minuti"] * 60,
+            "scadenza_originale": t_msg + cfg["minuti"] * 60,
             "target": cfg["video"],
             "minuti": cfg["minuti"],
             "video": gia_fatti,
             "nome": nome_utente(u),
             "username": (u.get("username") or "").lower(),
         }
+
+
+def _scadenza_originale(prova: dict) -> float:
+    """Scadenza iniziale della prova, base per il tetto di estensione.
+
+    Le prove gia' in corso nello stato live possono non avere il campo:
+    in quel caso si ricava da inizio + minuti della regola.
+    """
+    originale = float(prova.get("scadenza_originale") or 0)
+    if originale > 0:
+        return originale
+    inizio = float(prova.get("inizio") or 0)
+    minuti = int(prova.get("minuti") or REGOLE_MINUTI_DEFAULT)
+    if inizio > 0:
+        return inizio + minuti * 60
+    return float(prova.get("scadenza") or 0)
 
 
 def conta_video_prova(msg: dict, s: dict) -> None:
@@ -1553,8 +1577,26 @@ def conta_video_prova(msg: dict, s: dict) -> None:
     if not prova:
         return
     prova["video"] = totale
-    prova["ultimo_video_ts"] = float(msg.get("date") or time.time())
+    t_video = float(msg.get("date") or time.time())
+    prova["ultimo_video_ts"] = t_video
     prova["avviso_5m_inviato"] = False
+    # Ogni video arrivato prima della scadenza la sposta di 5 minuti in avanti
+    # (solo finche' la quota non e' completata): chi sta mandando video non
+    # viene bannato mentre carica. L'allungamento totale non puo' pero'
+    # superare 10 minuti rispetto alla scadenza originale. Se la scadenza
+    # si sposta davvero puo' ricevere un nuovo avviso pre-ban, quindi si
+    # azzera il segno dell'avviso gia' mandato.
+    target_pre = int(prova.get("target") or REGOLE_VIDEO_DEFAULT)
+    scadenza = float(prova.get("scadenza") or 0)
+    if not prova.get("completato") and totale < target_pre and scadenza > t_video:
+        originale = _scadenza_originale(prova)
+        if originale > 0:
+            prova["scadenza_originale"] = originale
+        tetto = originale + ESTENSIONE_MAX_SEC if originale > 0 else scadenza + ESTENSIONE_VIDEO_SEC
+        nuova_scadenza = min(scadenza + ESTENSIONE_VIDEO_SEC, tetto)
+        if nuova_scadenza > scadenza:
+            prova["scadenza"] = nuova_scadenza
+            prova.pop("avviso_pre_ban_scadenza", None)
     if u.get("first_name"):
         prova["nome"] = nome_utente(u)
     if u.get("username"):
@@ -1632,7 +1674,12 @@ def controlla_scadenze_prove(s: dict) -> None:
     adesso = time.time()
     for chiave, prova in list(prove.items()):
         scadenza = float(prova.get("scadenza") or 0)
-        if adesso < scadenza:
+        # Si entra in azione 1 minuto prima della scadenza, per l'avviso pre-ban.
+        if adesso < scadenza - AVVISO_PRE_BAN_SEC:
+            continue
+        # Avviso gia' mandato per questa scadenza e tempo non ancora scaduto:
+        # niente da fare finche' non arriva la scadenza (o un video la sposta).
+        if adesso < scadenza and float(prova.get("avviso_pre_ban_scadenza") or 0) == scadenza:
             continue
         chat_id = prova.get("chat")
         uid = prova.get("uid")
@@ -1668,6 +1715,29 @@ def controlla_scadenze_prove(s: dict) -> None:
         if not _bot_puo_bannare(chat_id, s):
             print("quota non raggiunta per {} in {} ma mancano i permessi di ban".format(uid, chat_id))
             prove.pop(chiave, None)
+            continue
+        # Avviso pre-ban: nessuno viene bannato senza essere stato taggato prima.
+        # Parte 1 minuto prima della scadenza, una volta per scadenza. Se la
+        # scadenza e' gia' passata senza avviso (bot ripartito, sessione
+        # saltata), l'avviso parte subito e la scadenza slitta di 1 minuto.
+        if float(prova.get("avviso_pre_ban_scadenza") or 0) != scadenza:
+            if adesso >= scadenza:
+                scadenza = adesso + MARGINE_POST_AVVISO_SEC
+                prova["scadenza"] = scadenza
+            prova["avviso_pre_ban_scadenza"] = scadenza
+            u_info = {"id": int(uid), "first_name": prova.get("nome") or "utente", "username": prova.get("username") or ""}
+            mancanti = target - fatti
+            rimasti_sec = max(1, int(round(scadenza - adesso)))
+            mid_avv = _invia(
+                "⚠️ {}, ti mancano <b>{}</b> video per raggiungere la quota ({}/{}): "
+                "hai circa <b>{} secondi</b>, altrimenti verrai bannato. "
+                "Ogni video che mandi ti dà 5 minuti in più, fino a un massimo di 10 minuti extra.".format(
+                    menzione(u_info), mancanti, fatti, target, rimasti_sec
+                ),
+                chat_id,
+            )
+            if mid_avv:
+                _programma_cancellazione_3m(chat_id, mid_avv, s, t_msg=time.time())
             continue
         try:
             tg("banChatMember", chat_id=chat_id, user_id=int(uid))
@@ -2010,10 +2080,12 @@ def comandi(msg: dict, s: dict) -> None:
                     p_val["target"] = n_video
                     p_val["minuti"] = n_minuti
                     p_val["scadenza"] = float(p_val.get("inizio") or time.time()) + n_minuti * 60
+                    p_val["scadenza_originale"] = p_val["scadenza"]
+                    p_val.pop("avviso_pre_ban_scadenza", None)
                     if int(p_val.get("video") or 0) >= n_video:
                         s["prove_utenti"].pop(k, None)
             _invia(
-                "✅ Regola impostata: ogni nuovo utente deve inviare almeno <b>{} video</b> entro <b>{} minuti</b> dall'ingresso, altrimenti verrà bannato.".format(
+                "✅ Regola impostata: ogni nuovo utente deve inviare almeno <b>{} video</b> entro <b>{} minuti</b> dall'ingresso, altrimenti verrà bannato. Ogni video inviato dà 5 minuti in più, fino a un massimo di 10 minuti extra, e prima del ban arriva un avviso.".format(
                     n_video, n_minuti
                 ),
                 chat_id,
