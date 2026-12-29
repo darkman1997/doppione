@@ -1460,13 +1460,30 @@ def controlla_link_e_username(msg: dict, s: dict) -> bool:
 # Controllo video doppioni in gruppo
 # --------------------------------------------------------------------------
 
-def avvisa_doppione_prova(msg: dict, s: dict) -> None:
-    """Avvisa taggandolo l'utente in prova a cui e' stato cancellato un doppione.
+def _contatori_inviati(prova: dict, fatti_validi: int) -> tuple[int, int]:
+    """Totale video inviati e doppioni cancellati registrati nella prova.
 
-    I doppioni non contano per la quota: senza avviso l'utente puo' credere
-    di aver mandato abbastanza video e invece restare sotto quota. Massimo
-    un avviso al minuto per utente, cosi' una raffica di doppioni non
-    inonda il gruppo. Nessun avviso fuori prova o a quota completata.
+    Le prove gia' in corso nello stato live possono non avere i campi:
+    in quel caso si parte dai video validi attuali (i doppioni cancellati
+    prima di questa modifica non sono recuperabili) e si conta da li'.
+    """
+    doppioni = int(prova.get("doppioni_cancellati") or 0)
+    if prova.get("inviati_totali") is None:
+        prova["inviati_totali"] = fatti_validi + doppioni
+    prova["doppioni_cancellati"] = doppioni
+    return int(prova["inviati_totali"]), doppioni
+
+
+def avvisa_doppione_prova(msg: dict, s: dict) -> None:
+    """Registra un doppione cancellato e avvisa solo a quota totale raggiunta.
+
+    I doppioni non contano per la quota, ma l'avviso non parte ai primi
+    doppioni: parte solo quando l'utente ha inviato in totale (validi +
+    doppioni cancellati) un numero di video pari alla quota e i validi
+    sono ancora sotto quota, cioe' quando puo' credere di aver finito e
+    invece gli mancano ancora video. Dopo l'avviso, altri doppioni possono
+    farne partire uno nuovo, massimo uno al minuto per utente. Nessun
+    avviso fuori prova o a quota completata.
     """
     chat = msg.get("chat") or {}
     chat_id = chat.get("id")
@@ -1482,16 +1499,23 @@ def avvisa_doppione_prova(msg: dict, s: dict) -> None:
     fatti = int((s.get("video_utenti") or {}).get(chiave) or prova.get("video") or 0)
     if fatti >= target:
         return
+    inviati, doppioni = _contatori_inviati(prova, fatti)
+    inviati += 1
+    doppioni += 1
+    prova["inviati_totali"] = inviati
+    prova["doppioni_cancellati"] = doppioni
+    if inviati < target:
+        return
     t_msg = float(msg.get("date") or time.time())
     ultimo = float(prova.get("ultimo_avviso_doppione_ts") or 0)
     if ultimo and t_msg - ultimo < AVVISO_DOPPIONE_SEC:
         return
     mancanti = target - fatti
     mid_avv = _invia(
-        "⚠️ {}, il video che hai appena mandato era un <b>doppione</b> ed è stato "
-        "cancellato: <b>non conta</b> per la quota. Finora hai <b>{}/{}</b> video "
-        "validi, te ne mancano ancora <b>{}</b>.".format(
-            menzione(u), fatti, target, mancanti
+        "⚠️ {}, hai inviato <b>{}</b> video ma <b>{}</b> sono stati cancellati "
+        "perché <b>doppioni</b> e <b>non contano</b> per la quota. Hai "
+        "<b>{}/{}</b> video validi, te ne mancano ancora <b>{}</b>.".format(
+            menzione(u), inviati, doppioni, fatti, target, mancanti
         ),
         chat_id,
     )
@@ -1578,6 +1602,8 @@ def gestisci_ingressi_e_uscite_prova(msg: dict, s: dict) -> None:
             "target": cfg["video"],
             "minuti": cfg["minuti"],
             "video": gia_fatti,
+            "inviati_totali": gia_fatti,
+            "doppioni_cancellati": 0,
             "nome": nome_utente(u),
             "username": (u.get("username") or "").lower(),
         }
@@ -1619,6 +1645,11 @@ def conta_video_prova(msg: dict, s: dict) -> None:
     if not prova:
         return
     prova["video"] = totale
+    # Totale inviati (validi + doppioni cancellati): serve per avvisare
+    # solo quando il totale raggiunge la quota ma i validi sono sotto.
+    # Per le prove senza i campi si parte dai validi prima di questo video.
+    inviati, _doppioni = _contatori_inviati(prova, totale - 1)
+    prova["inviati_totali"] = inviati + 1
     t_video = float(msg.get("date") or time.time())
     prova["ultimo_video_ts"] = t_video
     prova["avviso_5m_inviato"] = False
