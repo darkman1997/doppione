@@ -5541,11 +5541,6 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (0/20)"
   },
-  "656182941": {
-   "chat": -1006059132895,
-   "il": "2026-12-29",
-   "motivo": "quota video non raggiunta (0/20)"
-  },
   "656489444": {
    "chat": -1005609641279,
    "il": "2026-12-27",
@@ -11687,7 +11682,28 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 7569,
+   "t": 1798573046.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7570,
+   "t": 1798573047.3302886
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7571,
+   "t": 1798573057.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7572,
+   "t": 1798573058.1953845
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -180490,7 +180506,36 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:656182941": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798573046.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Chest",
+   "scadenza": 1798573346.0,
+   "scadenza_originale": 1798573346.0,
+   "target": 20,
+   "uid": 656182941,
+   "username": "sa233778",
+   "video": 0
+  },
+  "-1006059132895:846729484": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798573057.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Antonio",
+   "scadenza": 1798573357.0,
+   "scadenza_originale": 1798573357.0,
+   "target": 20,
+   "uid": 846729484,
+   "username": "sonoionorman",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -180498,7 +180543,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170777134,
+ "ultimo_update": 170777137,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 35,
