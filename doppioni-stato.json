@@ -11657,7 +11657,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 7356,
+   "t": 1798555762.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 7357,
+   "t": 1798555763.6613827
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -179870,7 +179881,22 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1943814901": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798555762.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Mauro",
+   "scadenza": 1798556062.0,
+   "scadenza_originale": 1798556062.0,
+   "target": 20,
+   "uid": 1943814901,
+   "username": "ziocaro99",
+   "video": 0
+  }
+ },
  "regole": {
   "-1006059132895": {
    "attiva": true,
@@ -179878,7 +179904,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170776955,
+ "ultimo_update": 170776956,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1162729391": 35,
