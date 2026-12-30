@@ -12144,7 +12144,28 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 10654,
+   "t": 1798668635.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 10655,
+   "t": 1798668636.242083
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 10656,
+   "t": 1798668668.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 10657,
+   "t": 1798668669.2053988
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -185140,6 +185161,10 @@
    "n": "Alessandroo",
    "u": "alessandrooo_99"
   },
+  "409201775": {
+   "n": "Max",
+   "u": "macs000000"
+  },
   "409228643": {
    "n": "el chapo",
    "u": "elchapo129"
@@ -196093,7 +196118,36 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:409201775": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798668668.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Max",
+   "scadenza": 1798668968.0,
+   "scadenza_originale": 1798668968.0,
+   "target": 20,
+   "uid": 409201775,
+   "username": "macs000000",
+   "video": 0
+  },
+  "-1006059132895:709464274": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798668635.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "MusicLife",
+   "scadenza": 1798668935.0,
+   "scadenza_originale": 1798668935.0,
+   "target": 20,
+   "uid": 709464274,
+   "username": "neverstory_100",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -196106,7 +196160,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170779841,
+ "ultimo_update": 170779843,
  "video_utenti": {
   "-1003600771044:1136538178": 26,
   "-1006059132895:1060089406": 13,
