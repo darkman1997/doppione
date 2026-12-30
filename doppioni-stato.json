@@ -12194,7 +12194,28 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 10795,
+   "t": 1798674325.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 10796,
+   "t": 1798674326.3003879
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 10797,
+   "t": 1798674381.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 10798,
+   "t": 1798674381.6529996
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -182368,6 +182389,10 @@
    "n": "P",
    "u": ""
   },
+  "1119052522": {
+   "n": ".",
+   "u": "o00o0009"
+  },
   "1119505964": {
    "n": "I",
    "u": "lamanod"
@@ -190776,6 +190801,10 @@
    "n": "Kenblok",
    "u": ""
   },
+  "7797610001": {
+   "n": "ahbcfjb",
+   "u": ""
+  },
   "7797875280": {
    "n": "Antony",
    "u": "tuonoimpennato"
@@ -196577,7 +196606,36 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1119052522": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798674381.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": ".",
+   "scadenza": 1798674681.0,
+   "scadenza_originale": 1798674681.0,
+   "target": 20,
+   "uid": 1119052522,
+   "username": "o00o0009",
+   "video": 0
+  },
+  "-1006059132895:7797610001": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798674325.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "ahbcfjb",
+   "scadenza": 1798674625.0,
+   "scadenza_originale": 1798674625.0,
+   "target": 20,
+   "uid": 7797610001,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -196590,7 +196648,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170779948,
+ "ultimo_update": 170779950,
  "video_utenti": {
   "-1003600771044:1136538178": 26,
   "-1006059132895:1060089406": 13,
