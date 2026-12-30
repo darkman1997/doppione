@@ -1383,12 +1383,15 @@ def _tipo_chat_username(uname: str) -> str:
     return tipo
 
 
-def _trova_link_o_username_vietato(msg: dict) -> str | None:
+def _trova_link_o_username_vietato(msg: dict, solo_caption: bool = False) -> str | None:
     bot_uname = (_mio_bot().get("username") or "").lower()
-    blocchi = [
-        (msg.get("text") or "", msg.get("entities") or []),
-        (msg.get("caption") or "", msg.get("caption_entities") or []),
-    ]
+    if solo_caption:
+        blocchi = [(msg.get("caption") or "", msg.get("caption_entities") or [])]
+    else:
+        blocchi = [
+            (msg.get("text") or "", msg.get("entities") or []),
+            (msg.get("caption") or "", msg.get("caption_entities") or []),
+        ]
     for testo, entities in blocchi:
         if not testo and not entities:
             continue
@@ -1417,8 +1420,21 @@ def _trova_link_o_username_vietato(msg: dict) -> str | None:
     return None
 
 
+def _ha_media(msg: dict) -> bool:
+    return any(msg.get(campo) for campo in (
+        "video", "animation", "video_note", "photo", "document", "audio", "voice",
+    ))
+
+
 def controlla_link_e_username(msg: dict, s: dict) -> bool:
-    """Se un non-admin scrive link o username di gruppi/bot, cancella il messaggio e banna l'utente."""
+    """Link/username vietati: nei messaggi di testo cancella e banna.
+
+    Se il link si trova solo nella descrizione (caption) di un video o
+    altro media, elimina solo quel messaggio senza bannare l'utente:
+    il video non conta per la quota e non estende la scadenza.
+    Ritorna True se il messaggio e' stato gestito (ban o sola
+    cancellazione), cosi' il chiamante salta conteggio quota e doppioni.
+    """
     chat = msg.get("chat") or {}
     if chat.get("type") not in ("group", "supergroup"):
         return False
@@ -1434,6 +1450,12 @@ def controlla_link_e_username(msg: dict, s: dict) -> bool:
     motivo = _trova_link_o_username_vietato(msg)
     if not motivo:
         return False
+    if _ha_media(msg) and _trova_link_o_username_vietato(msg, solo_caption=True):
+        # Link/username solo nella descrizione del media: si elimina
+        # solo il video/messaggio, nessun ban e nessuna quota.
+        _elimina_o_accoda(chat_id, msg.get("message_id"), s)
+        print("eliminato media con {} in caption da {} in {} (nessun ban)".format(motivo, uid, chat_id))
+        return True
     _elimina_o_accoda(chat_id, msg.get("message_id"), s)
     if not _bot_puo_bannare(chat_id, s):
         print("trovato {} da {} in {} ma il bot non ha il permesso di bannare".format(motivo, uid, chat_id))
