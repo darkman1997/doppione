@@ -181534,26 +181534,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:1912748990": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 28,
-   "inizio": 1798593544.0,
-   "inviati_totali": 48,
-   "minuti": 5,
-   "nome": ".",
-   "scadenza": 1798594444.0,
-   "scadenza_originale": 1798593844.0,
-   "target": 20,
-   "uid": 1912748990,
-   "ultimo_avviso_doppione_ts": 1798594066.0,
-   "ultimo_video_ts": 1798594083.0,
-   "username": "",
-   "video": 20
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
