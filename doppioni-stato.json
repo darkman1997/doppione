@@ -4879,6 +4879,11 @@
    "il": "2026-12-28",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "5859743548": {
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5866003289": {
    "chat": -1005609641279,
    "il": "2026-12-28",
@@ -10385,9 +10390,9 @@
    "motivo": "quota video non raggiunta (0/50)"
   },
   "8892522682": {
-   "chat": -1005609641279,
-   "il": "2026-12-27",
-   "motivo": "quota video non raggiunta (0/50)"
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
   },
   "8897090254": {
    "chat": -1005696851457,
@@ -12139,23 +12144,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 10631,
-   "t": 1798667732.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 10636,
-   "t": 1798667734.743188
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 10649,
-   "t": 1798667840.486867
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -196104,55 +196093,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:5859743548": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798667732.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Luigi",
-   "scadenza": 1798668032.0,
-   "scadenza_originale": 1798668032.0,
-   "target": 20,
-   "uid": 5859743548,
-   "username": "celoduro",
-   "video": 0
-  },
-  "-1006059132895:8427230151": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 68,
-   "inizio": 1798667303.0,
-   "inviati_totali": 90,
-   "minuti": 5,
-   "nome": "Aura",
-   "scadenza": 1798668203.0,
-   "scadenza_originale": 1798667603.0,
-   "target": 20,
-   "uid": 8427230151,
-   "ultimo_avviso_doppione_ts": 1798667630.0,
-   "ultimo_video_ts": 1798667755.0,
-   "username": "brinassdd",
-   "video": 22
-  },
-  "-1006059132895:8892522682": {
-   "avviso_pre_ban_scadenza": 1798667892.0,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798667592.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Gioba",
-   "scadenza": 1798667892.0,
-   "scadenza_originale": 1798667892.0,
-   "target": 20,
-   "uid": 8892522682,
-   "username": "grsfgg",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
