@@ -12194,13 +12194,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 10768,
-   "t": 1798673309.5046692
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -196583,26 +196577,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:7806770521": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 24,
-   "inizio": 1798673036.0,
-   "inviati_totali": 50,
-   "minuti": 5,
-   "nome": ".",
-   "scadenza": 1798673936.0,
-   "scadenza_originale": 1798673336.0,
-   "target": 20,
-   "uid": 7806770521,
-   "ultimo_avviso_doppione_ts": 1798673306.0,
-   "ultimo_video_ts": 1798673442.0,
-   "username": "jek882",
-   "video": 26
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
