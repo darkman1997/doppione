@@ -12029,18 +12029,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 9595,
-   "t": 1798648931.6776898
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 9599,
-   "t": 1798649048.5617542
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -190713,26 +190702,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8818555799": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 11,
-   "inizio": 1798648464.0,
-   "inviati_totali": 33,
-   "minuti": 5,
-   "nome": "Vice96",
-   "scadenza": 1798649364.0,
-   "scadenza_originale": 1798648764.0,
-   "target": 20,
-   "uid": 8818555799,
-   "ultimo_avviso_doppione_ts": 1798648930.0,
-   "ultimo_video_ts": 1798648974.0,
-   "username": "sicilyboy96",
-   "video": 22
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
