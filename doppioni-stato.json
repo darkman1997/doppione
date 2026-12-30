@@ -11717,18 +11717,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 7872,
-   "t": 1798606496.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 7873,
-   "t": 1798606497.3429
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -181943,22 +181932,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:538433401": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798606496.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Anto",
-   "scadenza": 1798606796.0,
-   "scadenza_originale": 1798606796.0,
-   "target": 20,
-   "uid": 538433401,
-   "username": "jormol91",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
