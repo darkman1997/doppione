@@ -5967,9 +5967,9 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "6906529297": {
-   "chat": -1005609641279,
-   "il": "2026-12-28",
-   "motivo": "quota video non raggiunta (0/50)"
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
   },
   "690768417": {
    "chat": -1005609641279,
@@ -11717,18 +11717,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 7882,
-   "t": 1798616197.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 7883,
-   "t": 1798616198.1309333
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -181947,22 +181936,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:6906529297": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798616197.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Nonloso",
-   "scadenza": 1798616497.0,
-   "scadenza_originale": 1798616497.0,
-   "target": 20,
-   "uid": 6906529297,
-   "username": "nonloso099",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
