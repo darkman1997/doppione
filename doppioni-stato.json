@@ -12182,8 +12182,8 @@
  "da_cancellare_3m": [
   {
    "chat": -1006059132895,
-   "mid": 10706,
-   "t": 1798670048.759425
+   "mid": 10709,
+   "t": 1798670628.4875367
   }
  ],
  "da_lasciare": [],
@@ -181719,6 +181719,10 @@
    "n": ".",
    "u": "pachino1011"
   },
+  "1042161471": {
+   "n": "Jack",
+   "u": "kpboateng20"
+  },
   "1043281230": {
    "n": "Io",
    "u": "samub01"
@@ -196192,7 +196196,23 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1042161471": {
+   "avviso_pre_ban_scadenza": 1798670680.0,
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798670380.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Jack",
+   "scadenza": 1798670680.0,
+   "scadenza_originale": 1798670680.0,
+   "target": 20,
+   "uid": 1042161471,
+   "username": "kpboateng20",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -196205,7 +196225,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170779873,
+ "ultimo_update": 170779874,
  "video_utenti": {
   "-1003600771044:1136538178": 26,
   "-1006059132895:1060089406": 13,
