@@ -549,6 +549,11 @@
    "il": "2026-12-28",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1160387600": {
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1162729391": {
    "chat": -1005609641279,
    "il": "2026-12-27",
@@ -12104,13 +12109,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 10498,
-   "t": 1798661789.5468411
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -195722,23 +195721,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:1160387600": {
-   "avviso_pre_ban_scadenza": 1798661837.0,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798661537.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "daniel",
-   "scadenza": 1798661837.0,
-   "scadenza_originale": 1798661837.0,
-   "target": 20,
-   "uid": 1160387600,
-   "username": "daniel1708838",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
