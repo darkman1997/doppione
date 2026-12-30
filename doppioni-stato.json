@@ -195725,22 +195725,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8319320544": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798662500.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "lol",
-   "scadenza": 1798662800.0,
-   "scadenza_originale": 1798662800.0,
-   "target": 20,
-   "uid": 8319320544,
-   "username": "gigddt",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
