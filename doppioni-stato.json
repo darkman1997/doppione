@@ -1,5 +1,8 @@
 {
  "admin": {
+  "-1003600771044": [
+   1136538178
+  ],
   "-1006059132895": [
    8884969543,
    8798296477
@@ -11928,14 +11931,23 @@
   }
  },
  "bot_ruolo": {
+  "-1003600771044": {
+   "banna": false,
+   "cancella": true,
+   "stato": "administrator"
+  },
   "-1006059132895": {
    "banna": true,
    "cancella": true,
    "stato": "administrator"
   }
  },
- "cancellati": 6803,
+ "cancellati": 6807,
  "chats": {
+  "-1003600771044": {
+   "tipo": "supergroup",
+   "titolo": "g"
+  },
   "-1006059132895": {
    "tipo": "supergroup",
    "titolo": "No limit"
@@ -11944,24 +11956,9 @@
  "coda_cancellazioni": [],
  "da_cancellare_3m": [
   {
-   "chat": -1006059132895,
-   "mid": 9192,
-   "t": 1798642837.6087794
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 9193,
-   "t": 1798642846.2715049
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 9194,
-   "t": 1798642890.8728583
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 9195,
-   "t": 1798642941.8027017
+   "chat": -1003600771044,
+   "mid": 74,
+   "t": 1798643323.0
   }
  ],
  "da_lasciare": [],
@@ -179665,6 +179662,10 @@
    "n": "…",
    "u": "fns125"
   },
+  "6198769633": {
+   "n": ".",
+   "u": ""
+  },
   "6198877962": {
    "n": "C1579",
    "u": ""
@@ -188123,18 +188124,32 @@
   }
  },
  "prove_utenti": {
-  "-1006059132895:7431204088": {
+  "-1006059132895:6198769633": {
    "chat": -1006059132895,
    "doppioni_cancellati": 0,
-   "inizio": 1798642788.0,
+   "inizio": 1798643259.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Venditore",
-   "scadenza": 1798643088.0,
-   "scadenza_originale": 1798643088.0,
+   "nome": ".",
+   "scadenza": 1798643559.0,
+   "scadenza_originale": 1798643559.0,
    "target": 20,
-   "uid": 7431204088,
-   "username": "venditoredi",
+   "uid": 6198769633,
+   "username": "",
+   "video": 0
+  },
+  "-1006059132895:8764853175": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798643273.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": ".",
+   "scadenza": 1798643573.0,
+   "scadenza_originale": 1798643573.0,
+   "target": 20,
+   "uid": 8764853175,
+   "username": "diegozzone",
    "video": 0
   }
  },
@@ -188145,7 +188160,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170778474,
+ "ultimo_update": 170778497,
  "video_utenti": {
   "-1006059132895:1060089406": 13,
   "-1006059132895:1136538178": 28,
