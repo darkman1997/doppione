@@ -159,6 +159,11 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "1042161471": {
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1043996694": {
    "chat": -1005609641279,
    "il": "2026-12-28",
@@ -12179,13 +12184,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 10709,
-   "t": 1798670628.4875367
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -196196,23 +196195,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:1042161471": {
-   "avviso_pre_ban_scadenza": 1798670680.0,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798670380.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Jack",
-   "scadenza": 1798670680.0,
-   "scadenza_originale": 1798670680.0,
-   "target": 20,
-   "uid": 1042161471,
-   "username": "kpboateng20",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
