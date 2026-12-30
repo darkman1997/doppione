@@ -4082,9 +4082,9 @@
    "motivo": "quota video non raggiunta (0/50)"
   },
   "538433401": {
-   "chat": -1005609641279,
-   "il": "2026-12-27",
-   "motivo": "quota video non raggiunta (0/50)"
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
   },
   "538904939": {
    "chat": -1005609641279,
@@ -11717,13 +11717,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 7878,
-   "t": 1798613498.090741
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -181938,23 +181932,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:538433401": {
-   "avviso_pre_ban_scadenza": 1798613548.0,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798613248.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Anto",
-   "scadenza": 1798613548.0,
-   "scadenza_originale": 1798613548.0,
-   "target": 20,
-   "uid": 538433401,
-   "username": "jormol91",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
