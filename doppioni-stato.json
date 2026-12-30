@@ -181936,22 +181936,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:491940612": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798614263.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Luca",
-   "scadenza": 1798614563.0,
-   "scadenza_originale": 1798614563.0,
-   "target": 20,
-   "uid": 491940612,
-   "username": "silver1594",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1006059132895": {
    "attiva": true,
