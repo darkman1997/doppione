@@ -4069,6 +4069,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "5295218390": {
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5298194379": {
    "chat": -1005609641279,
    "il": "2026-12-27",
@@ -12189,18 +12194,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 10715,
-   "t": 1798671966.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 10716,
-   "t": 1798671966.8214753
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -196215,22 +196209,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:5295218390": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798671966.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Andrea",
-   "scadenza": 1798672266.0,
-   "scadenza_originale": 1798672266.0,
-   "target": 20,
-   "uid": 5295218390,
-   "username": "andhale1",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
