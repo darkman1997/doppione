@@ -2345,9 +2345,9 @@
    "motivo": "quota video non raggiunta (0/50)"
   },
   "2016356249": {
-   "chat": -1005609641279,
-   "il": "2026-12-28",
-   "motivo": "quota video non raggiunta (0/50)"
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
   },
   "2022570688": {
    "chat": -1005609641279,
@@ -12069,7 +12069,33 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 9747,
+   "t": 1798653203.5332623
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 9748,
+   "t": 1798653274.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 9749,
+   "t": 1798653275.2036686
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 9750,
+   "t": 1798653278.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 9751,
+   "t": 1798653278.7818818
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -191335,7 +191361,36 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1339809618": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798653274.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "!",
+   "scadenza": 1798653574.0,
+   "scadenza_originale": 1798653574.0,
+   "target": 20,
+   "uid": 1339809618,
+   "username": "bjbjbjbl",
+   "video": 0
+  },
+  "-1006059132895:8755902749": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798653278.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Cavo",
+   "scadenza": 1798653578.0,
+   "scadenza_originale": 1798653578.0,
+   "target": 20,
+   "uid": 8755902749,
+   "username": "cavousbc",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -191348,7 +191403,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170779033,
+ "ultimo_update": 170779036,
  "video_utenti": {
   "-1003600771044:1136538178": 26,
   "-1006059132895:1060089406": 13,
