@@ -4889,6 +4889,11 @@
    "il": "2026-12-24",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "5935430902": {
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "593760216": {
    "chat": -1006059132895,
    "il": "2026-12-22",
@@ -12029,7 +12034,33 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 9607,
+   "t": 1798649845.0473
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 9608,
+   "t": 1798649906.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 9609,
+   "t": 1798649907.3865345
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 9610,
+   "t": 1798649913.6664495
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 9611,
+   "t": 1798649985.0898104
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -181845,6 +181876,10 @@
    "n": "Dende",
    "u": "dendeel00e"
   },
+  "5935430902": {
+   "n": "L",
+   "u": ""
+  },
   "593741661": {
    "n": "💣",
    "u": "krkerkrk"
@@ -187173,6 +187208,10 @@
    "n": "💸$€Møňëý💸🎰",
    "u": ""
   },
+  "8565631027": {
+   "n": "M",
+   "u": ""
+  },
   "8571382801": {
    "n": "lll",
    "u": "lccl7777"
@@ -189321,6 +189360,10 @@
    "n": "..",
    "u": ""
   },
+  "9055998433": {
+   "n": "23Fede🫗",
+   "u": "cementoattorno"
+  },
   "9059162610": {
    "n": "Francesco",
    "u": ""
@@ -190702,7 +190745,37 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:8565631027": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798649906.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "M",
+   "scadenza": 1798650206.0,
+   "scadenza_originale": 1798650206.0,
+   "target": 20,
+   "uid": 8565631027,
+   "username": "",
+   "video": 0
+  },
+  "-1006059132895:9055998433": {
+   "avviso_pre_ban_scadenza": 1798650033.0,
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798649733.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "23Fede🫗",
+   "scadenza": 1798650033.0,
+   "scadenza_originale": 1798650033.0,
+   "target": 20,
+   "uid": 9055998433,
+   "username": "cementoattorno",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -190715,7 +190788,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170778923,
+ "ultimo_update": 170778927,
  "video_utenti": {
   "-1003600771044:1136538178": 26,
   "-1006059132895:1060089406": 13,
