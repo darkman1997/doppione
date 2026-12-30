@@ -9159,6 +9159,11 @@
    "il": "2026-12-20",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8524874869": {
+   "chat": -1006059132895,
+   "il": "2026-12-30",
+   "motivo": "quota video non raggiunta (18/20)"
+  },
   "852572159": {
    "chat": -1005609641279,
    "il": "2026-12-27",
@@ -12084,38 +12089,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 10398,
-   "t": 1798656939.904994
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 10399,
-   "t": 1798656940.7031665
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 10400,
-   "t": 1798656944.7553294
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 10416,
-   "t": 1798656985.670329
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 10420,
-   "t": 1798657005.0467935
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 10433,
-   "t": 1798657079.003904
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -195269,62 +195243,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8388682019": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 3,
-   "inizio": 1798656872.0,
-   "inviati_totali": 23,
-   "minuti": 5,
-   "nome": "Magu",
-   "scadenza": 1798657772.0,
-   "scadenza_originale": 1798657172.0,
-   "target": 20,
-   "uid": 8388682019,
-   "ultimo_avviso_doppione_ts": 1798656912.0,
-   "ultimo_video_ts": 1798656979.0,
-   "username": "rpxasaxxxmz",
-   "video": 20
-  },
-  "-1006059132895:8524874869": {
-   "avviso_5m_inviato": true,
-   "avviso_pre_ban_scadenza": 1798657137.0,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 32,
-   "inizio": 1798656237.0,
-   "inviati_totali": 50,
-   "minuti": 5,
-   "nome": "E",
-   "scadenza": 1798657137.0,
-   "scadenza_originale": 1798656537.0,
-   "target": 20,
-   "uid": 8524874869,
-   "ultimo_avviso_doppione_ts": 1798656981.0,
-   "ultimo_video_ts": 1798656540.0,
-   "username": "sscnaples1926",
-   "video": 18
-  },
-  "-1006059132895:8661457461": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 35,
-   "inizio": 1798656593.0,
-   "inviati_totali": 60,
-   "minuti": 5,
-   "nome": ".",
-   "scadenza": 1798657493.0,
-   "scadenza_originale": 1798656893.0,
-   "target": 20,
-   "uid": 8661457461,
-   "ultimo_avviso_doppione_ts": 1798657002.0,
-   "ultimo_video_ts": 1798657041.0,
-   "username": "sjshaaj",
-   "video": 25
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
