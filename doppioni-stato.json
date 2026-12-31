@@ -11129,6 +11129,11 @@
    "il": "2026-12-28",
    "motivo": "quota video non raggiunta (25/50)"
   },
+  "8721033024": {
+   "chat": -1006059132895,
+   "il": "2026-12-31",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8721120257": {
    "chat": -1005960295999,
    "il": "2026-12-31",
@@ -215680,22 +215685,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8721033024": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798723378.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "David Becca (Naturista)",
-   "scadenza": 1798723678.0,
-   "scadenza_originale": 1798723678.0,
-   "target": 20,
-   "uid": 8721033024,
-   "username": "davidbecca",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
