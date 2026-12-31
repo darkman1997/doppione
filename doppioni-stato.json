@@ -9105,9 +9105,9 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "8025601311": {
-   "chat": -1005609641279,
-   "il": "2026-12-27",
-   "motivo": "quota video non raggiunta (0/50)"
+   "chat": -1006059132895,
+   "il": "2026-12-31",
+   "motivo": "quota video non raggiunta (0/20)"
   },
   "8026261845": {
    "chat": -1005609641279,
@@ -13829,18 +13829,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 11876,
-   "t": 1798757023.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 11877,
-   "t": 1798757024.7421463
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -216618,22 +216607,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8025601311": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798757023.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Rick",
-   "scadenza": 1798757323.0,
-   "scadenza_originale": 1798757323.0,
-   "target": 20,
-   "uid": 8025601311,
-   "username": "rickw84",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
