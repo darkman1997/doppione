@@ -11609,6 +11609,11 @@
    "il": "2026-12-29",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "9205735080": {
+   "chat": -1006059132895,
+   "il": "2026-12-31",
+   "motivo": "quota video non raggiunta (18/20)"
+  },
   "9206710781": {
    "chat": -1005609641279,
    "il": "2026-12-27",
@@ -201190,25 +201195,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:9205735080": {
-   "avviso_5m_inviato": true,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 4,
-   "inizio": 1798699033.0,
-   "inviati_totali": 22,
-   "minuti": 5,
-   "nome": "Erdogan",
-   "scadenza": 1798699933.0,
-   "scadenza_originale": 1798699333.0,
-   "target": 20,
-   "uid": 9205735080,
-   "ultimo_avviso_doppione_ts": 1798699169.0,
-   "ultimo_video_ts": 1798699169.0,
-   "username": "",
-   "video": 18
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
