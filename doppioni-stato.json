@@ -200607,26 +200607,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8830269527": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 8,
-   "inizio": 1798683352.0,
-   "inviati_totali": 58,
-   "minuti": 5,
-   "nome": "luca",
-   "scadenza": 1798684252.0,
-   "scadenza_originale": 1798683652.0,
-   "target": 20,
-   "uid": 8830269527,
-   "ultimo_avviso_doppione_ts": 1798683630.0,
-   "ultimo_video_ts": 1798683690.0,
-   "username": "caffepower",
-   "video": 50
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
