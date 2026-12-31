@@ -13809,7 +13809,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 11769,
+   "t": 1798735151.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 11770,
+   "t": 1798735151.7589037
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -211575,6 +211586,10 @@
    "n": "Mattia",
    "u": ""
   },
+  "8400904867": {
+   "n": "Gino",
+   "u": ""
+  },
   "8402262356": {
    "n": "Davide",
    "u": "davide1936"
@@ -216144,7 +216159,22 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:8400904867": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798735151.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Gino",
+   "scadenza": 1798735451.0,
+   "scadenza_originale": 1798735451.0,
+   "target": 20,
+   "uid": 8400904867,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -216157,7 +216187,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784157,
+ "ultimo_update": 170784158,
  "video_utenti": {
   "-1003600771044:1136538178": 26,
   "-1006059132895:1060089406": 13,
