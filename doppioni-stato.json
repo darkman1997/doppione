@@ -7019,6 +7019,11 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "6933372482": {
+   "chat": -1006059132895,
+   "il": "2026-12-31",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "6955358295": {
    "chat": -1005609641279,
    "il": "2026-12-27",
@@ -13784,18 +13789,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 11666,
-   "t": 1798724415.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 11667,
-   "t": 1798724415.7025876
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -215700,22 +215694,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:6933372482": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798724415.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Frankie",
-   "scadenza": 1798724715.0,
-   "scadenza_originale": 1798724715.0,
-   "target": 20,
-   "uid": 6933372482,
-   "username": "elpastorigo",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
