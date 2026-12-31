@@ -10324,6 +10324,11 @@
    "il": "2026-12-24",
    "motivo": "quota video non raggiunta (42/50)"
   },
+  "847552761": {
+   "chat": -1006059132895,
+   "il": "2026-12-31",
+   "motivo": "quota video non raggiunta (8/20)"
+  },
   "847901158": {
    "chat": -1006059132895,
    "il": "2026-12-28",
@@ -216576,25 +216581,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:847552761": {
-   "avviso_5m_inviato": true,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 12,
-   "inizio": 1798742473.0,
-   "inviati_totali": 20,
-   "minuti": 5,
-   "nome": "Mauro",
-   "scadenza": 1798743373.0,
-   "scadenza_originale": 1798742773.0,
-   "target": 20,
-   "uid": 847552761,
-   "ultimo_avviso_doppione_ts": 1798742686.0,
-   "ultimo_video_ts": 1798742686.0,
-   "username": "felicita01",
-   "video": 8
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
