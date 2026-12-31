@@ -6034,6 +6034,11 @@
    "il": "2026-12-28",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "6734959479": {
+   "chat": -1006059132895,
+   "il": "2026-12-31",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "6736262865": {
    "chat": -1005609641279,
    "il": "2026-12-27",
@@ -12277,13 +12282,8 @@
  "da_cancellare_3m": [
   {
    "chat": -1006059132895,
-   "mid": 11463,
-   "t": 1798690873.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 11464,
-   "t": 1798690874.172259
+   "mid": 11466,
+   "t": 1798691176.6840057
   }
  ],
  "da_lasciare": [],
@@ -200632,22 +200632,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:6734959479": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798690873.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Gimmy",
-   "scadenza": 1798691173.0,
-   "scadenza_originale": 1798691173.0,
-   "target": 20,
-   "uid": 6734959479,
-   "username": "gimmyc96",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
