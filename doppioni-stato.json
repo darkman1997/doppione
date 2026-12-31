@@ -13817,13 +13817,8 @@
  "da_cancellare_3m": [
   {
    "chat": -1006059132895,
-   "mid": 11797,
-   "t": 1798738428.1856403
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 11821,
-   "t": 1798738509.707579
+   "mid": 11822,
+   "t": 1798738809.4275641
   }
  ],
  "da_lasciare": [],
@@ -216457,26 +216452,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:855937022": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 22,
-   "inizio": 1798738331.0,
-   "inviati_totali": 42,
-   "minuti": 5,
-   "nome": "Fresh",
-   "scadenza": 1798739231.0,
-   "scadenza_originale": 1798738631.0,
-   "target": 20,
-   "uid": 855937022,
-   "ultimo_avviso_doppione_ts": 1798738506.0,
-   "ultimo_video_ts": 1798738507.0,
-   "username": "zfresh93",
-   "video": 20
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
