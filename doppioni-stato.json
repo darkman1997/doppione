@@ -216144,26 +216144,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:413269140": {
-   "avviso_5m_inviato": false,
-   "chat": -1006059132895,
-   "completato": true,
-   "doppioni_cancellati": 23,
-   "inizio": 1798731744.0,
-   "inviati_totali": 52,
-   "minuti": 5,
-   "nome": "Beppe",
-   "scadenza": 1798732644.0,
-   "scadenza_originale": 1798732044.0,
-   "target": 20,
-   "uid": 413269140,
-   "ultimo_avviso_doppione_ts": 1798732177.0,
-   "ultimo_video_ts": 1798732281.0,
-   "username": "santo0003",
-   "video": 29
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
