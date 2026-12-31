@@ -13829,7 +13829,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 11876,
+   "t": 1798757023.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 11877,
+   "t": 1798757024.7421463
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -216607,7 +216618,22 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:8025601311": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798757023.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Rick",
+   "scadenza": 1798757323.0,
+   "scadenza_originale": 1798757323.0,
+   "target": 20,
+   "uid": 8025601311,
+   "username": "rickw84",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -216620,7 +216646,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784247,
+ "ultimo_update": 170784248,
  "video_utenti": {
   "-1003600771044:1136538178": 26,
   "-1006059132895:1060089406": 13,
