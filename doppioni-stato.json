@@ -334,6 +334,11 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "106483790": {
+   "chat": -1006059132895,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1067047970": {
    "chat": -1006059132895,
    "il": "2026-12-20",
@@ -217032,22 +217037,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:106483790": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798793776.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Piersilvio",
-   "scadenza": 1798794076.0,
-   "scadenza_originale": 1798794076.0,
-   "target": 20,
-   "uid": 106483790,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
