@@ -2387,7 +2387,9 @@ def main(argv: list[str]) -> int:
     if a.loop and not os.environ.get("GITHUB_ACTIONS") and not os.environ.get("SECONDI_ASCOLTO"):
         durata = 0
     else:
-        durata = SECONDI_ASCOLTO
+        # Temporaneo 2027-01-01 su richiesta del proprietario: sessione da
+        # 1 minuto per verificare subito uscita/reset; da rimuovere dopo.
+        durata = min(SECONDI_ASCOLTO, 60)
     try:
         ciclo(s, durata)
     except KeyboardInterrupt:
