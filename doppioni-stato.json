@@ -21,23 +21,12 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 384,
-   "t": 1798844046.0
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {},
  "modalita_gruppo_v1": true,
- "nomi": {
-  "9079835533": {
-   "n": "Darkman",
-   "u": ""
-  }
- },
+ "nomi": {},
  "prove_utenti": {},
  "regole": {
   "-1003600771044": {
