@@ -7139,6 +7139,11 @@
    "il": "2026-12-31",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "6994411344": {
+   "chat": -1006059132895,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "699644643": {
    "chat": -1005609641279,
    "il": "2026-12-27",
@@ -13849,13 +13854,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 11919,
-   "t": 1798771900.6669617
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -216901,22 +216900,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:6994411344": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798771852.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Paolo",
-   "scadenza": 1798772152.0,
-   "scadenza_originale": 1798772152.0,
-   "target": 20,
-   "uid": 6994411344,
-   "username": "paolo24700",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
