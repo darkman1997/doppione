@@ -11804,6 +11804,11 @@
    "il": "2026-12-24",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "8885789954": {
+   "chat": -1006059132895,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (18/20)"
+  },
   "8886231462": {
    "chat": -1006059132895,
    "il": "2026-12-21",
@@ -13839,18 +13844,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 11911,
-   "t": 1798770989.2685666
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 11912,
-   "t": 1798771099.5075927
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -216892,25 +216886,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:8885789954": {
-   "avviso_5m_inviato": true,
-   "avviso_pre_ban_scadenza": 1798771151.0,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 3,
-   "inizio": 1798770251.0,
-   "inviati_totali": 21,
-   "minuti": 5,
-   "nome": "Feli",
-   "scadenza": 1798771151.0,
-   "scadenza_originale": 1798770551.0,
-   "target": 20,
-   "uid": 8885789954,
-   "ultimo_video_ts": 1798770685.0,
-   "username": "felipura993",
-   "video": 18
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
