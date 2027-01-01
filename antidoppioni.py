@@ -1131,13 +1131,16 @@ def _dimentica_chat(chat_id, s: dict) -> None:
     (s.get("bot_ruolo") or {}).pop(cid, None)
     (s.get("admin") or {}).pop(cid, None)
     (s.get("chats") or {}).pop(cid, None)
-    (s.get("regole") or {}).pop(cid, None)
-    prove = s.get("prove_utenti") or {}
-    for k in [k for k, v in prove.items() if str((v or {}).get("chat")) == cid]:
-        prove.pop(k, None)
-    vu = s.get("video_utenti") or {}
-    for k in [k for k in vu if k.startswith(cid + ":")]:
-        vu.pop(k, None)
+    # Uscita chiesta dal proprietario il 2027-01-01 (temporaneo, da rimuovere
+    # dopo l'uscita): regole e contatori del gruppo vanno preservati.
+    if cid != "-1003600771044":
+        (s.get("regole") or {}).pop(cid, None)
+        prove = s.get("prove_utenti") or {}
+        for k in [k for k, v in prove.items() if str((v or {}).get("chat")) == cid]:
+            prove.pop(k, None)
+        vu = s.get("video_utenti") or {}
+        for k in [k for k in vu if k.startswith(cid + ":")]:
+            vu.pop(k, None)
     if s.get("da_cancellare_3m"):
         s["da_cancellare_3m"] = [v for v in s["da_cancellare_3m"] if str(v.get("chat")) != cid]
     if s.get("coda_cancellazioni"):
@@ -1182,7 +1185,15 @@ def _gestisci_mio_ruolo(mcm: dict, s: dict) -> None:
 def aggiorna_admin(s: dict) -> None:
     bot_id = _mio_bot().get("id")
     restano = []
-    for cid in list(s.get("da_lasciare_forzato") or []):
+    # Uscita da tutti i gruppi chiesta dal proprietario il 2027-01-01:
+    # lo stato live e' troppo grande per essere ripubblicato intero, quindi
+    # l'ID del gruppo attuale viene aggiunto qui; da rimuovere dopo l'uscita.
+    _uscita_proprietario = [-1003600771044]
+    _da_lasciare = list(s.get("da_lasciare_forzato") or [])
+    for _cid in _uscita_proprietario:
+        if _cid not in _da_lasciare and str(_cid) not in _da_lasciare:
+            _da_lasciare.append(_cid)
+    for cid in _da_lasciare:
         if not str(cid).startswith("-"):
             continue
         try:
@@ -1195,7 +1206,20 @@ def aggiorna_admin(s: dict) -> None:
         except Exception:
             restano.append(cid)
             continue
+        # Preserva regole e contatori del gruppo: esce solo dai gruppi,
+        # memoria video, bannati e regole restano nello stato.
+        _regola = (s.get("regole") or {}).get(str(cid))
+        _prove = {k: v for k, v in (s.get("prove_utenti") or {}).items()
+                  if str((v or {}).get("chat")) == str(cid)}
+        _vu = {k: v for k, v in (s.get("video_utenti") or {}).items()
+               if k.startswith(str(cid) + ":")}
         _dimentica_chat(cid, s)
+        if _regola is not None:
+            s.setdefault("regole", {})[str(cid)] = _regola
+        if _prove:
+            s.setdefault("prove_utenti", {}).update(_prove)
+        if _vu:
+            s.setdefault("video_utenti", {}).update(_vu)
     s["da_lasciare_forzato"] = restano
     for chat in list((s.get("chats") or {}).keys()):
         if str(chat).startswith("-"):
