@@ -13869,7 +13869,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1006059132895,
+   "mid": 11955,
+   "t": 1798799012.0
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 11956,
+   "t": 1798799013.070661
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -217037,7 +217048,22 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1006059132895:1007095633": {
+   "chat": -1006059132895,
+   "doppioni_cancellati": 0,
+   "inizio": 1798799012.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Matteo",
+   "scadenza": 1798799312.0,
+   "scadenza_originale": 1798799312.0,
+   "target": 20,
+   "uid": 1007095633,
+   "username": "msc0003",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -217050,7 +217076,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784297,
+ "ultimo_update": 170784298,
  "video_utenti": {
   "-1003600771044:1136538178": 26,
   "-1006059132895:1060089406": 13,
