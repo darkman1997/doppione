@@ -5,7 +5,13 @@
    294036038
   ]
  },
- "bannati": {},
+ "bannati": {
+  "623157097": {
+   "chat": -1005673294496,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  }
+ },
  "bot_ruolo": {
   "-1005673294496": {
    "banna": true,
@@ -21,21 +27,164 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 393,
+   "t": 1798844555.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 394,
+   "t": 1798844555.7527492
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 395,
+   "t": 1798844584.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 396,
+   "t": 1798844585.4489996
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 397,
+   "t": 1798844609.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 398,
+   "t": 1798844611.1219428
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 399,
+   "t": 1798844640.8452337
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 400,
+   "t": 1798844662.8413005
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 401,
+   "t": 1798844684.8922918
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 402,
+   "t": 1798844717.6382468
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {},
  "modalita_gruppo_v1": true,
- "nomi": {},
- "prove_utenti": {},
+ "nomi": {
+  "1062609457": {
+   "n": "Gia",
+   "u": "decc4n"
+  },
+  "1969282682": {
+   "n": "🌺🌷Bobonc@🌹🌺",
+   "u": "nana3666"
+  },
+  "307991877": {
+   "n": "Stefano",
+   "u": ""
+  },
+  "538433401": {
+   "n": "Anto",
+   "u": "jormol91"
+  },
+  "623157097": {
+   "n": "torre",
+   "u": ""
+  },
+  "8158139169": {
+   "n": "Acces",
+   "u": ""
+  },
+  "9079835533": {
+   "n": "Darkman",
+   "u": ""
+  }
+ },
+ "prove_utenti": {
+  "-1005673294496:1062609457": {
+   "avviso_pre_ban_scadenza": 1798844735.0,
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798844435.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Gia",
+   "scadenza": 1798844735.0,
+   "scadenza_originale": 1798844735.0,
+   "target": 20,
+   "uid": 1062609457,
+   "username": "decc4n",
+   "video": 0
+  },
+  "-1005673294496:1969282682": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798844584.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "🌺🌷Bobonc@🌹🌺",
+   "scadenza": 1798844884.0,
+   "scadenza_originale": 1798844884.0,
+   "target": 20,
+   "uid": 1969282682,
+   "username": "nana3666",
+   "video": 0
+  },
+  "-1005673294496:307991877": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798844555.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Stefano",
+   "scadenza": 1798844855.0,
+   "scadenza_originale": 1798844855.0,
+   "target": 20,
+   "uid": 307991877,
+   "username": "",
+   "video": 0
+  },
+  "-1005673294496:538433401": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798844609.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Anto",
+   "scadenza": 1798844909.0,
+   "scadenza_originale": 1798844909.0,
+   "target": 20,
+   "uid": 538433401,
+   "username": "jormol91",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
    "minuti": 20,
    "video": 50
+  },
+  "-1005673294496": {
+   "attiva": true,
+   "minuti": 5,
+   "video": 20
   }
  },
- "ultimo_update": 170784310,
+ "ultimo_update": 170784317,
  "video_utenti": {},
  "visti": {}
 }
