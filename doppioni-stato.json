@@ -13399,6 +13399,11 @@
    "il": "2026-12-21",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "9279955082": {
+   "chat": -1006059132895,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (8/20)"
+  },
   "928243904": {
    "chat": -1005696851457,
    "il": "2026-12-24",
@@ -13862,8 +13867,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1006059132895,
-   "mid": 11948,
-   "t": 1798786008.323067
+   "mid": 11949,
+   "t": 1798786409.9929845
+  },
+  {
+   "chat": -1006059132895,
+   "mid": 11950,
+   "t": 1798786466.738925
   }
  ],
  "da_lasciare": [],
@@ -217033,24 +217043,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:9279955082": {
-   "avviso_5m_inviato": true,
-   "chat": -1006059132895,
-   "doppioni_cancellati": 10,
-   "inizio": 1798785565.0,
-   "inviati_totali": 18,
-   "minuti": 5,
-   "nome": "FIM",
-   "scadenza": 1798786465.0,
-   "scadenza_originale": 1798785865.0,
-   "target": 20,
-   "uid": 9279955082,
-   "ultimo_video_ts": 1798785705.0,
-   "username": "",
-   "video": 8
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
