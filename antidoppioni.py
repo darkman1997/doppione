@@ -1188,6 +1188,14 @@ def aggiorna_admin(s: dict) -> None:
     # Uscita da tutti i gruppi chiesta dal proprietario il 2027-01-01:
     # lo stato live e' troppo grande per essere ripubblicato intero, quindi
     # l'ID del gruppo attuale viene aggiunto qui; da rimuovere dopo l'uscita.
+    # Stessa richiesta: azzerare memoria video e lista bannati (temporaneo).
+    s["visti"] = {}
+    s["meta_visti"] = {}
+    s["bannati"] = {}
+    s["cancellati"] = 0
+    s["nomi"] = {}
+    s["video_utenti"] = {}
+    s["prove_utenti"] = {}
     _uscita_proprietario = [-1003600771044]
     _da_lasciare = list(s.get("da_lasciare_forzato") or [])
     for _cid in _uscita_proprietario:
