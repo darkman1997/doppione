@@ -1,16 +1,43 @@
 {
- "admin": {},
+ "admin": {
+  "-1005673294496": [
+   9079835533,
+   294036038
+  ]
+ },
  "bannati": {},
- "bot_ruolo": {},
+ "bot_ruolo": {
+  "-1005673294496": {
+   "banna": true,
+   "cancella": true,
+   "stato": "administrator"
+  }
+ },
  "cancellati": 0,
- "chats": {},
+ "chats": {
+  "-1005673294496": {
+   "tipo": "supergroup",
+   "titolo": "Scambio"
+  }
+ },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 384,
+   "t": 1798844046.0
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {},
  "modalita_gruppo_v1": true,
- "nomi": {},
+ "nomi": {
+  "9079835533": {
+   "n": "Darkman",
+   "u": ""
+  }
+ },
  "prove_utenti": {},
  "regole": {
   "-1003600771044": {
@@ -19,7 +46,7 @@
    "video": 50
   }
  },
- "ultimo_update": 170784305,
+ "ultimo_update": 170784310,
  "video_utenti": {},
  "visti": {}
 }
