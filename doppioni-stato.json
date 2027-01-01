@@ -12949,6 +12949,11 @@
    "il": "2026-12-27",
    "motivo": "quota video non raggiunta (0/50)"
   },
+  "9166331480": {
+   "chat": -1006059132895,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "9166546736": {
    "chat": -1006059132895,
    "il": "2026-12-22",
@@ -13854,18 +13859,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1006059132895,
-   "mid": 11922,
-   "t": 1798773425.0
-  },
-  {
-   "chat": -1006059132895,
-   "mid": 11923,
-   "t": 1798773426.0454354
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -216915,22 +216909,7 @@
    "u": "ugfhiug"
   }
  },
- "prove_utenti": {
-  "-1006059132895:9166331480": {
-   "chat": -1006059132895,
-   "doppioni_cancellati": 0,
-   "inizio": 1798773425.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Davide",
-   "scadenza": 1798773725.0,
-   "scadenza_originale": 1798773725.0,
-   "target": 20,
-   "uid": 9166331480,
-   "username": "asssaaas",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
