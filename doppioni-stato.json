@@ -34,7 +34,17 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "5196502245": {
+   "chat": -1005673294496,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "538433401": {
+   "chat": -1005673294496,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "5961089287": {
    "chat": -1005673294496,
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
@@ -48,6 +58,11 @@
    "chat": -1005673294496,
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
+  },
+  "8354315509": {
+   "chat": -1005673294496,
+   "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (1/20)"
   }
  },
  "bot_ruolo": {
@@ -62,7 +77,7 @@
    "stato": "administrator"
   }
  },
- "cancellati": 0,
+ "cancellati": 1,
  "chats": {
   "-1003600771044": {
    "tipo": "supergroup",
@@ -77,18 +92,23 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 494,
-   "t": 1798845529.618336
+   "mid": 509,
+   "t": 1798845991.9396098
   },
   {
    "chat": -1005673294496,
-   "mid": 495,
-   "t": 1798845569.6891162
+   "mid": 510,
+   "t": 1798846014.4466364
   },
   {
    "chat": -1005673294496,
-   "mid": 496,
-   "t": 1798845606.2685385
+   "mid": 512,
+   "t": 1798846047.948375
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 513,
+   "t": 1798846056.5399618
   }
  ],
  "da_lasciare": [],
@@ -930,9 +950,17 @@
    "n": "dallas",
    "u": "dankingk"
   },
+  "1529264912": {
+   "n": "CC",
+   "u": "cc10364"
+  },
   "1618118127": {
    "n": "tyroone",
    "u": "whyttoll"
+  },
+  "1657125242": {
+   "n": "Davidu",
+   "u": "davidu20"
   },
   "1969282682": {
    "n": "🌺🌷Bobonc@🌹🌺",
@@ -941,6 +969,14 @@
   "307991877": {
    "n": "Stefano",
    "u": ""
+  },
+  "436929823": {
+   "n": "F",
+   "u": "oizram19"
+  },
+  "5196502245": {
+   "n": ".s.",
+   "u": "yeayea1234567"
   },
   "538433401": {
    "n": "Anto",
@@ -961,6 +997,10 @@
   "6468678769": {
    "n": "Pablo",
    "u": "pablosss6"
+  },
+  "649104516": {
+   "n": "Dishonored",
+   "u": "rredffas"
   },
   "8158139169": {
    "n": "Acces",
@@ -988,36 +1028,33 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:5961089287": {
-   "avviso_pre_ban_scadenza": 1798845663.0,
+  "-1005673294496:1529264912": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798845363.0,
+   "inizio": 1798845889.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "E",
-   "scadenza": 1798845663.0,
-   "scadenza_originale": 1798845663.0,
+   "nome": "CC",
+   "scadenza": 1798846189.0,
+   "scadenza_originale": 1798846189.0,
    "target": 20,
-   "uid": 5961089287,
-   "username": "esbpsf",
+   "uid": 1529264912,
+   "username": "cc10364",
    "video": 0
   },
-  "-1005673294496:8354315509": {
-   "avviso_5m_inviato": false,
+  "-1005673294496:436929823": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798845452.0,
-   "inviati_totali": 1,
+   "inizio": 1798845925.0,
+   "inviati_totali": 0,
    "minuti": 5,
-   "nome": "🖤",
-   "scadenza": 1798846052.0,
-   "scadenza_originale": 1798845752.0,
+   "nome": "F",
+   "scadenza": 1798846225.0,
+   "scadenza_originale": 1798846225.0,
    "target": 20,
-   "uid": 8354315509,
-   "ultimo_video_ts": 1798845484.0,
-   "username": "imcica101",
-   "video": 1
+   "uid": 436929823,
+   "username": "oizram19",
+   "video": 0
   }
  },
  "regole": {
@@ -1032,7 +1069,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784390,
+ "ultimo_update": 170784396,
  "video_utenti": {
   "-1005673294496:8354315509": 1,
   "-1005673294496:900871670": 10,
