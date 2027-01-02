@@ -249,6 +249,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "933625499": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "93941711": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -279,13 +284,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 887,
-   "t": 1798872025.5751348
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -3902,23 +3901,7 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {
-  "-1005673294496:933625499": {
-   "avviso_pre_ban_scadenza": 1798872079.0,
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798871779.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "anonymus",
-   "scadenza": 1798872079.0,
-   "scadenza_originale": 1798872079.0,
-   "target": 20,
-   "uid": 933625499,
-   "username": "soldato8",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
