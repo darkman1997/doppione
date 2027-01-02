@@ -174,6 +174,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "7812099278": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "7948341439": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -259,7 +264,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 785,
+   "t": 1798861207.80889
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 786,
+   "t": 1798861251.5966032
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -2785,6 +2801,10 @@
    "n": "Mario",
    "u": "mrossi00"
   },
+  "7812099278": {
+   "n": "Skyrim388",
+   "u": "skyrim388"
+  },
   "7948341439": {
    "n": "G",
    "u": "giulio1224"
@@ -2879,7 +2899,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784562,
+ "ultimo_update": 170784563,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
