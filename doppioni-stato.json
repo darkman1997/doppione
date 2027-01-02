@@ -223,6 +223,11 @@
    "chat": -1005673294496,
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
+  },
+  "93941711": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
   }
  },
  "bot_ruolo": {
@@ -249,7 +254,28 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 712,
+   "t": 1798858930.4316492
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 713,
+   "t": 1798858981.7914038
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 714,
+   "t": 1798859038.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 715,
+   "t": 1798859039.5891907
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -1983,6 +2009,10 @@
    "n": "Fhgh",
    "u": "fghgghhgghg"
   },
+  "8814113212": {
+   "n": "boh",
+   "u": "bohhhfrate"
+  },
   "8916695811": {
    "n": "Lele",
    "u": "lele_189"
@@ -2018,9 +2048,28 @@
   "9279754084": {
    "n": "..",
    "u": ""
+  },
+  "93941711": {
+   "n": "Matt",
+   "u": "mtt812"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:8814113212": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798859038.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "boh",
+   "scadenza": 1798859338.0,
+   "scadenza_originale": 1798859338.0,
+   "target": 20,
+   "uid": 8814113212,
+   "username": "bohhhfrate",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -2033,7 +2082,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784500,
+ "ultimo_update": 170784502,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
