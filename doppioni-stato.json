@@ -339,6 +339,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8022947367": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8066703090": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -482,13 +487,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1252,
-   "t": 1798892887.0
+   "mid": 1258,
+   "t": 1798893361.0
   },
   {
    "chat": -1005673294496,
-   "mid": 1253,
-   "t": 1798892887.8299356
+   "mid": 1259,
+   "t": 1798893363.590972
   }
  ],
  "da_lasciare": [],
@@ -6416,6 +6421,10 @@
    "n": "🌺🌷Bobonc@🌹🌺",
    "u": "nana3666"
   },
+  "1996344809": {
+   "n": "Mauro",
+   "u": "napoli8687"
+  },
   "228709490": {
    "n": "I2",
    "u": ""
@@ -6511,6 +6520,10 @@
   "5196502245": {
    "n": ".s.",
    "u": "yeayea1234567"
+  },
+  "5248212976": {
+   "n": "Marco",
+   "u": "marcomalamala"
   },
   "538433401": {
    "n": "Anto",
@@ -6806,18 +6819,32 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:8022947367": {
+  "-1005673294496:1996344809": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798892887.0,
+   "inizio": 1798893361.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Dark",
-   "scadenza": 1798893187.0,
-   "scadenza_originale": 1798893187.0,
+   "nome": "Mauro",
+   "scadenza": 1798893661.0,
+   "scadenza_originale": 1798893661.0,
    "target": 20,
-   "uid": 8022947367,
-   "username": "axeltlgrm",
+   "uid": 1996344809,
+   "username": "napoli8687",
+   "video": 0
+  },
+  "-1005673294496:5248212976": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798893212.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Marco",
+   "scadenza": 1798893512.0,
+   "scadenza_originale": 1798893512.0,
+   "target": 20,
+   "uid": 5248212976,
+   "username": "marcomalamala",
    "video": 0
   }
  },
@@ -6833,7 +6860,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784874,
+ "ultimo_update": 170784876,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
