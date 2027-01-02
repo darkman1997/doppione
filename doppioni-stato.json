@@ -229,7 +229,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 694,
+   "t": 1798855712.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 695,
+   "t": 1798855712.725044
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -1875,6 +1886,10 @@
    "n": "Daniele",
    "u": ""
   },
+  "5954702585": {
+   "n": "Francesco",
+   "u": "digel2006"
+  },
   "5961089287": {
    "n": "E",
    "u": "esbpsf"
@@ -1984,7 +1999,22 @@
    "u": ""
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:5954702585": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798855712.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Francesco",
+   "scadenza": 1798856012.0,
+   "scadenza_originale": 1798856012.0,
+   "target": 20,
+   "uid": 5954702585,
+   "username": "digel2006",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -1997,7 +2027,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784496,
+ "ultimo_update": 170784497,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
