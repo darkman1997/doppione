@@ -59,6 +59,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1241932570": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1249198786": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -119,6 +124,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1779975974": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "178936713": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -155,6 +165,11 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "279641570": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "303123521": {
    "chat": -1005673294496,
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
@@ -374,6 +389,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "7867978837": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "7948341439": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -542,23 +562,53 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1309,
-   "t": 1798897109.0
+   "mid": 1371,
+   "t": 1798897466.7573426
   },
   {
    "chat": -1005673294496,
-   "mid": 1310,
-   "t": 1798897110.315567
+   "mid": 1372,
+   "t": 1798897481.83728
   },
   {
    "chat": -1005673294496,
-   "mid": 1311,
-   "t": 1798897156.0
+   "mid": 1373,
+   "t": 1798897504.2357273
   },
   {
    "chat": -1005673294496,
-   "mid": 1312,
-   "t": 1798897156.917231
+   "mid": 1374,
+   "t": 1798897512.501324
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1375,
+   "t": 1798897555.9829755
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1376,
+   "t": 1798897616.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1377,
+   "t": 1798897617.4477909
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1378,
+   "t": 1798897622.393162
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1379,
+   "t": 1798897628.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1380,
+   "t": 1798897629.0627491
   }
  ],
  "da_lasciare": [],
@@ -6761,6 +6811,10 @@
    "n": "MAX",
    "u": "maxhappyy"
   },
+  "1241932570": {
+   "n": "Vez",
+   "u": "vez1010"
+  },
   "1249198786": {
    "n": "Luca",
    "u": "zucco_di_frutt4"
@@ -6849,6 +6903,10 @@
    "n": "Federico",
    "u": "kazufay92"
   },
+  "303123521": {
+   "n": "P",
+   "u": "pbonolis"
+  },
   "303670033": {
    "n": "Savana",
    "u": "shhhh_121"
@@ -6876,6 +6934,10 @@
   "348831330": {
    "n": "Llluuxxx",
    "u": "sardegnacenter"
+  },
+  "35358591": {
+   "n": "..",
+   "u": "mondoradio"
   },
   "375478038": {
    "n": "Fra",
@@ -7093,6 +7155,10 @@
    "n": "Skyrim388",
    "u": "skyrim388"
   },
+  "7867978837": {
+   "n": "A",
+   "u": "porcodiooi"
+  },
   "7948341439": {
    "n": "G",
    "u": "giulio1224"
@@ -7124,6 +7190,10 @@
   "8158139169": {
    "n": "Acces",
    "u": ""
+  },
+  "8176974030": {
+   "n": "Mm:3426012",
+   "u": "saretta_sor"
   },
   "821672299": {
    "n": "Cristian",
@@ -7193,6 +7263,10 @@
    "n": "boh",
    "u": "bohhhfrate"
   },
+  "8905278846": {
+   "n": "Poul pogba",
+   "u": "bornuttt"
+  },
   "8916695811": {
    "n": "Lele",
    "u": "lele_189"
@@ -7255,36 +7329,48 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:1779975974": {
+  "-1005673294496:35358591": {
+   "avviso_pre_ban_scadenza": 1798897679.0,
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798897156.0,
+   "inizio": 1798897379.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "marxo",
-   "scadenza": 1798897456.0,
-   "scadenza_originale": 1798897456.0,
+   "nome": "..",
+   "scadenza": 1798897679.0,
+   "scadenza_originale": 1798897679.0,
    "target": 20,
-   "uid": 1779975974,
-   "username": "marxocs",
+   "uid": 35358591,
+   "username": "mondoradio",
    "video": 0
   },
-  "-1005673294496:8297464892": {
-   "avviso_5m_inviato": false,
+  "-1005673294496:8176974030": {
    "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 1,
-   "inizio": 1798897109.0,
-   "inviati_totali": 26,
+   "doppioni_cancellati": 0,
+   "inizio": 1798897628.0,
+   "inviati_totali": 0,
    "minuti": 5,
-   "nome": "luca",
-   "scadenza": 1798898009.0,
-   "scadenza_originale": 1798897409.0,
+   "nome": "Mm:3426012",
+   "scadenza": 1798897928.0,
+   "scadenza_originale": 1798897928.0,
    "target": 20,
-   "uid": 8297464892,
-   "ultimo_video_ts": 1798897163.0,
-   "username": "hdoouesjdj",
-   "video": 25
+   "uid": 8176974030,
+   "username": "saretta_sor",
+   "video": 0
+  },
+  "-1005673294496:8905278846": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798897616.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Poul pogba",
+   "scadenza": 1798897916.0,
+   "scadenza_originale": 1798897916.0,
+   "target": 20,
+   "uid": 8905278846,
+   "username": "bornuttt",
+   "video": 0
   }
  },
  "regole": {
@@ -7299,7 +7385,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784939,
+ "ultimo_update": 170784945,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
