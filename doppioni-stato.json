@@ -134,6 +134,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "488897264": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "501080895": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -394,18 +399,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 1060,
-   "t": 1798886878.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1061,
-   "t": 1798886879.3219495
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -5035,22 +5029,7 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {
-  "-1005673294496:488897264": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798886878.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Dale",
-   "scadenza": 1798887178.0,
-   "scadenza_originale": 1798887178.0,
-   "target": 20,
-   "uid": 488897264,
-   "username": "adalgino",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
