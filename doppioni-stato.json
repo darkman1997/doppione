@@ -74,6 +74,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1858530680": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1969282682": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -294,7 +299,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 904,
+   "t": 1798879316.6667817
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -3698,6 +3709,10 @@
    "n": "Poofa90",
    "u": "poofa90"
   },
+  "1858530680": {
+   "n": "Power",
+   "u": "powerneda"
+  },
   "1969282682": {
    "n": "🌺🌷Bobonc@🌹🌺",
    "u": "nana3666"
@@ -3936,7 +3951,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784653,
+ "ultimo_update": 170784654,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
