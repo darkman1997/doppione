@@ -229,18 +229,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 669,
-   "t": 1798853343.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 670,
-   "t": 1798853344.3887513
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -1995,25 +1984,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005673294496:303670033": {
-   "avviso_5m_inviato": false,
-   "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 1,
-   "inizio": 1798853343.0,
-   "inviati_totali": 22,
-   "minuti": 5,
-   "nome": "Savana",
-   "scadenza": 1798854243.0,
-   "scadenza_originale": 1798853643.0,
-   "target": 20,
-   "uid": 303670033,
-   "ultimo_video_ts": 1798853396.0,
-   "username": "shhhh_121",
-   "video": 21
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
