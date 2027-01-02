@@ -589,7 +589,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 1493,
+   "t": 1798902259.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1494,
+   "t": 1798902260.140828
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -7899,6 +7910,10 @@
    "n": "White",
    "u": "white6060"
   },
+  "1054413047": {
+   "n": "fresco",
+   "u": "fresco684"
+  },
   "1055939137": {
    "n": "bahah",
    "u": ""
@@ -8492,7 +8507,22 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:1054413047": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798902259.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "fresco",
+   "scadenza": 1798902559.0,
+   "scadenza_originale": 1798902559.0,
+   "target": 20,
+   "uid": 1054413047,
+   "username": "fresco684",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -8505,7 +8535,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170785037,
+ "ultimo_update": 170785040,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:1553652255": 20,
