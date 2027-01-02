@@ -334,6 +334,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "6785616676": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "6872437568": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -579,18 +584,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 1434,
-   "t": 1798898391.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1435,
-   "t": 1798898392.00666
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -7893,22 +7887,7 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {
-  "-1005673294496:6785616676": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798898391.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Gb",
-   "scadenza": 1798898691.0,
-   "scadenza_originale": 1798898691.0,
-   "target": 20,
-   "uid": 6785616676,
-   "username": "gg_b156",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
