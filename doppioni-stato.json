@@ -634,7 +634,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 1563,
+   "t": 1798906710.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1564,
+   "t": 1798906711.0855026
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -8644,6 +8655,10 @@
    "n": "Hihg",
    "u": "fraloponpo"
   },
+  "655945397": {
+   "n": "..",
+   "u": "gsjsbsbsbsj"
+  },
   "656182941": {
    "n": "Chest",
    "u": "sa233778"
@@ -8937,7 +8952,22 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:655945397": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798906710.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "..",
+   "scadenza": 1798907010.0,
+   "scadenza_originale": 1798907010.0,
+   "target": 20,
+   "uid": 655945397,
+   "username": "gsjsbsbsbsj",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -8950,7 +8980,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170785079,
+ "ultimo_update": 170785080,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:1553652255": 20,
