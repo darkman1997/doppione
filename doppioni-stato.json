@@ -482,8 +482,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1251,
-   "t": 1798892447.693711
+   "mid": 1252,
+   "t": 1798892887.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1253,
+   "t": 1798892887.8299356
   }
  ],
  "da_lasciare": [],
@@ -6659,6 +6664,10 @@
    "n": "Marco",
    "u": "marcovespas"
   },
+  "8022947367": {
+   "n": "Dark",
+   "u": "axeltlgrm"
+  },
   "8066703090": {
    "n": "Tom",
    "u": "tom333777"
@@ -6796,7 +6805,22 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:8022947367": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798892887.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Dark",
+   "scadenza": 1798893187.0,
+   "scadenza_originale": 1798893187.0,
+   "target": 20,
+   "uid": 8022947367,
+   "username": "axeltlgrm",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -6809,7 +6833,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784873,
+ "ultimo_update": 170784874,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
