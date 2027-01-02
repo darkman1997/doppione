@@ -369,6 +369,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "744316770": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "7456053549": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -584,18 +589,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 1485,
-   "t": 1798900363.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1486,
-   "t": 1798900363.8672445
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -8498,39 +8492,7 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {
-  "-1005673294496:1553652255": {
-   "avviso_5m_inviato": false,
-   "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 1,
-   "inizio": 1798900020.0,
-   "inviati_totali": 21,
-   "minuti": 5,
-   "nome": "giuseppe",
-   "scadenza": 1798900920.0,
-   "scadenza_originale": 1798900320.0,
-   "target": 20,
-   "uid": 1553652255,
-   "ultimo_video_ts": 1798900206.0,
-   "username": "pe069",
-   "video": 20
-  },
-  "-1005673294496:744316770": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798900363.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "oosps77",
-   "scadenza": 1798900663.0,
-   "scadenza_originale": 1798900663.0,
-   "target": 20,
-   "uid": 744316770,
-   "username": "oesps023",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -8543,7 +8505,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170785035,
+ "ultimo_update": 170785036,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:1553652255": 20,
