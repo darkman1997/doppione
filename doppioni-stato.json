@@ -659,7 +659,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 1585,
+   "t": 1798910648.9439313
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -8841,6 +8847,10 @@
    "n": "Fix",
    "u": "fix00998"
   },
+  "8328537542": {
+   "n": "Asdfg",
+   "u": ""
+  },
   "8332173429": {
    "n": "Marin",
    "u": "marcelo_ross3492"
@@ -8982,7 +8992,23 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:8328537542": {
+   "avviso_pre_ban_scadenza": 1798910701.0,
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798910401.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Asdfg",
+   "scadenza": 1798910701.0,
+   "scadenza_originale": 1798910701.0,
+   "target": 20,
+   "uid": 8328537542,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -8995,7 +9021,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170785084,
+ "ultimo_update": 170785085,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:1553652255": 20,
