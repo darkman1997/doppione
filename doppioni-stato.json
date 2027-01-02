@@ -219,6 +219,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (1/20)"
   },
+  "8409622193": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8448120594": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -3918,22 +3923,7 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {
-  "-1005673294496:8409622193": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798878341.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "KP",
-   "scadenza": 1798878641.0,
-   "scadenza_originale": 1798878641.0,
-   "target": 20,
-   "uid": 8409622193,
-   "username": "",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
