@@ -144,6 +144,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "206302409": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "254619226": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -529,38 +534,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 1294,
-   "t": 1798896077.142202
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1295,
-   "t": 1798896121.0547073
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1296,
-   "t": 1798896132.4096434
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1297,
-   "t": 1798896139.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1298,
-   "t": 1798896139.9395518
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1299,
-   "t": 1798896169.7599926
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -6846,6 +6820,10 @@
    "n": "Fhgh",
    "u": "fghgghhgghg"
   },
+  "8673460976": {
+   "n": "Mario",
+   "u": "mario0588"
+  },
   "8775472082": {
    "n": "Nico",
    "u": "nicoespopg"
@@ -6916,18 +6894,32 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:206302409": {
+  "-1005673294496:649104516": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798896139.0,
+   "inizio": 1798896520.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Pippofranco",
-   "scadenza": 1798896439.0,
-   "scadenza_originale": 1798896439.0,
+   "nome": "Dishonored",
+   "scadenza": 1798896820.0,
+   "scadenza_originale": 1798896820.0,
    "target": 20,
-   "uid": 206302409,
-   "username": "",
+   "uid": 649104516,
+   "username": "rredffas",
+   "video": 0
+  },
+  "-1005673294496:8673460976": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798896504.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Mario",
+   "scadenza": 1798896804.0,
+   "scadenza_originale": 1798896804.0,
+   "target": 20,
+   "uid": 8673460976,
+   "username": "mario0588",
    "video": 0
   }
  },
@@ -6943,7 +6935,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784887,
+ "ultimo_update": 170784891,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
