@@ -94,6 +94,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1292629679": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1297093607": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -310,6 +315,11 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "569718820": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "5911306051": {
    "chat": -1005673294496,
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
@@ -554,6 +564,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8721033024": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8728413558": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -644,23 +659,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 1575,
-   "t": 1798907765.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1576,
-   "t": 1798907765.761143
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1577,
-   "t": 1798907788.4723494
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -8983,51 +8982,7 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {
-  "-1005673294496:1292629679": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798907619.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": ".",
-   "scadenza": 1798907919.0,
-   "scadenza_originale": 1798907919.0,
-   "target": 20,
-   "uid": 1292629679,
-   "username": "p0009999",
-   "video": 0
-  },
-  "-1005673294496:5911306051": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798907765.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Ma89",
-   "scadenza": 1798908065.0,
-   "scadenza_originale": 1798908065.0,
-   "target": 20,
-   "uid": 5911306051,
-   "username": "marioottimo",
-   "video": 0
-  },
-  "-1005673294496:8721033024": {
-   "avviso_pre_ban_scadenza": 1798907843.0,
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798907543.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "David Becca (Naturista)",
-   "scadenza": 1798907843.0,
-   "scadenza_originale": 1798907843.0,
-   "target": 20,
-   "uid": 8721033024,
-   "username": "davidbecca",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
