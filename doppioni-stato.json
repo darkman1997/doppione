@@ -24,6 +24,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1160387600": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1174020738": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -244,18 +249,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 706,
-   "t": 1798857555.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 707,
-   "t": 1798857556.3610077
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -2026,22 +2020,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005673294496:1160387600": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798857555.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "daniel",
-   "scadenza": 1798857855.0,
-   "scadenza_originale": 1798857855.0,
-   "target": 20,
-   "uid": 1160387600,
-   "username": "daniel1708838",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
