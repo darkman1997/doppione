@@ -9,6 +9,11 @@
   ]
  },
  "bannati": {
+  "1011677908": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1055939137": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -79,6 +84,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "155538075": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1611322589": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -117,6 +127,11 @@
   "1969282682": {
    "chat": -1005673294496,
    "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "1996344809": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
   "254619226": {
@@ -202,6 +217,11 @@
   "5196502245": {
    "chat": -1005673294496,
    "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "5248212976": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
   "538433401": {
@@ -487,13 +507,18 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1258,
-   "t": 1798893361.0
+   "mid": 1269,
+   "t": 1798893719.086411
   },
   {
    "chat": -1005673294496,
-   "mid": 1259,
-   "t": 1798893363.590972
+   "mid": 1270,
+   "t": 1798893727.5084293
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1271,
+   "t": 1798893761.5045319
   }
  ],
  "da_lasciare": [],
@@ -6321,6 +6346,10 @@
  },
  "modalita_gruppo_v1": true,
  "nomi": {
+  "1011677908": {
+   "n": "White",
+   "u": "white6060"
+  },
   "1055939137": {
    "n": "bahah",
    "u": ""
@@ -6384,6 +6413,10 @@
   "1529264912": {
    "n": "CC",
    "u": "cc10364"
+  },
+  "155538075": {
+   "n": "Matt",
+   "u": "mattha"
   },
   "1611322589": {
    "n": "Luca",
@@ -6818,36 +6851,7 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {
-  "-1005673294496:1996344809": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798893361.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Mauro",
-   "scadenza": 1798893661.0,
-   "scadenza_originale": 1798893661.0,
-   "target": 20,
-   "uid": 1996344809,
-   "username": "napoli8687",
-   "video": 0
-  },
-  "-1005673294496:5248212976": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798893212.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Marco",
-   "scadenza": 1798893512.0,
-   "scadenza_originale": 1798893512.0,
-   "target": 20,
-   "uid": 5248212976,
-   "username": "marcomalamala",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -6860,7 +6864,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784876,
+ "ultimo_update": 170784878,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
