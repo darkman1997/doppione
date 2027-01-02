@@ -134,6 +134,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "310175784": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "314261349": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -172,6 +177,11 @@
   "507065231": {
    "chat": -1005673294496,
    "il": "2027-01-01",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "513668817": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
   "5192326572": {
@@ -462,13 +472,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1214,
-   "t": 1798890941.0
+   "mid": 1223,
+   "t": 1798891474.0
   },
   {
    "chat": -1005673294496,
-   "mid": 1215,
-   "t": 1798890942.4747906
+   "mid": 1224,
+   "t": 1798891475.4690485
   }
  ],
  "da_lasciare": [],
@@ -6175,6 +6185,10 @@
    "n": "S",
    "u": "enomis00"
   },
+  "513288598": {
+   "n": "LORIS",
+   "u": ""
+  },
   "513668817": {
    "n": "Edoardo⌚️",
    "u": "edoardo_rpw"
@@ -6470,35 +6484,39 @@
   "93941711": {
    "n": "Matt",
    "u": "mtt812"
+  },
+  "941792495": {
+   "n": "FRENK",
+   "u": "dikkkk9"
   }
  },
  "prove_utenti": {
-  "-1005673294496:310175784": {
+  "-1005673294496:513288598": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798890941.0,
+   "inizio": 1798891369.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": ".,",
-   "scadenza": 1798891241.0,
-   "scadenza_originale": 1798891241.0,
+   "nome": "LORIS",
+   "scadenza": 1798891669.0,
+   "scadenza_originale": 1798891669.0,
    "target": 20,
-   "uid": 310175784,
-   "username": "gryhb57",
+   "uid": 513288598,
+   "username": "",
    "video": 0
   },
-  "-1005673294496:513668817": {
+  "-1005673294496:941792495": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798890872.0,
+   "inizio": 1798891474.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Edoardo⌚️",
-   "scadenza": 1798891172.0,
-   "scadenza_originale": 1798891172.0,
+   "nome": "FRENK",
+   "scadenza": 1798891774.0,
+   "scadenza_originale": 1798891774.0,
    "target": 20,
-   "uid": 513668817,
-   "username": "edoardo_rpw",
+   "uid": 941792495,
+   "username": "dikkkk9",
    "video": 0
   }
  },
@@ -6514,7 +6532,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784850,
+ "ultimo_update": 170784852,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
