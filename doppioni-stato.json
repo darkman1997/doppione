@@ -264,7 +264,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 789,
+   "t": 1798865057.078146
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -2786,6 +2792,10 @@
    "n": "RR",
    "u": ""
   },
+  "76852870": {
+   "n": "Icekol",
+   "u": "ikekyl"
+  },
   "7796784664": {
    "n": "Mario",
    "u": "mrossi00"
@@ -2875,7 +2885,23 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:76852870": {
+   "avviso_pre_ban_scadenza": 1798865111.0,
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798864811.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Icekol",
+   "scadenza": 1798865111.0,
+   "scadenza_originale": 1798865111.0,
+   "target": 20,
+   "uid": 76852870,
+   "username": "ikekyl",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -2888,7 +2914,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784563,
+ "ultimo_update": 170784564,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
