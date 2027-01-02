@@ -99,6 +99,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "415269807": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "501080895": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -287,13 +292,8 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 889,
-   "t": 1798873442.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 890,
-   "t": 1798873442.802797
+   "mid": 892,
+   "t": 1798873744.063175
   }
  ],
  "da_lasciare": [],
@@ -3916,22 +3916,7 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {
-  "-1005673294496:415269807": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798873442.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Chris",
-   "scadenza": 1798873742.0,
-   "scadenza_originale": 1798873742.0,
-   "target": 20,
-   "uid": 415269807,
-   "username": "chris96cc",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
