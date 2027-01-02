@@ -99,6 +99,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1657125242": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1752958252": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -504,7 +509,28 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 1276,
+   "t": 1798894723.0410151
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1277,
+   "t": 1798894768.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1278,
+   "t": 1798894769.3287895
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1279,
+   "t": 1798894775.0662606
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -6546,6 +6572,10 @@
    "n": "Anto",
    "u": "jormol91"
   },
+  "557889337": {
+   "n": "Og",
+   "u": "ogjvrt"
+  },
   "5626183789": {
    "n": "Chri",
    "u": ""
@@ -6835,7 +6865,22 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:557889337": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798894768.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Og",
+   "scadenza": 1798895068.0,
+   "scadenza_originale": 1798895068.0,
+   "target": 20,
+   "uid": 557889337,
+   "username": "ogjvrt",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -6848,7 +6893,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784878,
+ "ultimo_update": 170784881,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
