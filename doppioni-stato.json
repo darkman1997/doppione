@@ -269,6 +269,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "9124318472": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "914503811": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -317,13 +322,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 944,
-   "t": 1798883185.5168724
+   "mid": 949,
+   "t": 1798883631.0
   },
   {
    "chat": -1005673294496,
-   "mid": 945,
-   "t": 1798883247.9232984
+   "mid": 950,
+   "t": 1798883632.5845475
   }
  ],
  "da_lasciare": [],
@@ -4033,6 +4038,10 @@
    "n": "Poofa90",
    "u": "poofa90"
   },
+  "178936713": {
+   "n": "Faal",
+   "u": "aldo_f"
+  },
   "1858530680": {
    "n": "Power",
    "u": "powerneda"
@@ -4287,35 +4296,18 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:729998287": {
-   "avviso_5m_inviato": false,
-   "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 0,
-   "inizio": 1798882958.0,
-   "inviati_totali": 21,
-   "minuti": 5,
-   "nome": "…",
-   "scadenza": 1798883858.0,
-   "scadenza_originale": 1798883258.0,
-   "target": 20,
-   "uid": 729998287,
-   "ultimo_video_ts": 1798883096.0,
-   "username": "mattialo",
-   "video": 21
-  },
-  "-1005673294496:9124318472": {
+  "-1005673294496:178936713": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798883046.0,
+   "inizio": 1798883631.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "TCBJ",
-   "scadenza": 1798883346.0,
-   "scadenza_originale": 1798883346.0,
+   "nome": "Faal",
+   "scadenza": 1798883931.0,
+   "scadenza_originale": 1798883931.0,
    "target": 20,
-   "uid": 9124318472,
-   "username": "tbcjcv",
+   "uid": 178936713,
+   "username": "aldo_f",
    "video": 0
   }
  },
@@ -4331,7 +4323,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784682,
+ "ultimo_update": 170784683,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
