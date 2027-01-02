@@ -84,6 +84,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "501080895": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "507065231": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -219,18 +224,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 662,
-   "t": 1798851962.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 663,
-   "t": 1798851963.6535747
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -1668,22 +1662,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005673294496:501080895": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798851962.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "C",
-   "scadenza": 1798852262.0,
-   "scadenza_originale": 1798852262.0,
-   "target": 20,
-   "uid": 501080895,
-   "username": "mi03565",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
