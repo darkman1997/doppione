@@ -74,6 +74,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "5192326572": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "link"
+  },
   "5196502245": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -159,6 +164,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "914503811": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "9279754084": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -189,28 +199,7 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [
-  {
-   "chat": -1005673294496,
-   "mid": 634,
-   "t": 1798849621.0585313
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 635,
-   "t": 1798849674.075499
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 636,
-   "t": 1798849706.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 637,
-   "t": 1798849707.458663
-  }
- ],
+ "da_cancellare_3m": [],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -1511,6 +1500,10 @@
    "n": "Almir",
    "u": "akr2112"
   },
+  "5192326572": {
+   "n": "..",
+   "u": "cavolettin"
+  },
   "5196502245": {
    "n": ".s.",
    "u": "yeayea1234567"
@@ -1616,22 +1609,7 @@
    "u": ""
   }
  },
- "prove_utenti": {
-  "-1005673294496:914503811": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798849706.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Ludo",
-   "scadenza": 1798850006.0,
-   "scadenza_originale": 1798850006.0,
-   "target": 20,
-   "uid": 914503811,
-   "username": "ludovicop11",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -1644,7 +1622,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784462,
+ "ultimo_update": 170784464,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:7948341439": 1,
