@@ -189,6 +189,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "470891696": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "488897264": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -374,6 +379,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "799187545": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8022947367": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -519,7 +529,38 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 1294,
+   "t": 1798896077.142202
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1295,
+   "t": 1798896121.0547073
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1296,
+   "t": 1798896132.4096434
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1297,
+   "t": 1798896139.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1298,
+   "t": 1798896139.9395518
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1299,
+   "t": 1798896169.7599926
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -6461,6 +6502,10 @@
    "n": "Mauro",
    "u": "napoli8687"
   },
+  "206302409": {
+   "n": "Pippofranco",
+   "u": ""
+  },
   "228709490": {
    "n": "I2",
    "u": ""
@@ -6516,6 +6561,10 @@
   "436929823": {
    "n": "F",
    "u": "oizram19"
+  },
+  "470891696": {
+   "n": "Matteo",
+   "u": "fucksuuccc"
   },
   "488897264": {
    "n": "Dale",
@@ -6721,6 +6770,10 @@
    "n": "Marco",
    "u": "marcovespas"
   },
+  "799187545": {
+   "n": "Trallallero",
+   "u": "trallallero9"
+  },
   "8022947367": {
    "n": "Dark",
    "u": "axeltlgrm"
@@ -6862,7 +6915,22 @@
    "u": "dikkkk9"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:206302409": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798896139.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Pippofranco",
+   "scadenza": 1798896439.0,
+   "scadenza_originale": 1798896439.0,
+   "target": 20,
+   "uid": 206302409,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -6875,7 +6943,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784884,
+ "ultimo_update": 170784887,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
