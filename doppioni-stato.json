@@ -149,6 +149,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (1/20)"
   },
+  "8448120594": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8604701739": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -199,7 +204,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 651,
+   "t": 1798850583.0201015
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -1456,6 +1467,10 @@
    "n": "MAX",
    "u": "maxhappyy"
   },
+  "1378395476": {
+   "n": "Cav",
+   "u": "ciaodisse"
+  },
   "1529264912": {
    "n": "CC",
    "u": "cc10364"
@@ -1540,6 +1555,10 @@
    "n": "Oiiuhh",
    "u": "raffae999"
   },
+  "6865005555": {
+   "n": ".",
+   "u": "mbland11"
+  },
   "712806515": {
    "n": "𝒜𝓃𝓉ℴ𝓃𝒾ℴ",
    "u": "tonino9193"
@@ -1568,9 +1587,17 @@
    "n": "Acces",
    "u": ""
   },
+  "8241689919": {
+   "n": "Bellebuon",
+   "u": "batistanon"
+  },
   "8354315509": {
    "n": "🖤",
    "u": "imcica101"
+  },
+  "8448120594": {
+   "n": "d",
+   "u": "tddd123"
   },
   "8604701739": {
    "n": "Fhgh",
@@ -1609,7 +1636,36 @@
    "u": ""
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:1378395476": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798850507.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Cav",
+   "scadenza": 1798850807.0,
+   "scadenza_originale": 1798850807.0,
+   "target": 20,
+   "uid": 1378395476,
+   "username": "ciaodisse",
+   "video": 0
+  },
+  "-1005673294496:8241689919": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798850495.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Bellebuon",
+   "scadenza": 1798850795.0,
+   "scadenza_originale": 1798850795.0,
+   "target": 20,
+   "uid": 8241689919,
+   "username": "batistanon",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -1622,7 +1678,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784464,
+ "ultimo_update": 170784468,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:7948341439": 1,
