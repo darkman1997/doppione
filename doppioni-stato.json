@@ -54,6 +54,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "125089897": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "126724529": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -224,6 +229,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "707243262": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "709464274": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -290,6 +300,11 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "8141738984": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "8219320216": {
    "chat": -1005673294496,
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
@@ -402,33 +417,48 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1064,
-   "t": 1798888179.0
+   "mid": 1097,
+   "t": 1798888627.3861523
   },
   {
    "chat": -1005673294496,
-   "mid": 1065,
-   "t": 1798888180.0417879
+   "mid": 1098,
+   "t": 1798888691.0
   },
   {
    "chat": -1005673294496,
-   "mid": 1066,
-   "t": 1798888270.0
+   "mid": 1099,
+   "t": 1798888692.2346153
   },
   {
    "chat": -1005673294496,
-   "mid": 1067,
-   "t": 1798888283.0
+   "mid": 1100,
+   "t": 1798888711.0
   },
   {
    "chat": -1005673294496,
-   "mid": 1068,
-   "t": 1798888284.2551913
+   "mid": 1101,
+   "t": 1798888712.2999015
   },
   {
    "chat": -1005673294496,
-   "mid": 1090,
-   "t": 1798888348.271719
+   "mid": 1102,
+   "t": 1798888737.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1103,
+   "t": 1798888738.4242542
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1104,
+   "t": 1798888761.048384
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1105,
+   "t": 1798888801.5519845
   }
  ],
  "da_lasciare": [],
@@ -4973,6 +5003,10 @@
    "n": "Stefano",
    "u": ""
   },
+  "1096063480": {
+   "n": "Dome",
+   "u": ""
+  },
   "1133818774": {
    "n": "Tx",
    "u": "ttooxhhsj"
@@ -5076,6 +5110,10 @@
   "336494451": {
    "n": "Vitiz",
    "u": "viphgroupo"
+  },
+  "338660553": {
+   "n": "white1995",
+   "u": "whiteblu1995"
   },
   "375478038": {
    "n": "Fra",
@@ -5189,6 +5227,10 @@
    "n": "🤩",
    "u": "straccm_ammo"
   },
+  "707243262": {
+   "n": ".",
+   "u": "jado367"
+  },
   "709464274": {
    "n": "MusicLife",
    "u": "neverstory_100"
@@ -5232,6 +5274,10 @@
   "7796784664": {
    "n": "Mario",
    "u": "mrossi00"
+  },
+  "7805124674": {
+   "n": "Elden",
+   "u": "eldentv"
   },
   "7812099278": {
    "n": "Skyrim388",
@@ -5367,50 +5413,46 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:125089897": {
+  "-1005673294496:1096063480": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798888179.0,
+   "inizio": 1798888737.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Marco",
-   "scadenza": 1798888479.0,
-   "scadenza_originale": 1798888479.0,
+   "nome": "Dome",
+   "scadenza": 1798889037.0,
+   "scadenza_originale": 1798889037.0,
    "target": 20,
-   "uid": 125089897,
-   "username": "rrrvan",
+   "uid": 1096063480,
+   "username": "",
    "video": 0
   },
-  "-1005673294496:5123885236": {
-   "avviso_5m_inviato": false,
-   "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 1,
-   "inizio": 1798888270.0,
-   "inviati_totali": 21,
-   "minuti": 5,
-   "nome": "Leo",
-   "scadenza": 1798889170.0,
-   "scadenza_originale": 1798888570.0,
-   "target": 20,
-   "uid": 5123885236,
-   "ultimo_avviso_doppione_ts": 1798888325.0,
-   "ultimo_video_ts": 1798888325.0,
-   "username": "giagio2026",
-   "video": 20
-  },
-  "-1005673294496:8219320216": {
+  "-1005673294496:338660553": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798888283.0,
+   "inizio": 1798888691.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "800A🤭",
-   "scadenza": 1798888583.0,
-   "scadenza_originale": 1798888583.0,
+   "nome": "white1995",
+   "scadenza": 1798888991.0,
+   "scadenza_originale": 1798888991.0,
    "target": 20,
-   "uid": 8219320216,
-   "username": "",
+   "uid": 338660553,
+   "username": "whiteblu1995",
+   "video": 0
+  },
+  "-1005673294496:7805124674": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798888711.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Elden",
+   "scadenza": 1798889011.0,
+   "scadenza_originale": 1798889011.0,
+   "target": 20,
+   "uid": 7805124674,
+   "username": "eldentv",
    "video": 0
   }
  },
@@ -5426,7 +5468,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784766,
+ "ultimo_update": 170784771,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
