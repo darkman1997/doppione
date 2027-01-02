@@ -34,6 +34,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1378395476": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1529264912": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -207,8 +212,23 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 651,
-   "t": 1798850583.0201015
+   "mid": 654,
+   "t": 1798851011.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 655,
+   "t": 1798851014.5379543
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 656,
+   "t": 1798851081.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 657,
+   "t": 1798851082.7979476
   }
  ],
  "da_lasciare": [],
@@ -1467,6 +1487,10 @@
    "n": "MAX",
    "u": "maxhappyy"
   },
+  "126724529": {
+   "n": "A.",
+   "u": "woodtank"
+  },
   "1378395476": {
    "n": "Cav",
    "u": "ciaodisse"
@@ -1494,6 +1518,10 @@
   "228709490": {
    "n": "I2",
    "u": ""
+  },
+  "279641570": {
+   "n": "Federico",
+   "u": "kazufay92"
   },
   "307991877": {
    "n": "Stefano",
@@ -1637,32 +1665,32 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:1378395476": {
+  "-1005673294496:126724529": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798850507.0,
+   "inizio": 1798851011.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Cav",
-   "scadenza": 1798850807.0,
-   "scadenza_originale": 1798850807.0,
+   "nome": "A.",
+   "scadenza": 1798851311.0,
+   "scadenza_originale": 1798851311.0,
    "target": 20,
-   "uid": 1378395476,
-   "username": "ciaodisse",
+   "uid": 126724529,
+   "username": "woodtank",
    "video": 0
   },
-  "-1005673294496:8241689919": {
+  "-1005673294496:279641570": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798850495.0,
+   "inizio": 1798851081.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Bellebuon",
-   "scadenza": 1798850795.0,
-   "scadenza_originale": 1798850795.0,
+   "nome": "Federico",
+   "scadenza": 1798851381.0,
+   "scadenza_originale": 1798851381.0,
    "target": 20,
-   "uid": 8241689919,
-   "username": "batistanon",
+   "uid": 279641570,
+   "username": "kazufay92",
    "video": 0
   }
  },
@@ -1678,7 +1706,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784468,
+ "ultimo_update": 170784470,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:7948341439": 1,
