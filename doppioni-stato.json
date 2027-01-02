@@ -334,6 +334,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "821672299": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8219320216": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -447,28 +452,18 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1197,
-   "t": 1798890052.7946312
+   "mid": 1206,
+   "t": 1798890494.0
   },
   {
    "chat": -1005673294496,
-   "mid": 1198,
-   "t": 1798890088.0640917
+   "mid": 1207,
+   "t": 1798890495.5859237
   },
   {
    "chat": -1005673294496,
-   "mid": 1199,
-   "t": 1798890103.794561
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1200,
-   "t": 1798890143.9116056
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1201,
-   "t": 1798890149.0531392
+   "mid": 1208,
+   "t": 1798890602.866395
   }
  ],
  "da_lasciare": [],
@@ -6117,6 +6112,10 @@
    "n": "white1995",
    "u": "whiteblu1995"
   },
+  "348831330": {
+   "n": "Llluuxxx",
+   "u": "sardegnacenter"
+  },
   "375478038": {
    "n": "Fra",
    "u": "x8q05q897x77"
@@ -6369,6 +6368,10 @@
    "n": "d",
    "u": "tddd123"
   },
+  "8481896017": {
+   "n": "Sig",
+   "u": "s1gfr"
+  },
   "858931720": {
    "n": "Andrea",
    "u": "acdf8"
@@ -6443,36 +6446,33 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:630052851": {
-   "avviso_5m_inviato": false,
-   "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 0,
-   "inizio": 1798889896.0,
-   "inviati_totali": 21,
-   "minuti": 5,
-   "nome": "Xxe",
-   "scadenza": 1798890796.0,
-   "scadenza_originale": 1798890196.0,
-   "target": 20,
-   "uid": 630052851,
-   "ultimo_video_ts": 1798889988.0,
-   "username": "giacomino_123",
-   "video": 21
-  },
-  "-1005673294496:821672299": {
-   "avviso_pre_ban_scadenza": 1798890202.0,
+  "-1005673294496:348831330": {
+   "avviso_pre_ban_scadenza": 1798890655.0,
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798889902.0,
+   "inizio": 1798890355.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Cristian",
-   "scadenza": 1798890202.0,
-   "scadenza_originale": 1798890202.0,
+   "nome": "Llluuxxx",
+   "scadenza": 1798890655.0,
+   "scadenza_originale": 1798890655.0,
    "target": 20,
-   "uid": 821672299,
-   "username": "cristian_7_7_7",
+   "uid": 348831330,
+   "username": "sardegnacenter",
+   "video": 0
+  },
+  "-1005673294496:8481896017": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798890494.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Sig",
+   "scadenza": 1798890794.0,
+   "scadenza_originale": 1798890794.0,
+   "target": 20,
+   "uid": 8481896017,
+   "username": "s1gfr",
    "video": 0
   }
  },
@@ -6488,7 +6488,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784845,
+ "ultimo_update": 170784847,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
