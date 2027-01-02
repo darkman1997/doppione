@@ -99,6 +99,11 @@
    "il": "2027-01-01",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8919754072": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "903384035": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -137,28 +142,38 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 586,
-   "t": 1798847796.1441789
+   "mid": 592,
+   "t": 1798848263.6966543
   },
   {
    "chat": -1005673294496,
-   "mid": 587,
-   "t": 1798847886.0561154
+   "mid": 593,
+   "t": 1798848319.0
   },
   {
    "chat": -1005673294496,
-   "mid": 588,
-   "t": 1798847942.042052
+   "mid": 594,
+   "t": 1798848320.2676666
   },
   {
    "chat": -1005673294496,
-   "mid": 589,
-   "t": 1798847962.0
+   "mid": 595,
+   "t": 1798848326.0
   },
   {
    "chat": -1005673294496,
-   "mid": 590,
-   "t": 1798847962.8671172
+   "mid": 596,
+   "t": 1798848327.361061
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 597,
+   "t": 1798848383.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 598,
+   "t": 1798848384.2266276
   }
  ],
  "da_lasciare": [],
@@ -1429,6 +1444,10 @@
    "n": "Stefano",
    "u": ""
   },
+  "314261349": {
+   "n": "Kekko",
+   "u": "francescobrasi"
+  },
   "436929823": {
    "n": "F",
    "u": "oizram19"
@@ -1464,6 +1483,14 @@
   "649104516": {
    "n": "Dishonored",
    "u": "rredffas"
+  },
+  "653874397": {
+   "n": "Oiiuhh",
+   "u": "raffae999"
+  },
+  "8141738984": {
+   "n": "Ganggang",
+   "u": "ohsittd"
   },
   "8158139169": {
    "n": "Acces",
@@ -1507,18 +1534,46 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:8919754072": {
+  "-1005673294496:314261349": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798847962.0,
+   "inizio": 1798848319.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Naplbia",
-   "scadenza": 1798848262.0,
-   "scadenza_originale": 1798848262.0,
+   "nome": "Kekko",
+   "scadenza": 1798848619.0,
+   "scadenza_originale": 1798848619.0,
    "target": 20,
-   "uid": 8919754072,
-   "username": "naplbia",
+   "uid": 314261349,
+   "username": "francescobrasi",
+   "video": 0
+  },
+  "-1005673294496:653874397": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798848326.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Oiiuhh",
+   "scadenza": 1798848626.0,
+   "scadenza_originale": 1798848626.0,
+   "target": 20,
+   "uid": 653874397,
+   "username": "raffae999",
+   "video": 0
+  },
+  "-1005673294496:8141738984": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798848383.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Ganggang",
+   "scadenza": 1798848683.0,
+   "scadenza_originale": 1798848683.0,
+   "target": 20,
+   "uid": 8141738984,
+   "username": "ohsittd",
    "video": 0
   }
  },
@@ -1534,7 +1589,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784443,
+ "ultimo_update": 170784446,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:8354315509": 1,
