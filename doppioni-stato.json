@@ -3776,6 +3776,10 @@
    "n": "Anto",
    "u": "jormol91"
   },
+  "5626183789": {
+   "n": "Chri",
+   "u": ""
+  },
   "5645872504": {
    "n": "Daniele",
    "u": ""
@@ -3831,6 +3835,10 @@
   "7520993347": {
    "n": ".",
    "u": "nicopaz1000000"
+  },
+  "760612898": {
+   "n": "Sagittario",
+   "u": "bella_partita"
   },
   "76852870": {
    "n": "Icekol",
@@ -3941,7 +3949,22 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:5626183789": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798882588.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Chri",
+   "scadenza": 1798882888.0,
+   "scadenza_originale": 1798882888.0,
+   "target": 20,
+   "uid": 5626183789,
+   "username": "",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -3954,7 +3977,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784655,
+ "ultimo_update": 170784658,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
