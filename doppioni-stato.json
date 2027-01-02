@@ -114,6 +114,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "5954702585": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5961089287": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -232,13 +237,8 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 694,
-   "t": 1798855712.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 695,
-   "t": 1798855712.725044
+   "mid": 700,
+   "t": 1798856244.327846
   }
  ],
  "da_lasciare": [],
@@ -1886,6 +1886,10 @@
    "n": "Daniele",
    "u": ""
   },
+  "593816113": {
+   "n": "Vincenzo",
+   "u": "v1nc30"
+  },
   "5954702585": {
    "n": "Francesco",
    "u": "digel2006"
@@ -2000,18 +2004,19 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:5954702585": {
+  "-1005673294496:593816113": {
+   "avviso_pre_ban_scadenza": 1798856299.0,
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798855712.0,
+   "inizio": 1798855999.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Francesco",
-   "scadenza": 1798856012.0,
-   "scadenza_originale": 1798856012.0,
+   "nome": "Vincenzo",
+   "scadenza": 1798856299.0,
+   "scadenza_originale": 1798856299.0,
    "target": 20,
-   "uid": 5954702585,
-   "username": "digel2006",
+   "uid": 593816113,
+   "username": "v1nc30",
    "video": 0
   }
  },
@@ -2027,7 +2032,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784497,
+ "ultimo_update": 170784498,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
