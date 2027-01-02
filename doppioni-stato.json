@@ -279,7 +279,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 887,
+   "t": 1798872025.5751348
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -3887,12 +3893,32 @@
    "n": "..",
    "u": ""
   },
+  "933625499": {
+   "n": "anonymus",
+   "u": "soldato8"
+  },
   "93941711": {
    "n": "Matt",
    "u": "mtt812"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:933625499": {
+   "avviso_pre_ban_scadenza": 1798872079.0,
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798871779.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "anonymus",
+   "scadenza": 1798872079.0,
+   "scadenza_originale": 1798872079.0,
+   "target": 20,
+   "uid": 933625499,
+   "username": "soldato8",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -3905,7 +3931,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784647,
+ "ultimo_update": 170784648,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
