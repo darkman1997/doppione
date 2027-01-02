@@ -269,7 +269,13 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 816,
+   "t": 1798866929.871
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -3162,7 +3168,8 @@
  },
  "prove_utenti": {
   "-1005673294496:513064091": {
-   "avviso_5m_inviato": false,
+   "avviso_5m_inviato": true,
+   "avviso_pre_ban_scadenza": 1798866976.0,
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
    "inizio": 1798866076.0,
