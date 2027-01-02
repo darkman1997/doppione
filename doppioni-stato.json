@@ -397,8 +397,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1058,
-   "t": 1798886371.3295004
+   "mid": 1060,
+   "t": 1798886878.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 1061,
+   "t": 1798886879.3219495
   }
  ],
  "da_lasciare": [],
@@ -4765,6 +4770,10 @@
    "n": "F",
    "u": "oizram19"
   },
+  "488897264": {
+   "n": "Dale",
+   "u": "adalgino"
+  },
   "501080895": {
    "n": "C",
    "u": "mi03565"
@@ -5027,22 +5036,19 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:8408146679": {
-   "avviso_5m_inviato": false,
+  "-1005673294496:488897264": {
    "chat": -1005673294496,
-   "completato": true,
    "doppioni_cancellati": 0,
-   "inizio": 1798886115.0,
-   "inviati_totali": 20,
+   "inizio": 1798886878.0,
+   "inviati_totali": 0,
    "minuti": 5,
-   "nome": "I",
-   "scadenza": 1798887015.0,
-   "scadenza_originale": 1798886415.0,
+   "nome": "Dale",
+   "scadenza": 1798887178.0,
+   "scadenza_originale": 1798887178.0,
    "target": 20,
-   "uid": 8408146679,
-   "ultimo_video_ts": 1798886249.0,
-   "username": "",
-   "video": 20
+   "uid": 488897264,
+   "username": "adalgino",
+   "video": 0
   }
  },
  "regole": {
@@ -5057,7 +5063,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784741,
+ "ultimo_update": 170784742,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
