@@ -284,7 +284,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 889,
+   "t": 1798873442.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 890,
+   "t": 1798873442.802797
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -3716,6 +3727,10 @@
    "n": "Fra",
    "u": "x8q05q897x77"
   },
+  "415269807": {
+   "n": "Chris",
+   "u": "chris96cc"
+  },
   "436929823": {
    "n": "F",
    "u": "oizram19"
@@ -3901,7 +3916,22 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:415269807": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798873442.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "Chris",
+   "scadenza": 1798873742.0,
+   "scadenza_originale": 1798873742.0,
+   "target": 20,
+   "uid": 415269807,
+   "username": "chris96cc",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -3914,7 +3944,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784648,
+ "ultimo_update": 170784649,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
