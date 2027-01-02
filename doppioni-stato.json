@@ -114,6 +114,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "593816113": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "5954702585": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -237,8 +242,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 700,
-   "t": 1798856244.327846
+   "mid": 702,
+   "t": 1798856712.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 703,
+   "t": 1798856712.6559334
   }
  ],
  "da_lasciare": [],
@@ -1830,6 +1840,10 @@
    "n": "Dsdsds995",
    "u": "dsdsds995"
   },
+  "1753290115": {
+   "n": "Poofa90",
+   "u": "poofa90"
+  },
   "1969282682": {
    "n": "🌺🌷Bobonc@🌹🌺",
    "u": "nana3666"
@@ -2004,19 +2018,18 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:593816113": {
-   "avviso_pre_ban_scadenza": 1798856299.0,
+  "-1005673294496:1753290115": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798855999.0,
+   "inizio": 1798856712.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Vincenzo",
-   "scadenza": 1798856299.0,
-   "scadenza_originale": 1798856299.0,
+   "nome": "Poofa90",
+   "scadenza": 1798857012.0,
+   "scadenza_originale": 1798857012.0,
    "target": 20,
-   "uid": 593816113,
-   "username": "v1nc30",
+   "uid": 1753290115,
+   "username": "poofa90",
    "video": 0
   }
  },
@@ -2032,7 +2045,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784498,
+ "ultimo_update": 170784499,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
