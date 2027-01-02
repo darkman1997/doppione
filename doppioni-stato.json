@@ -34,6 +34,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "1086785617": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "1094306534": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -474,6 +479,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "8332173429": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8354315509": {
    "chat": -1005673294496,
    "il": "2027-01-01",
@@ -607,23 +617,13 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1538,
-   "t": 1798903917.0
+   "mid": 1549,
+   "t": 1798904395.0
   },
   {
    "chat": -1005673294496,
-   "mid": 1539,
-   "t": 1798903918.4906027
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1540,
-   "t": 1798904059.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1541,
-   "t": 1798904060.4360318
+   "mid": 1550,
+   "t": 1798904395.8617926
   }
  ],
  "da_lasciare": [],
@@ -8387,6 +8387,10 @@
    "n": "Matt",
    "u": "mattha"
   },
+  "1566127536": {
+   "n": "sssww",
+   "u": "uuserr_999"
+  },
   "1611322589": {
    "n": "Luca",
    "u": "mirto1999"
@@ -8917,50 +8921,33 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:1086785617": {
+  "-1005673294496:1566127536": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798904059.0,
+   "inizio": 1798904332.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "M",
-   "scadenza": 1798904359.0,
-   "scadenza_originale": 1798904359.0,
+   "nome": "sssww",
+   "scadenza": 1798904632.0,
+   "scadenza_originale": 1798904632.0,
    "target": 20,
-   "uid": 1086785617,
-   "username": "ml_napoli",
+   "uid": 1566127536,
+   "username": "uuserr_999",
    "video": 0
   },
-  "-1005673294496:8332173429": {
+  "-1005673294496:557889337": {
    "chat": -1005673294496,
    "doppioni_cancellati": 0,
-   "inizio": 1798903917.0,
+   "inizio": 1798904395.0,
    "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Marin",
-   "scadenza": 1798904217.0,
-   "scadenza_originale": 1798904217.0,
+   "nome": "Og",
+   "scadenza": 1798904695.0,
+   "scadenza_originale": 1798904695.0,
    "target": 20,
-   "uid": 8332173429,
-   "username": "marcelo_ross3492",
+   "uid": 557889337,
+   "username": "ogjvrt",
    "video": 0
-  },
-  "-1005673294496:8955777745": {
-   "avviso_5m_inviato": false,
-   "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 0,
-   "inizio": 1798903640.0,
-   "inviati_totali": 25,
-   "minuti": 5,
-   "nome": "Spenk",
-   "scadenza": 1798904540.0,
-   "scadenza_originale": 1798903940.0,
-   "target": 20,
-   "uid": 8955777745,
-   "ultimo_video_ts": 1798903838.0,
-   "username": "bellaraga100",
-   "video": 25
   }
  },
  "regole": {
@@ -8975,7 +8962,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170785074,
+ "ultimo_update": 170785076,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:1553652255": 20,
