@@ -244,7 +244,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 706,
+   "t": 1798857555.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 707,
+   "t": 1798857556.3610077
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -1802,6 +1813,10 @@
    "n": "dallas",
    "u": "dankingk"
   },
+  "1160387600": {
+   "n": "daniel",
+   "u": "daniel1708838"
+  },
   "1174020738": {
    "n": "Gabriele",
    "u": "lelegnomo"
@@ -2011,7 +2026,22 @@
    "u": ""
   }
  },
- "prove_utenti": {},
+ "prove_utenti": {
+  "-1005673294496:1160387600": {
+   "chat": -1005673294496,
+   "doppioni_cancellati": 0,
+   "inizio": 1798857555.0,
+   "inviati_totali": 0,
+   "minuti": 5,
+   "nome": "daniel",
+   "scadenza": 1798857855.0,
+   "scadenza_originale": 1798857855.0,
+   "target": 20,
+   "uid": 1160387600,
+   "username": "daniel1708838",
+   "video": 0
+  }
+ },
  "regole": {
   "-1003600771044": {
    "attiva": true,
@@ -2024,7 +2054,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784499,
+ "ultimo_update": 170784500,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
