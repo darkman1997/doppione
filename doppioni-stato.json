@@ -249,6 +249,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (1/20)"
   },
+  "8066703090": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "8101899167": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -362,13 +367,8 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 984,
-   "t": 1798884655.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 985,
-   "t": 1798884656.3068292
+   "mid": 987,
+   "t": 1798884958.1922832
   }
  ],
  "da_lasciare": [],
@@ -4371,22 +4371,7 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {
-  "-1005673294496:8066703090": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798884655.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Tom",
-   "scadenza": 1798884955.0,
-   "scadenza_originale": 1798884955.0,
-   "target": 20,
-   "uid": 8066703090,
-   "username": "tom333777",
-   "video": 0
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
