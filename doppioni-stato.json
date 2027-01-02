@@ -274,7 +274,18 @@
   }
  },
  "coda_cancellazioni": [],
- "da_cancellare_3m": [],
+ "da_cancellare_3m": [
+  {
+   "chat": -1005673294496,
+   "mid": 881,
+   "t": 1798870519.0
+  },
+  {
+   "chat": -1005673294496,
+   "mid": 882,
+   "t": 1798870521.580927
+  }
+ ],
  "da_lasciare": [],
  "da_lasciare_forzato": [],
  "meta_visti": {
@@ -3818,6 +3829,10 @@
    "n": "Bellebuon",
    "u": "batistanon"
   },
+  "8275825463": {
+   "n": "Nnyt",
+   "u": ""
+  },
   "8354315509": {
    "n": "🖤",
    "u": "imcica101"
@@ -3884,22 +3899,19 @@
   }
  },
  "prove_utenti": {
-  "-1005673294496:905180887": {
-   "avviso_5m_inviato": false,
+  "-1005673294496:8275825463": {
    "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 1,
-   "inizio": 1798869943.0,
-   "inviati_totali": 50,
+   "doppioni_cancellati": 0,
+   "inizio": 1798870519.0,
+   "inviati_totali": 0,
    "minuti": 5,
-   "nome": "Lele",
-   "scadenza": 1798870843.0,
-   "scadenza_originale": 1798870243.0,
+   "nome": "Nnyt",
+   "scadenza": 1798870819.0,
+   "scadenza_originale": 1798870819.0,
    "target": 20,
-   "uid": 905180887,
-   "ultimo_video_ts": 1798870041.0,
+   "uid": 8275825463,
    "username": "",
-   "video": 49
+   "video": 0
   }
  },
  "regole": {
@@ -3914,7 +3926,7 @@
    "video": 20
   }
  },
- "ultimo_update": 170784646,
+ "ultimo_update": 170784647,
  "video_utenti": {
   "-1005673294496:1135996845": 25,
   "-1005673294496:303670033": 21,
