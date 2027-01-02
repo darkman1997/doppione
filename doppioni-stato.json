@@ -194,6 +194,11 @@
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
   },
+  "569718820": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
   "593816113": {
    "chat": -1005673294496,
    "il": "2027-01-02",
@@ -270,6 +275,11 @@
    "motivo": "quota video non raggiunta (0/20)"
   },
   "76852870": {
+   "chat": -1005673294496,
+   "il": "2027-01-02",
+   "motivo": "quota video non raggiunta (0/20)"
+  },
+  "7714509480": {
    "chat": -1005673294496,
    "il": "2027-01-02",
    "motivo": "quota video non raggiunta (0/20)"
@@ -427,23 +437,8 @@
  "da_cancellare_3m": [
   {
    "chat": -1005673294496,
-   "mid": 1138,
-   "t": 1798889122.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1139,
-   "t": 1798889122.763146
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1140,
-   "t": 1798889189.0
-  },
-  {
-   "chat": -1005673294496,
-   "mid": 1141,
-   "t": 1798889189.8691132
+   "mid": 1167,
+   "t": 1798889544.2318177
   }
  ],
  "da_lasciare": [],
@@ -6071,70 +6066,7 @@
    "u": "mtt812"
   }
  },
- "prove_utenti": {
-  "-1005673294496:569718820": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798889189.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Pi[",
-   "scadenza": 1798889489.0,
-   "scadenza_originale": 1798889489.0,
-   "target": 20,
-   "uid": 569718820,
-   "username": "mcr069",
-   "video": 0
-  },
-  "-1005673294496:6317937206": {
-   "avviso_5m_inviato": false,
-   "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 1,
-   "inizio": 1798888975.0,
-   "inviati_totali": 24,
-   "minuti": 5,
-   "nome": "Simone",
-   "scadenza": 1798889875.0,
-   "scadenza_originale": 1798889275.0,
-   "target": 20,
-   "uid": 6317937206,
-   "ultimo_video_ts": 1798889013.0,
-   "username": "nelminho",
-   "video": 23
-  },
-  "-1005673294496:7714509480": {
-   "chat": -1005673294496,
-   "doppioni_cancellati": 0,
-   "inizio": 1798889122.0,
-   "inviati_totali": 0,
-   "minuti": 5,
-   "nome": "Beriando",
-   "scadenza": 1798889422.0,
-   "scadenza_originale": 1798889422.0,
-   "target": 20,
-   "uid": 7714509480,
-   "username": "",
-   "video": 0
-  },
-  "-1005673294496:8255762470": {
-   "avviso_5m_inviato": false,
-   "chat": -1005673294496,
-   "completato": true,
-   "doppioni_cancellati": 0,
-   "inizio": 1798889056.0,
-   "inviati_totali": 20,
-   "minuti": 5,
-   "nome": "Gian",
-   "scadenza": 1798889956.0,
-   "scadenza_originale": 1798889356.0,
-   "target": 20,
-   "uid": 8255762470,
-   "ultimo_video_ts": 1798889243.0,
-   "username": "",
-   "video": 20
-  }
- },
+ "prove_utenti": {},
  "regole": {
   "-1003600771044": {
    "attiva": true,
